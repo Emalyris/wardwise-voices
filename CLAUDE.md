@@ -22,6 +22,8 @@
 - Never post to TikTok, Instagram, Facebook or WhatsApp: the owner posts. Fake data only in screenshots and videos.
 - Things that cost money (Hugging Face Jobs, paid GPUs, app stores, GitHub minutes) need the owner's explicit yes first.
   GitHub Actions minutes ran out in Dec 2026 (video renders): don't add heavy GitHub workflows; render in a cloud session.
-- His Mac is a MacBook Air 2014 with Node 16: anything heavy runs in the cloud (Colab, Netlify, Expo), never on his Mac.
+- His Mac (upgraded Dec 2026): Intel x86_64, **macOS Big Sur 11.7.11**, **Node 22** by default via NVM (a project may use another
+  Node version through NVM). Check Big Sur + Intel support before adding a dependency or changing a version; inspect and back
+  up before changing his setup; no Homebrew unless he asks. Heavy work (videos, training, app store builds) still runs in the cloud.
 - Related repos (all `Emalyris/...`): `wardwise` (the website, its CLAUDE.md is the main one), `wardwise-ai-lab`
   (Magezi models), `wardwise-explainers` (videos), `wardwise-voices` (note voices), `mistra-notes` (notes kit), `notes`.
