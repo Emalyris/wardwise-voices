@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-14",
+ "made": "2026-12-15",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-392dd2c0bc74.mp3",
@@ -1227,6 +1227,55 @@
    "title": "Ventilation and lighting",
    "h": "be6e0b73b363"
   },
+  "CN121|femalereproductivesystem": {
+   "a": "cn121/femalereproductivesystem-eb7c6845a758.mp3",
+   "t": "cn121/femalereproductivesystem-eb7c6845a758.json",
+   "d": 1155.1,
+   "title": "Female Reproductive System",
+   "h": "eb7c6845a758"
+  },
+  "CN121|malereproductivesystem": {
+   "a": "cn121/malereproductivesystem-e83ae7ae9a78.mp3",
+   "t": "cn121/malereproductivesystem-e83ae7ae9a78.json",
+   "d": 1416.7,
+   "title": "Male Reproductive System",
+   "h": "e83ae7ae9a78"
+  },
+  "CN121|organsofspecialsenses": {
+   "a": "cn121/organsofspecialsenses-12b4020b47a9.mp3",
+   "t": "cn121/organsofspecialsenses-12b4020b47a9.json",
+   "d": 1330.9,
+   "title": "Organs of Special Senses",
+   "h": "12b4020b47a9"
+  },
+  "CN121|theendocrinesystem": {
+   "a": "cn121/theendocrinesystem-eb4852a5cf7c.mp3",
+   "t": "cn121/theendocrinesystem-eb4852a5cf7c.json",
+   "d": 1312.1,
+   "title": "The Endocrine system",
+   "h": "eb4852a5cf7c"
+  },
+  "CN121|thenervoussystem": {
+   "a": "cn121/thenervoussystem-0237760acc00.mp3",
+   "t": "cn121/thenervoussystem-0237760acc00.json",
+   "d": 1367.8,
+   "title": "The Nervous system",
+   "h": "0237760acc00"
+  },
+  "CN121|therespiratorysystem": {
+   "a": "cn121/therespiratorysystem-87d81ba050e4.mp3",
+   "t": "cn121/therespiratorysystem-87d81ba050e4.json",
+   "d": 1632.7,
+   "title": "The Respiratory system",
+   "h": "87d81ba050e4"
+  },
+  "CN121|theurinarysystem": {
+   "a": "cn121/theurinarysystem-88108c75d9b5.mp3",
+   "t": "cn121/theurinarysystem-88108c75d9b5.json",
+   "d": 1815.6,
+   "title": "The Urinary System",
+   "h": "88108c75d9b5"
+  },
   "CN122|conceptsofpsychology": {
    "a": "cn122/conceptsofpsychology-44500144aef7.mp3",
    "t": "cn122/conceptsofpsychology-44500144aef7.json",
@@ -1865,11 +1914,11 @@
    "h": "31dca58a724e"
   },
   "CN213|characteristicfeaturesofanormalinfantandchild": {
-   "a": "cn213/characteristicfeaturesofanormalinfantand-aab3433ba313.mp3",
-   "t": "cn213/characteristicfeaturesofanormalinfantand-aab3433ba313.json",
-   "d": 815.4,
+   "a": "cn213/characteristicfeaturesofanormalinfantand-0ba32f3b9eac.mp3",
+   "t": "cn213/characteristicfeaturesofanormalinfantand-0ba32f3b9eac.json",
+   "d": 872.6,
    "title": "Characteristic features of a normal infant and child",
-   "h": "aab3433ba313"
+   "h": "0ba32f3b9eac"
   },
   "CN213|childgrowthanddevelopment": {
    "a": "cn213/childgrowthanddevelopment-d04ca4309ed0.mp3",
@@ -2278,25 +2327,25 @@
    "h": "be49a6424bb1"
   },
   "CN222|apneainchildren": {
-   "a": "cn222/apneainchildren-f3282fa2bb3a.mp3",
-   "t": "cn222/apneainchildren-f3282fa2bb3a.json",
-   "d": 1467.6,
+   "a": "cn222/apneainchildren-7ace39a92e46.mp3",
+   "t": "cn222/apneainchildren-7ace39a92e46.json",
+   "d": 1486.0,
    "title": "Apnea in Children",
-   "h": "f3282fa2bb3a"
+   "h": "7ace39a92e46"
   },
   "CN222|asthmainchildren": {
-   "a": "cn222/asthmainchildren-ab7c09fff7c2.mp3",
-   "t": "cn222/asthmainchildren-ab7c09fff7c2.json",
-   "d": 1249.6,
+   "a": "cn222/asthmainchildren-a7a199cc4f25.mp3",
+   "t": "cn222/asthmainchildren-a7a199cc4f25.json",
+   "d": 1257.6,
    "title": "Asthma in Children",
-   "h": "ab7c09fff7c2"
+   "h": "a7a199cc4f25"
   },
   "CN222|braintumorsandneuroblastoma": {
-   "a": "cn222/braintumorsandneuroblastoma-41b8871f5682.mp3",
-   "t": "cn222/braintumorsandneuroblastoma-41b8871f5682.json",
-   "d": 1120.7,
+   "a": "cn222/braintumorsandneuroblastoma-822d0dbc291a.mp3",
+   "t": "cn222/braintumorsandneuroblastoma-822d0dbc291a.json",
+   "d": 1129.4,
    "title": "Brain Tumors and Neuroblastoma",
-   "h": "41b8871f5682"
+   "h": "822d0dbc291a"
   },
   "CN222|breastcancer": {
    "a": "cn222/breastcancer-ab0db284bd76.mp3",
@@ -2320,60 +2369,60 @@
    "h": "600e950bdbb3"
   },
   "CN222|choleraoutbreak": {
-   "a": "cn222/choleraoutbreak-0cabd0ffd32f.mp3",
-   "t": "cn222/choleraoutbreak-0cabd0ffd32f.json",
-   "d": 1087.2,
+   "a": "cn222/choleraoutbreak-6dad38fe8901.mp3",
+   "t": "cn222/choleraoutbreak-6dad38fe8901.json",
+   "d": 1094.4,
    "title": "Cholera Outbreak",
-   "h": "0cabd0ffd32f"
+   "h": "6dad38fe8901"
   },
   "CN222|commonhealthproblemsduringchildhood": {
-   "a": "cn222/commonhealthproblemsduringchildhood-1292adbdca26.mp3",
-   "t": "cn222/commonhealthproblemsduringchildhood-1292adbdca26.json",
-   "d": 450.6,
+   "a": "cn222/commonhealthproblemsduringchildhood-82899e9ac992.mp3",
+   "t": "cn222/commonhealthproblemsduringchildhood-82899e9ac992.json",
+   "d": 458.4,
    "title": "Common health problems during childhood",
-   "h": "1292adbdca26"
+   "h": "82899e9ac992"
   },
   "CN222|congenitalcataracts": {
-   "a": "cn222/congenitalcataracts-04ba5112c05f.mp3",
-   "t": "cn222/congenitalcataracts-04ba5112c05f.json",
-   "d": 715.3,
+   "a": "cn222/congenitalcataracts-4618ead1f879.mp3",
+   "t": "cn222/congenitalcataracts-4618ead1f879.json",
+   "d": 722.9,
    "title": "Congenital Cataracts",
-   "h": "04ba5112c05f"
+   "h": "4618ead1f879"
   },
   "CN222|congenitalglaucomaandretinoblastoma": {
-   "a": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.mp3",
-   "t": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.json",
-   "d": 814.6,
+   "a": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.mp3",
+   "t": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.json",
+   "d": 826.2,
    "title": "Congenital Glaucoma & Retinoblastoma",
-   "h": "620b9df432af"
+   "h": "3cdb49167f33"
   },
   "CN222|congenitaltoxoplasmosis": {
-   "a": "cn222/congenitaltoxoplasmosis-8305191a586d.mp3",
-   "t": "cn222/congenitaltoxoplasmosis-8305191a586d.json",
-   "d": 567.9,
+   "a": "cn222/congenitaltoxoplasmosis-3f8611856b9c.mp3",
+   "t": "cn222/congenitaltoxoplasmosis-3f8611856b9c.json",
+   "d": 575.7,
    "title": "Congenital Toxoplasmosis",
-   "h": "8305191a586d"
+   "h": "3f8611856b9c"
   },
   "CN222|conjunctivitis": {
-   "a": "cn222/conjunctivitis-217e71a7215f.mp3",
-   "t": "cn222/conjunctivitis-217e71a7215f.json",
-   "d": 902.5,
+   "a": "cn222/conjunctivitis-5d25e11ab15b.mp3",
+   "t": "cn222/conjunctivitis-5d25e11ab15b.json",
+   "d": 912.9,
    "title": "Conjunctivitis",
-   "h": "217e71a7215f"
+   "h": "5d25e11ab15b"
   },
   "CN222|diarrheainchildren": {
-   "a": "cn222/diarrheainchildren-39338a61facc.mp3",
-   "t": "cn222/diarrheainchildren-39338a61facc.json",
-   "d": 918.1,
+   "a": "cn222/diarrheainchildren-5b21a7929d15.mp3",
+   "t": "cn222/diarrheainchildren-5b21a7929d15.json",
+   "d": 927.8,
    "title": "Diarrhea in Children",
-   "h": "39338a61facc"
+   "h": "5b21a7929d15"
   },
   "CN222|ebola": {
-   "a": "cn222/ebola-4fc789e4e785.mp3",
-   "t": "cn222/ebola-4fc789e4e785.json",
-   "d": 707.8,
+   "a": "cn222/ebola-c6b16a93c4b8.mp3",
+   "t": "cn222/ebola-c6b16a93c4b8.json",
+   "d": 698.8,
    "title": "Ebola",
-   "h": "4fc789e4e785"
+   "h": "c6b16a93c4b8"
   },
   "CN222|educatemothersonpreventionofaccidents": {
    "a": "cn222/educatemothersonpreventionofaccidents-8b275b3817ef.mp3",
@@ -2418,25 +2467,25 @@
    "h": "4d519f310598"
   },
   "CN222|goiter": {
-   "a": "cn222/goiter-fc46db0486bf.mp3",
-   "t": "cn222/goiter-fc46db0486bf.json",
-   "d": 653.2,
+   "a": "cn222/goiter-e2b69171ba21.mp3",
+   "t": "cn222/goiter-e2b69171ba21.json",
+   "d": 663.3,
    "title": "Goiter",
-   "h": "fc46db0486bf"
+   "h": "e2b69171ba21"
   },
   "CN222|headinjury": {
-   "a": "cn222/headinjury-8943bb82e998.mp3",
-   "t": "cn222/headinjury-8943bb82e998.json",
-   "d": 574.8,
+   "a": "cn222/headinjury-f935ecec7873.mp3",
+   "t": "cn222/headinjury-f935ecec7873.json",
+   "d": 581.9,
    "title": "Head Injury",
-   "h": "8943bb82e998"
+   "h": "f935ecec7873"
   },
   "CN222|hearingimpairment": {
-   "a": "cn222/hearingimpairment-012ef86e10f5.mp3",
-   "t": "cn222/hearingimpairment-012ef86e10f5.json",
-   "d": 806.2,
+   "a": "cn222/hearingimpairment-9aee7cdf1c3d.mp3",
+   "t": "cn222/hearingimpairment-9aee7cdf1c3d.json",
+   "d": 819.2,
    "title": "Hearing impairment",
-   "h": "012ef86e10f5"
+   "h": "9aee7cdf1c3d"
   },
   "CN222|hivaidsinchildren": {
    "a": "cn222/hivaidsinchildren-492a153d97ad.mp3",
@@ -2460,60 +2509,60 @@
    "h": "420e4e08fd19"
   },
   "CN222|infectionofthebreast": {
-   "a": "cn222/infectionofthebreast-d6ca8426aaa2.mp3",
-   "t": "cn222/infectionofthebreast-d6ca8426aaa2.json",
-   "d": 474.5,
+   "a": "cn222/infectionofthebreast-544eaf006dc6.mp3",
+   "t": "cn222/infectionofthebreast-544eaf006dc6.json",
+   "d": 482.7,
    "title": "Infection of the breast",
-   "h": "d6ca8426aaa2"
+   "h": "544eaf006dc6"
   },
   "CN222|integratedmanagementofchildhoodillnesses": {
-   "a": "cn222/integratedmanagementofchildhoodillnesses-6151e7fa3b7c.mp3",
-   "t": "cn222/integratedmanagementofchildhoodillnesses-6151e7fa3b7c.json",
-   "d": 639.2,
+   "a": "cn222/integratedmanagementofchildhoodillnesses-4e9f168a1d90.mp3",
+   "t": "cn222/integratedmanagementofchildhoodillnesses-4e9f168a1d90.json",
+   "d": 649.9,
    "title": "Integrated Management of Childhood Illnesses",
-   "h": "6151e7fa3b7c"
+   "h": "4e9f168a1d90"
   },
   "CN222|intestinalworms": {
-   "a": "cn222/intestinalworms-9f80269974b9.mp3",
-   "t": "cn222/intestinalworms-9f80269974b9.json",
-   "d": 768.9,
+   "a": "cn222/intestinalworms-ad14ae701dd1.mp3",
+   "t": "cn222/intestinalworms-ad14ae701dd1.json",
+   "d": 779.0,
    "title": "Intestinal Worms",
-   "h": "9f80269974b9"
+   "h": "ad14ae701dd1"
   },
   "CN222|intracranialhemorrhage": {
-   "a": "cn222/intracranialhemorrhage-dfc0d13ae506.mp3",
-   "t": "cn222/intracranialhemorrhage-dfc0d13ae506.json",
-   "d": 703.2,
+   "a": "cn222/intracranialhemorrhage-02d99eb9e4b4.mp3",
+   "t": "cn222/intracranialhemorrhage-02d99eb9e4b4.json",
+   "d": 711.4,
    "title": "Intracranial Hemorrhage",
-   "h": "dfc0d13ae506"
+   "h": "02d99eb9e4b4"
   },
   "CN222|introandleukemia": {
-   "a": "cn222/introandleukemia-d11c4a126b24.mp3",
-   "t": "cn222/introandleukemia-d11c4a126b24.json",
-   "d": 1206.9,
+   "a": "cn222/introandleukemia-2822754ab521.mp3",
+   "t": "cn222/introandleukemia-2822754ab521.json",
+   "d": 1214.6,
    "title": "Intro & Leukemia",
-   "h": "d11c4a126b24"
+   "h": "2822754ab521"
   },
   "CN222|introductiontotheskeletalsysteminchildren": {
-   "a": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.mp3",
-   "t": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.json",
-   "d": 385.1,
+   "a": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.mp3",
+   "t": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.json",
+   "d": 396.8,
    "title": "Introduction to the Skeletal System in Children",
-   "h": "7a3e57fc01a5"
+   "h": "540ab0d8ca18"
   },
   "CN222|lungabscess": {
-   "a": "cn222/lungabscess-b4031c1edbec.mp3",
-   "t": "cn222/lungabscess-b4031c1edbec.json",
-   "d": 518.7,
+   "a": "cn222/lungabscess-eca846a39d5b.mp3",
+   "t": "cn222/lungabscess-eca846a39d5b.json",
+   "d": 528.2,
    "title": "Lung abscess",
-   "h": "b4031c1edbec"
+   "h": "eca846a39d5b"
   },
   "CN222|malaria": {
-   "a": "cn222/malaria-03bb121f900d.mp3",
-   "t": "cn222/malaria-03bb121f900d.json",
-   "d": 829.8,
+   "a": "cn222/malaria-33d2ce394b4f.mp3",
+   "t": "cn222/malaria-33d2ce394b4f.json",
+   "d": 819.5,
    "title": "Malaria",
-   "h": "03bb121f900d"
+   "h": "33d2ce394b4f"
   },
   "CN222|malnutrition": {
    "a": "cn222/malnutrition-be4c10bd4ebd.mp3",
@@ -2558,25 +2607,25 @@
    "h": "c6f53e879738"
   },
   "CN222|osteogenesisimperfectaoi": {
-   "a": "cn222/osteogenesisimperfectaoi-726a20132a2a.mp3",
-   "t": "cn222/osteogenesisimperfectaoi-726a20132a2a.json",
-   "d": 1037.7,
+   "a": "cn222/osteogenesisimperfectaoi-c61e7c387b42.mp3",
+   "t": "cn222/osteogenesisimperfectaoi-c61e7c387b42.json",
+   "d": 1045.5,
    "title": "Osteogenesis Imperfecta (OI)",
-   "h": "726a20132a2a"
+   "h": "c61e7c387b42"
   },
   "CN222|osteomyelitis": {
-   "a": "cn222/osteomyelitis-26f75d7db65f.mp3",
-   "t": "cn222/osteomyelitis-26f75d7db65f.json",
-   "d": 823.8,
+   "a": "cn222/osteomyelitis-a1a4f6395821.mp3",
+   "t": "cn222/osteomyelitis-a1a4f6395821.json",
+   "d": 834.0,
    "title": "Osteomyelitis",
-   "h": "26f75d7db65f"
+   "h": "a1a4f6395821"
   },
   "CN222|osteopeniaofprematurity": {
-   "a": "cn222/osteopeniaofprematurity-bd3a4e987c55.mp3",
-   "t": "cn222/osteopeniaofprematurity-bd3a4e987c55.json",
-   "d": 859.9,
+   "a": "cn222/osteopeniaofprematurity-2f818eba9c3e.mp3",
+   "t": "cn222/osteopeniaofprematurity-2f818eba9c3e.json",
+   "d": 868.0,
    "title": "Osteopenia of Prematurity",
-   "h": "bd3a4e987c55"
+   "h": "2f818eba9c3e"
   },
   "CN222|otitismedia": {
    "a": "cn222/otitismedia-117aaee24ac7.mp3",
@@ -2600,60 +2649,60 @@
    "h": "ff19dfc08d70"
   },
   "CN222|pleuraleffusion": {
-   "a": "cn222/pleuraleffusion-6cf2ed87747c.mp3",
-   "t": "cn222/pleuraleffusion-6cf2ed87747c.json",
-   "d": 524.6,
+   "a": "cn222/pleuraleffusion-b2aeac44e95a.mp3",
+   "t": "cn222/pleuraleffusion-b2aeac44e95a.json",
+   "d": 533.2,
    "title": "Pleural effusion",
-   "h": "6cf2ed87747c"
+   "h": "b2aeac44e95a"
   },
   "CN222|pneumoniainchildren": {
-   "a": "cn222/pneumoniainchildren-a83e81312bb1.mp3",
-   "t": "cn222/pneumoniainchildren-a83e81312bb1.json",
-   "d": 1304.4,
+   "a": "cn222/pneumoniainchildren-3daeff1f576e.mp3",
+   "t": "cn222/pneumoniainchildren-3daeff1f576e.json",
+   "d": 1317.7,
    "title": "Pneumonia in Children",
-   "h": "a83e81312bb1"
+   "h": "3daeff1f576e"
   },
   "CN222|providefirstaidmanagementofvariousaccidentsinchildren": {
-   "a": "cn222/providefirstaidmanagementofvariousaccide-58029f3c3ace.mp3",
-   "t": "cn222/providefirstaidmanagementofvariousaccide-58029f3c3ace.json",
-   "d": 711.7,
+   "a": "cn222/providefirstaidmanagementofvariousaccide-8d92fd68191c.mp3",
+   "t": "cn222/providefirstaidmanagementofvariousaccide-8d92fd68191c.json",
+   "d": 720.9,
    "title": "Provide first aid management of various accidents in children",
-   "h": "58029f3c3ace"
+   "h": "8d92fd68191c"
   },
   "CN222|rectalprolapse": {
-   "a": "cn222/rectalprolapse-f2378204dbaa.mp3",
-   "t": "cn222/rectalprolapse-f2378204dbaa.json",
-   "d": 481.0,
+   "a": "cn222/rectalprolapse-877782629ce0.mp3",
+   "t": "cn222/rectalprolapse-877782629ce0.json",
+   "d": 488.4,
    "title": "Rectal prolapse",
-   "h": "f2378204dbaa"
+   "h": "877782629ce0"
   },
   "CN222|respiratorydistresssyndrome": {
-   "a": "cn222/respiratorydistresssyndrome-a1771e3177ea.mp3",
-   "t": "cn222/respiratorydistresssyndrome-a1771e3177ea.json",
-   "d": 1206.7,
+   "a": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.mp3",
+   "t": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.json",
+   "d": 1225.8,
    "title": "Respiratory Distress Syndrome",
-   "h": "a1771e3177ea"
+   "h": "a1dbf3ce0189"
   },
   "CN222|rheumaticheartdisease": {
-   "a": "cn222/rheumaticheartdisease-1bd8d01d4130.mp3",
-   "t": "cn222/rheumaticheartdisease-1bd8d01d4130.json",
-   "d": 863.1,
+   "a": "cn222/rheumaticheartdisease-6ae2e91bec09.mp3",
+   "t": "cn222/rheumaticheartdisease-6ae2e91bec09.json",
+   "d": 872.5,
    "title": "Rheumatic Heart Disease",
-   "h": "1bd8d01d4130"
+   "h": "6ae2e91bec09"
   },
   "CN222|rupturedspleen": {
-   "a": "cn222/rupturedspleen-c3c58438c374.mp3",
-   "t": "cn222/rupturedspleen-c3c58438c374.json",
-   "d": 548.6,
+   "a": "cn222/rupturedspleen-0ee9dad57c7c.mp3",
+   "t": "cn222/rupturedspleen-0ee9dad57c7c.json",
+   "d": 560.4,
    "title": "Ruptured Spleen",
-   "h": "c3c58438c374"
+   "h": "0ee9dad57c7c"
   },
   "CN222|sicklecelldisease": {
-   "a": "cn222/sicklecelldisease-ee646417bc91.mp3",
-   "t": "cn222/sicklecelldisease-ee646417bc91.json",
-   "d": 757.9,
+   "a": "cn222/sicklecelldisease-be74682ac653.mp3",
+   "t": "cn222/sicklecelldisease-be74682ac653.json",
+   "d": 766.5,
    "title": "Sickle Cell Disease",
-   "h": "ee646417bc91"
+   "h": "be74682ac653"
   },
   "CN222|strabismus": {
    "a": "cn222/strabismus-7534ae259bcf.mp3",
@@ -2663,11 +2712,11 @@
    "h": "7534ae259bcf"
   },
   "CN222|thyrotoxicosisthyroidectomy": {
-   "a": "cn222/thyrotoxicosisthyroidectomy-b1de5cd9126d.mp3",
-   "t": "cn222/thyrotoxicosisthyroidectomy-b1de5cd9126d.json",
-   "d": 695.1,
+   "a": "cn222/thyrotoxicosisthyroidectomy-32c595a9af0b.mp3",
+   "t": "cn222/thyrotoxicosisthyroidectomy-32c595a9af0b.json",
+   "d": 686.0,
    "title": "Thyrotoxicosis/thyroidectomy",
-   "h": "b1de5cd9126d"
+   "h": "32c595a9af0b"
   },
   "CN222|tonsillitistonsillectomy": {
    "a": "cn222/tonsillitistonsillectomy-9d70d9980c21.mp3",
@@ -2703,6 +2752,62 @@
    "d": 913.2,
    "title": "Wilms Tumor (Nephroblastoma)",
    "h": "8411ddc53953"
+  },
+  "CN223|assessmentofthementallyill": {
+   "a": "cn223/assessmentofthementallyill-860ad47c72b8.mp3",
+   "t": "cn223/assessmentofthementallyill-860ad47c72b8.json",
+   "d": 577.9,
+   "title": "Assessment of the mentally ill",
+   "h": "860ad47c72b8"
+  },
+  "CN223|classificationofmentalillnesses": {
+   "a": "cn223/classificationofmentalillnesses-77ad7577d4e0.mp3",
+   "t": "cn223/classificationofmentalillnesses-77ad7577d4e0.json",
+   "d": 569.0,
+   "title": "Classification of mental illnesses",
+   "h": "77ad7577d4e0"
+  },
+  "CN223|commonfunctionalpsychiatricdisorders": {
+   "a": "cn223/commonfunctionalpsychiatricdisorders-8dede5ecc0a4.mp3",
+   "t": "cn223/commonfunctionalpsychiatricdisorders-8dede5ecc0a4.json",
+   "d": 393.6,
+   "title": "Common functional psychiatric disorders",
+   "h": "8dede5ecc0a4"
+  },
+  "CN223|commonorganicmentaldisorders": {
+   "a": "cn223/commonorganicmentaldisorders-e4c395a09801.mp3",
+   "t": "cn223/commonorganicmentaldisorders-e4c395a09801.json",
+   "d": 586.6,
+   "title": "Common organic mental disorders",
+   "h": "e4c395a09801"
+  },
+  "CN223|conceptsofmentalhealthandmentalillness": {
+   "a": "cn223/conceptsofmentalhealthandmentalillness-3da0e07a7951.mp3",
+   "t": "cn223/conceptsofmentalhealthandmentalillness-3da0e07a7951.json",
+   "d": 629.3,
+   "title": "Concepts of mental health and mental illness",
+   "h": "3da0e07a7951"
+  },
+  "CN223|etiologicalfactorsofmentalillness": {
+   "a": "cn223/etiologicalfactorsofmentalillness-a72a780ff784.mp3",
+   "t": "cn223/etiologicalfactorsofmentalillness-a72a780ff784.json",
+   "d": 585.8,
+   "title": "Etiological factors of mental illness",
+   "h": "a72a780ff784"
+  },
+  "CN223|generalsignsandsymptomsofmentalillnesses": {
+   "a": "cn223/generalsignsandsymptomsofmentalillnesses-528d3169563c.mp3",
+   "t": "cn223/generalsignsandsymptomsofmentalillnesses-528d3169563c.json",
+   "d": 868.3,
+   "title": "General signs and symptoms of mental illnesses",
+   "h": "528d3169563c"
+  },
+  "CN223|healthcarewastemanagement": {
+   "a": "cn223/healthcarewastemanagement-0f304a739ab6.mp3",
+   "t": "cn223/healthcarewastemanagement-0f304a739ab6.json",
+   "d": 325.4,
+   "title": "Healthcare waste management",
+   "h": "0f304a739ab6"
   },
   "CN311|anthrax": {
    "a": "cn311/anthrax-e89c0148e29e.mp3",
@@ -3154,6 +3259,996 @@
   }
  },
  "podcasts": {
+  "CM211|amnioticfluid": {
+   "a": "cm211/pod-amnioticfluid-e91cc626530e.mp3",
+   "t": "cm211/pod-amnioticfluid-e91cc626530e.json",
+   "d": 430.7,
+   "title": "Amniotic fluid",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e91cc626530e"
+  },
+  "CM211|breast": {
+   "a": "cm211/pod-breast-b68c1b9ed291.mp3",
+   "t": "cm211/pod-breast-b68c1b9ed291.json",
+   "d": 784.6,
+   "title": "Breast",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b68c1b9ed291"
+  },
+  "CM211|femalepelvis": {
+   "a": "cm211/pod-femalepelvis-98db17abb60a.mp3",
+   "t": "cm211/pod-femalepelvis-98db17abb60a.json",
+   "d": 751.6,
+   "title": "Female Pelvis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "98db17abb60a"
+  },
+  "CM211|fertilizationandembryology": {
+   "a": "cm211/pod-fertilizationandembryology-c858d60b3140.mp3",
+   "t": "cm211/pod-fertilizationandembryology-c858d60b3140.json",
+   "d": 631.4,
+   "title": "Fertilization and Embryology",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c858d60b3140"
+  },
+  "CM211|fetalcirculation": {
+   "a": "cm211/pod-fetalcirculation-2b258801fadc.mp3",
+   "t": "cm211/pod-fetalcirculation-2b258801fadc.json",
+   "d": 599.0,
+   "title": "Fetal circulation",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2b258801fadc"
+  },
+  "CM211|fetalsac": {
+   "a": "cm211/pod-fetalsac-982730e62b35.mp3",
+   "t": "cm211/pod-fetalsac-982730e62b35.json",
+   "d": 363.7,
+   "title": "Fetal sac",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "982730e62b35"
+  },
+  "CM211|fetalscalpandtissueanatomy": {
+   "a": "cm211/pod-fetalscalpandtissueanatomy-82a819e1cfda.mp3",
+   "t": "cm211/pod-fetalscalpandtissueanatomy-82a819e1cfda.json",
+   "d": 604.4,
+   "title": "Fetal scalp & tissue anatomy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "82a819e1cfda"
+  },
+  "CM211|fetalskull": {
+   "a": "cm211/pod-fetalskull-b963cabfb381.mp3",
+   "t": "cm211/pod-fetalskull-b963cabfb381.json",
+   "d": 908.5,
+   "title": "Fetal skull",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b963cabfb381"
+  },
+  "CM211|gametogenesis": {
+   "a": "cm211/pod-gametogenesis-cae6e9039b3a.mp3",
+   "t": "cm211/pod-gametogenesis-cae6e9039b3a.json",
+   "d": 517.2,
+   "title": "Gametogenesis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "cae6e9039b3a"
+  },
+  "CM211|internalstructuresoffetalskull": {
+   "a": "cm211/pod-internalstructuresoffetalskull-93375b97b775.mp3",
+   "t": "cm211/pod-internalstructuresoffetalskull-93375b97b775.json",
+   "d": 696.8,
+   "title": "Internal structures of fetal skull",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "93375b97b775"
+  },
+  "CM211|menstruationcycle": {
+   "a": "cm211/pod-menstruationcycle-f2c51f51c1c6.mp3",
+   "t": "cm211/pod-menstruationcycle-f2c51f51c1c6.json",
+   "d": 874.5,
+   "title": "Menstruation Cycle",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f2c51f51c1c6"
+  },
+  "CM211|moulding": {
+   "a": "cm211/pod-moulding-118102dd323a.mp3",
+   "t": "cm211/pod-moulding-118102dd323a.json",
+   "d": 429.4,
+   "title": "Moulding",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "118102dd323a"
+  },
+  "CM211|pelvicassessment": {
+   "a": "cm211/pod-pelvicassessment-85c11a027d5e.mp3",
+   "t": "cm211/pod-pelvicassessment-85c11a027d5e.json",
+   "d": 501.4,
+   "title": "Pelvic assessment",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "85c11a027d5e"
+  },
+  "CM211|pelvicfloormuscles": {
+   "a": "cm211/pod-pelvicfloormuscles-682a958ad65b.mp3",
+   "t": "cm211/pod-pelvicfloormuscles-682a958ad65b.json",
+   "d": 653.7,
+   "title": "Pelvic floor muscles",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "682a958ad65b"
+  },
+  "CM211|placentaatterm": {
+   "a": "cm211/pod-placentaatterm-2e4d24795f85.mp3",
+   "t": "cm211/pod-placentaatterm-2e4d24795f85.json",
+   "d": 770.2,
+   "title": "Placenta at term",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2e4d24795f85"
+  },
+  "CM211|significanceoffemaleurinarysysteminobstetrics": {
+   "a": "cm211/pod-significanceoffemaleurinarysysteminobste-e0ebfe45a93b.mp3",
+   "t": "cm211/pod-significanceoffemaleurinarysysteminobste-e0ebfe45a93b.json",
+   "d": 1044.8,
+   "title": "Significance of female urinary system in obstetrics",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e0ebfe45a93b"
+  },
+  "CM211|terminologies": {
+   "a": "cm211/pod-terminologies-025e62602b80.mp3",
+   "t": "cm211/pod-terminologies-025e62602b80.json",
+   "d": 697.0,
+   "title": "Terminologies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "025e62602b80"
+  },
+  "CM211|umbilicalcord": {
+   "a": "cm211/pod-umbilicalcord-dcd5789ae8f2.mp3",
+   "t": "cm211/pod-umbilicalcord-dcd5789ae8f2.json",
+   "d": 502.1,
+   "title": "Umbilical cord",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "dcd5789ae8f2"
+  },
+  "CM211|varietiesoftheplacenta": {
+   "a": "cm211/pod-varietiesoftheplacenta-b6fdf33a39f8.mp3",
+   "t": "cm211/pod-varietiesoftheplacenta-b6fdf33a39f8.json",
+   "d": 446.3,
+   "title": "Varieties of the placenta",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b6fdf33a39f8"
+  },
+  "CM211|vernixcaseosa": {
+   "a": "cm211/pod-vernixcaseosa-74268a40a4c8.mp3",
+   "t": "cm211/pod-vernixcaseosa-74268a40a4c8.json",
+   "d": 355.4,
+   "title": "Vernix caseosa",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "74268a40a4c8"
+  },
+  "CM211|vulvavaginaandcervix": {
+   "a": "cm211/pod-vulvavaginaandcervix-4a557715c54f.mp3",
+   "t": "cm211/pod-vulvavaginaandcervix-4a557715c54f.json",
+   "d": 936.2,
+   "title": "Vulva, Vagina and Cervix",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4a557715c54f"
+  },
+  "CM212|antenatalcare": {
+   "a": "cm212/pod-antenatalcare-fbb45188d838.mp3",
+   "t": "cm212/pod-antenatalcare-fbb45188d838.json",
+   "d": 850.3,
+   "title": "Antenatal care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fbb45188d838"
+  },
+  "CM212|characteristicsofnormalpregnancy": {
+   "a": "cm212/pod-characteristicsofnormalpregnancy-10f97a741710.mp3",
+   "t": "cm212/pod-characteristicsofnormalpregnancy-10f97a741710.json",
+   "d": 731.5,
+   "title": "Characteristics of Normal pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "10f97a741710"
+  },
+  "CM212|classificationofmedicinesandscheduleofcontrolledsubstances": {
+   "a": "cm212/pod-classificationofmedicinesandscheduleofco-5cc937dbae68.mp3",
+   "t": "cm212/pod-classificationofmedicinesandscheduleofco-5cc937dbae68.json",
+   "d": 641.2,
+   "title": "Classification of Medicines & Schedule of controlled substances",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5cc937dbae68"
+  },
+  "CM212|conceptsofessentialdrugsandrationalmedicineuse": {
+   "a": "cm212/pod-conceptsofessentialdrugsandrationalmedic-fbad0eeae978.mp3",
+   "t": "cm212/pod-conceptsofessentialdrugsandrationalmedic-fbad0eeae978.json",
+   "d": 534.4,
+   "title": "Concepts of Essential Drugs and Rational Medicine use",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fbad0eeae978"
+  },
+  "CM212|healtheducationduringantenatal": {
+   "a": "cm212/pod-healtheducationduringantenatal-aa7858bec07f.mp3",
+   "t": "cm212/pod-healtheducationduringantenatal-aa7858bec07f.json",
+   "d": 602.7,
+   "title": "Health education during Antenatal",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "aa7858bec07f"
+  },
+  "CM212|labour": {
+   "a": "cm212/pod-labour-c7fa82c53949.mp3",
+   "t": "cm212/pod-labour-c7fa82c53949.json",
+   "d": 853.0,
+   "title": "Labour",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c7fa82c53949"
+  },
+  "CM212|minordisorders": {
+   "a": "cm212/pod-minordisorders-e3512b0b0adf.mp3",
+   "t": "cm212/pod-minordisorders-e3512b0b0adf.json",
+   "d": 418.6,
+   "title": "Minor disorders",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e3512b0b0adf"
+  },
+  "CM212|minordisordersofnormalpregnancy": {
+   "a": "cm212/pod-minordisordersofnormalpregnancy-2c4fbb73682f.mp3",
+   "t": "cm212/pod-minordisordersofnormalpregnancy-2c4fbb73682f.json",
+   "d": 666.6,
+   "title": "Minor disorders of Normal pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2c4fbb73682f"
+  },
+  "CM212|normalfirststageoflabourmanagement": {
+   "a": "cm212/pod-normalfirststageoflabourmanagement-777961171557.mp3",
+   "t": "cm212/pod-normalfirststageoflabourmanagement-777961171557.json",
+   "d": 553.0,
+   "title": "Normal first stage of labour Management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "777961171557"
+  },
+  "CM212|normalfirststageoflabourpartograph": {
+   "a": "cm212/pod-normalfirststageoflabourpartograph-ca1e7b21ed21.mp3",
+   "t": "cm212/pod-normalfirststageoflabourpartograph-ca1e7b21ed21.json",
+   "d": 890.4,
+   "title": "Normal first stage of labour Partograph",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ca1e7b21ed21"
+  },
+  "CM212|normalfirststageoflabourphysiology": {
+   "a": "cm212/pod-normalfirststageoflabourphysiology-47dd32deb979.mp3",
+   "t": "cm212/pod-normalfirststageoflabourphysiology-47dd32deb979.json",
+   "d": 506.6,
+   "title": "Normal first stage of labour Physiology",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "47dd32deb979"
+  },
+  "CM212|normalfirststageoflabourvaginalexamination": {
+   "a": "cm212/pod-normalfirststageoflabourvaginalexaminati-eef6a115f1c9.mp3",
+   "t": "cm212/pod-normalfirststageoflabourvaginalexaminati-eef6a115f1c9.json",
+   "d": 578.0,
+   "title": "Normal first stage of labour Vaginal Examination",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "eef6a115f1c9"
+  },
+  "CM212|normalpuerperium": {
+   "a": "cm212/pod-normalpuerperium-6abae9485e3b.mp3",
+   "t": "cm212/pod-normalpuerperium-6abae9485e3b.json",
+   "d": 386.3,
+   "title": "Normal Puerperium",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6abae9485e3b"
+  },
+  "CM212|normalsecondstageoflabourepisiotomy": {
+   "a": "cm212/pod-normalsecondstageoflabourepisiotomy-6c392aec3767.mp3",
+   "t": "cm212/pod-normalsecondstageoflabourepisiotomy-6c392aec3767.json",
+   "d": 810.7,
+   "title": "Normal second stage of labour Episiotomy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6c392aec3767"
+  },
+  "CM212|normalsecondstageoflabourmanagementof2ndstage": {
+   "a": "cm212/pod-normalsecondstageoflabourmanagementof2nd-3b3beb0b7328.mp3",
+   "t": "cm212/pod-normalsecondstageoflabourmanagementof2nd-3b3beb0b7328.json",
+   "d": 696.6,
+   "title": "Normal second stage of labour Management of 2nd stage",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3b3beb0b7328"
+  },
+  "CM212|normalthirdstageoflabourexaminationofplacenta": {
+   "a": "cm212/pod-normalthirdstageoflabourexaminationofpla-a3ae74051a86.mp3",
+   "t": "cm212/pod-normalthirdstageoflabourexaminationofpla-a3ae74051a86.json",
+   "d": 578.0,
+   "title": "Normal third stage of labour Examination of placenta",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a3ae74051a86"
+  },
+  "CM212|normalthirdstageoflabourmanagement": {
+   "a": "cm212/pod-normalthirdstageoflabourmanagement-5f4355f0a2b1.mp3",
+   "t": "cm212/pod-normalthirdstageoflabourmanagement-5f4355f0a2b1.json",
+   "d": 424.0,
+   "title": "Normal third stage of labour Management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5f4355f0a2b1"
+  },
+  "CM212|normalthirdstageoflabourphysiology": {
+   "a": "cm212/pod-normalthirdstageoflabourphysiology-691a56077eed.mp3",
+   "t": "cm212/pod-normalthirdstageoflabourphysiology-691a56077eed.json",
+   "d": 515.6,
+   "title": "Normal third stage of labour Physiology",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "691a56077eed"
+  },
+  "CM212|pharmacokineticsandpharmacodynamics": {
+   "a": "cm212/pod-pharmacokineticsandpharmacodynamics-f19fd89d61cb.mp3",
+   "t": "cm212/pod-pharmacokineticsandpharmacodynamics-f19fd89d61cb.json",
+   "d": 476.9,
+   "title": "Pharmacokinetics & Pharmacodynamics",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f19fd89d61cb"
+  },
+  "CM212|physiologyandmanagement": {
+   "a": "cm212/pod-physiologyandmanagement-2338111b355a.mp3",
+   "t": "cm212/pod-physiologyandmanagement-2338111b355a.json",
+   "d": 540.8,
+   "title": "Physiology and management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2338111b355a"
+  },
+  "CM212|physiologyofnormalpregnancy": {
+   "a": "cm212/pod-physiologyofnormalpregnancy-680f7cafcaa2.mp3",
+   "t": "cm212/pod-physiologyofnormalpregnancy-680f7cafcaa2.json",
+   "d": 876.0,
+   "title": "Physiology of Normal pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "680f7cafcaa2"
+  },
+  "CM212|postnatalclinicexamination": {
+   "a": "cm212/pod-postnatalclinicexamination-f5d31f19b926.mp3",
+   "t": "cm212/pod-postnatalclinicexamination-f5d31f19b926.json",
+   "d": 708.0,
+   "title": "Postnatal clinic/Examination",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f5d31f19b926"
+  },
+  "CM212|postnatalexercises": {
+   "a": "cm212/pod-postnatalexercises-d2785849fa0c.mp3",
+   "t": "cm212/pod-postnatalexercises-d2785849fa0c.json",
+   "d": 405.2,
+   "title": "Postnatal exercises",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d2785849fa0c"
+  },
+  "CM212|sourcesandpreparationofmedicines": {
+   "a": "cm212/pod-sourcesandpreparationofmedicines-7626bd8308f5.mp3",
+   "t": "cm212/pod-sourcesandpreparationofmedicines-7626bd8308f5.json",
+   "d": 497.5,
+   "title": "Sources and preparation of Medicines",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7626bd8308f5"
+  },
+  "CM212|terminologies": {
+   "a": "cm212/pod-terminologies-911f0e35c6aa.mp3",
+   "t": "cm212/pod-terminologies-911f0e35c6aa.json",
+   "d": 783.8,
+   "title": "Terminologies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "911f0e35c6aa"
+  },
+  "CM212|termsusedinpharmacology": {
+   "a": "cm212/pod-termsusedinpharmacology-87282534707d.mp3",
+   "t": "cm212/pod-termsusedinpharmacology-87282534707d.json",
+   "d": 456.4,
+   "title": "Terms used in Pharmacology",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "87282534707d"
+  },
+  "CM213|asphyxianeonatorum": {
+   "a": "cm213/pod-asphyxianeonatorum-208b03744c1a.mp3",
+   "t": "cm213/pod-asphyxianeonatorum-208b03744c1a.json",
+   "d": 487.1,
+   "title": "Asphyxia neonatorum",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "208b03744c1a"
+  },
+  "CM213|assessandclassifyasickchild2monthsto5years": {
+   "a": "cm213/pod-assessandclassifyasickchild2monthsto5yea-dd7fa3beb76e.mp3",
+   "t": "cm213/pod-assessandclassifyasickchild2monthsto5yea-dd7fa3beb76e.json",
+   "d": 773.7,
+   "title": "Assess and classify a sick child 2 months to 5 years",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "dd7fa3beb76e"
+  },
+  "CM213|assessandclassifyasickyounginfant02months": {
+   "a": "cm213/pod-assessandclassifyasickyounginfant02month-939c07883bf2.mp3",
+   "t": "cm213/pod-assessandclassifyasickyounginfant02month-939c07883bf2.json",
+   "d": 608.9,
+   "title": "Assess and classify a sick young infant 0-2 months",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "939c07883bf2"
+  },
+  "CM213|attributesofpalliativecare": {
+   "a": "cm213/pod-attributesofpalliativecare-55480a0c3161.mp3",
+   "t": "cm213/pod-attributesofpalliativecare-55480a0c3161.json",
+   "d": 445.1,
+   "title": "Attributes of palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "55480a0c3161"
+  },
+  "CM213|breastfeedingandeffectsonchildgrowth": {
+   "a": "cm213/pod-breastfeedingandeffectsonchildgrowth-a8b15fe3ea26.mp3",
+   "t": "cm213/pod-breastfeedingandeffectsonchildgrowth-a8b15fe3ea26.json",
+   "d": 588.4,
+   "title": "Breastfeeding & effects on child growth",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a8b15fe3ea26"
+  },
+  "CM213|careofthenewborn": {
+   "a": "cm213/pod-careofthenewborn-423e57f811c3.mp3",
+   "t": "cm213/pod-careofthenewborn-423e57f811c3.json",
+   "d": 519.9,
+   "title": "Care of the new born",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "423e57f811c3"
+  },
+  "CM213|characteristicfeaturesofanewborn": {
+   "a": "cm213/pod-characteristicfeaturesofanewborn-b3d6e077c61e.mp3",
+   "t": "cm213/pod-characteristicfeaturesofanewborn-b3d6e077c61e.json",
+   "d": 611.7,
+   "title": "Characteristic features of a newborn",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b3d6e077c61e"
+  },
+  "CM213|conceptsofhospiceandpalliativecare": {
+   "a": "cm213/pod-conceptsofhospiceandpalliativecare-c5506a9a4a4b.mp3",
+   "t": "cm213/pod-conceptsofhospiceandpalliativecare-c5506a9a4a4b.json",
+   "d": 521.0,
+   "title": "Concepts of hospice and palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c5506a9a4a4b"
+  },
+  "CM213|ethicsofattheendoflife": {
+   "a": "cm213/pod-ethicsofattheendoflife-9574bb185202.mp3",
+   "t": "cm213/pod-ethicsofattheendoflife-9574bb185202.json",
+   "d": 647.9,
+   "title": "Ethics of at the end of life",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9574bb185202"
+  },
+  "CM213|generaldangersigns": {
+   "a": "cm213/pod-generaldangersigns-a8012c7a0dfa.mp3",
+   "t": "cm213/pod-generaldangersigns-a8012c7a0dfa.json",
+   "d": 421.0,
+   "title": "General danger signs",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a8012c7a0dfa"
+  },
+  "CM213|imci": {
+   "a": "cm213/pod-imci-832f355b9ecd.mp3",
+   "t": "cm213/pod-imci-832f355b9ecd.json",
+   "d": 456.5,
+   "title": "IMCI",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "832f355b9ecd"
+  },
+  "CM213|immediateandroutinecareofthenewborn": {
+   "a": "cm213/pod-immediateandroutinecareofthenewborn-88567b03fef2.mp3",
+   "t": "cm213/pod-immediateandroutinecareofthenewborn-88567b03fef2.json",
+   "d": 450.1,
+   "title": "Immediate and routine care of the new born",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "88567b03fef2"
+  },
+  "CM213|importanceofpalliativecare": {
+   "a": "cm213/pod-importanceofpalliativecare-d8976f481439.mp3",
+   "t": "cm213/pod-importanceofpalliativecare-d8976f481439.json",
+   "d": 569.6,
+   "title": "Importance of Palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d8976f481439"
+  },
+  "CM213|jaundice": {
+   "a": "cm213/pod-jaundice-90618df33f6f.mp3",
+   "t": "cm213/pod-jaundice-90618df33f6f.json",
+   "d": 549.1,
+   "title": "Jaundice",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "90618df33f6f"
+  },
+  "CM213|legalissuesattheendoflife": {
+   "a": "cm213/pod-legalissuesattheendoflife-a3f0e0851bd3.mp3",
+   "t": "cm213/pod-legalissuesattheendoflife-a3f0e0851bd3.json",
+   "d": 615.2,
+   "title": "Legal issues at the end of life",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a3f0e0851bd3"
+  },
+  "CM213|lowbirthweightbabies": {
+   "a": "cm213/pod-lowbirthweightbabies-71b69bfc61df.mp3",
+   "t": "cm213/pod-lowbirthweightbabies-71b69bfc61df.json",
+   "d": 579.2,
+   "title": "Low birth weight babies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "71b69bfc61df"
+  },
+  "CM213|managehivaidsusingimciapproach": {
+   "a": "cm213/pod-managehivaidsusingimciapproach-08124c2e7a9f.mp3",
+   "t": "cm213/pod-managehivaidsusingimciapproach-08124c2e7a9f.json",
+   "d": 609.7,
+   "title": "Manage HIV/AIDS using IMCI approach",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "08124c2e7a9f"
+  },
+  "CM213|managementofcommonsymptoms": {
+   "a": "cm213/pod-managementofcommonsymptoms-d8e17dcb44ad.mp3",
+   "t": "cm213/pod-managementofcommonsymptoms-d8e17dcb44ad.json",
+   "d": 579.3,
+   "title": "Management of common symptoms",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d8e17dcb44ad"
+  },
+  "CM213|neonatalinfections": {
+   "a": "cm213/pod-neonatalinfections-7e2a24b694ec.mp3",
+   "t": "cm213/pod-neonatalinfections-7e2a24b694ec.json",
+   "d": 531.3,
+   "title": "Neonatal infections",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7e2a24b694ec"
+  },
+  "CM213|painmanagementinpalliativecare": {
+   "a": "cm213/pod-painmanagementinpalliativecare-74725b7612b5.mp3",
+   "t": "cm213/pod-painmanagementinpalliativecare-74725b7612b5.json",
+   "d": 696.2,
+   "title": "Pain management in palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "74725b7612b5"
+  },
+  "CM213|palliativecareemergencies": {
+   "a": "cm213/pod-palliativecareemergencies-9404c05ecb96.mp3",
+   "t": "cm213/pod-palliativecareemergencies-9404c05ecb96.json",
+   "d": 602.0,
+   "title": "Palliative care emergencies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9404c05ecb96"
+  },
+  "CM213|principlesofpalliativecare": {
+   "a": "cm213/pod-principlesofpalliativecare-23e98bea2083.mp3",
+   "t": "cm213/pod-principlesofpalliativecare-23e98bea2083.json",
+   "d": 549.8,
+   "title": "Principles of palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "23e98bea2083"
+  },
+  "CM213|psychosocialsupporttoterminallyillpatients": {
+   "a": "cm213/pod-psychosocialsupporttoterminallyillpatien-b78866d36f5f.mp3",
+   "t": "cm213/pod-psychosocialsupporttoterminallyillpatien-b78866d36f5f.json",
+   "d": 566.3,
+   "title": "Psychosocial support to terminally ill patients",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b78866d36f5f"
+  },
+  "CM213|rolesofpalliativecare": {
+   "a": "cm213/pod-rolesofpalliativecare-eb3032f0c558.mp3",
+   "t": "cm213/pod-rolesofpalliativecare-eb3032f0c558.json",
+   "d": 461.8,
+   "title": "Roles of palliative care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "eb3032f0c558"
+  },
+  "CM213|symptomsofterminallyillpatients": {
+   "a": "cm213/pod-symptomsofterminallyillpatients-1ea95d8361af.mp3",
+   "t": "cm213/pod-symptomsofterminallyillpatients-1ea95d8361af.json",
+   "d": 551.3,
+   "title": "Symptoms of terminally ill patients",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1ea95d8361af"
+  },
+  "CM221|abnormal3rdstage": {
+   "a": "cm221/pod-abnormal3rdstage-2cb572f1eb5f.mp3",
+   "t": "cm221/pod-abnormal3rdstage-2cb572f1eb5f.json",
+   "d": 530.6,
+   "title": "Abnormal 3rd stage",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2cb572f1eb5f"
+  },
+  "CM221|abnormalpuerperium": {
+   "a": "cm221/pod-abnormalpuerperium-cb0f51ba1afe.mp3",
+   "t": "cm221/pod-abnormalpuerperium-cb0f51ba1afe.json",
+   "d": 527.2,
+   "title": "Abnormal puerperium",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "cb0f51ba1afe"
+  },
+  "CM221|assisteddeliveries": {
+   "a": "cm221/pod-assisteddeliveries-b9dfd5fce9bb.mp3",
+   "t": "cm221/pod-assisteddeliveries-b9dfd5fce9bb.json",
+   "d": 358.5,
+   "title": "Assisted deliveries",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b9dfd5fce9bb"
+  },
+  "CM221|bleedinginearlypregnancy": {
+   "a": "cm221/pod-bleedinginearlypregnancy-b3e15bb198f0.mp3",
+   "t": "cm221/pod-bleedinginearlypregnancy-b3e15bb198f0.json",
+   "d": 549.7,
+   "title": "Bleeding in early pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b3e15bb198f0"
+  },
+  "CM221|bleedinginlatepregnancy": {
+   "a": "cm221/pod-bleedinginlatepregnancy-9f870737409b.mp3",
+   "t": "cm221/pod-bleedinginlatepregnancy-9f870737409b.json",
+   "d": 475.6,
+   "title": "Bleeding in late pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9f870737409b"
+  },
+  "CM221|diseasestransmissioncycle": {
+   "a": "cm221/pod-diseasestransmissioncycle-c8a00135e6d8.mp3",
+   "t": "cm221/pod-diseasestransmissioncycle-c8a00135e6d8.json",
+   "d": 366.5,
+   "title": "Diseases transmission cycle",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c8a00135e6d8"
+  },
+  "CM221|introductiontocommunicablediseases": {
+   "a": "cm221/pod-introductiontocommunicablediseases-495962009a05.mp3",
+   "t": "cm221/pod-introductiontocommunicablediseases-495962009a05.json",
+   "d": 452.0,
+   "title": "Introduction to communicable diseases",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "495962009a05"
+  },
+  "CM221|malpresentationsmalpositions": {
+   "a": "cm221/pod-malpresentationsmalpositions-266bdca2c77d.mp3",
+   "t": "cm221/pod-malpresentationsmalpositions-266bdca2c77d.json",
+   "d": 480.0,
+   "title": "Malpresentations/malpositions",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "266bdca2c77d"
+  },
+  "CM221|medicaldisordersduringpregnancy": {
+   "a": "cm221/pod-medicaldisordersduringpregnancy-fdeea1fe90f5.mp3",
+   "t": "cm221/pod-medicaldisordersduringpregnancy-fdeea1fe90f5.json",
+   "d": 528.4,
+   "title": "Medical disorders during pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fdeea1fe90f5"
+  },
+  "CM221|obstetricalemergencies": {
+   "a": "cm221/pod-obstetricalemergencies-7c8be1f3c0ea.mp3",
+   "t": "cm221/pod-obstetricalemergencies-7c8be1f3c0ea.json",
+   "d": 460.0,
+   "title": "Obstetrical emergencies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7c8be1f3c0ea"
+  },
+  "CM221|obstetricaloperations": {
+   "a": "cm221/pod-obstetricaloperations-b15dde036192.mp3",
+   "t": "cm221/pod-obstetricaloperations-b15dde036192.json",
+   "d": 498.9,
+   "title": "Obstetrical operations",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b15dde036192"
+  },
+  "CM221|prolongedlabor": {
+   "a": "cm221/pod-prolongedlabor-b27471d2c70a.mp3",
+   "t": "cm221/pod-prolongedlabor-b27471d2c70a.json",
+   "d": 386.3,
+   "title": "Prolonged labor",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b27471d2c70a"
+  },
+  "CM221|prolongedpregnancy": {
+   "a": "cm221/pod-prolongedpregnancy-c5210adaaf3f.mp3",
+   "t": "cm221/pod-prolongedpregnancy-c5210adaaf3f.json",
+   "d": 554.3,
+   "title": "Prolonged pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c5210adaaf3f"
+  },
+  "CN121|femalereproductivesystem": {
+   "a": "cn121/pod-femalereproductivesystem-5d013e1bc831.mp3",
+   "t": "cn121/pod-femalereproductivesystem-5d013e1bc831.json",
+   "d": 485.9,
+   "title": "Female Reproductive System",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5d013e1bc831"
+  },
+  "CN121|malereproductivesystem": {
+   "a": "cn121/pod-malereproductivesystem-20dc1a845a9c.mp3",
+   "t": "cn121/pod-malereproductivesystem-20dc1a845a9c.json",
+   "d": 493.6,
+   "title": "Male Reproductive System",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "20dc1a845a9c"
+  },
+  "CN121|organsofspecialsenses": {
+   "a": "cn121/pod-organsofspecialsenses-ef10ed042b8c.mp3",
+   "t": "cn121/pod-organsofspecialsenses-ef10ed042b8c.json",
+   "d": 531.9,
+   "title": "Organs of Special Senses",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ef10ed042b8c"
+  },
+  "CN121|theendocrinesystem": {
+   "a": "cn121/pod-theendocrinesystem-c699e62b78b2.mp3",
+   "t": "cn121/pod-theendocrinesystem-c699e62b78b2.json",
+   "d": 528.1,
+   "title": "The Endocrine system",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c699e62b78b2"
+  },
+  "CN121|thenervoussystem": {
+   "a": "cn121/pod-thenervoussystem-f6a11a4a580b.mp3",
+   "t": "cn121/pod-thenervoussystem-f6a11a4a580b.json",
+   "d": 629.8,
+   "title": "The Nervous system",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f6a11a4a580b"
+  },
   "CN222|acuteabdomen": {
    "a": "cn222/pod-acuteabdomen-0c220a389880.mp3",
    "t": "cn222/pod-acuteabdomen-0c220a389880.json",
@@ -3857,6 +4952,1073 @@
     "DANIEL"
    ],
    "h": "cc44cbf53cf4"
+  },
+  "CN223|assessmentofthementallyill": {
+   "a": "cn223/pod-assessmentofthementallyill-3328630e21f1.mp3",
+   "t": "cn223/pod-assessmentofthementallyill-3328630e21f1.json",
+   "d": 473.2,
+   "title": "Assessment of the mentally ill",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3328630e21f1"
+  },
+  "CN223|classificationofmentalillnesses": {
+   "a": "cn223/pod-classificationofmentalillnesses-fbfbd978931b.mp3",
+   "t": "cn223/pod-classificationofmentalillnesses-fbfbd978931b.json",
+   "d": 511.4,
+   "title": "Classification of mental illnesses",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fbfbd978931b"
+  },
+  "CN223|commonfunctionalpsychiatricdisorders": {
+   "a": "cn223/pod-commonfunctionalpsychiatricdisorders-a5e51422e624.mp3",
+   "t": "cn223/pod-commonfunctionalpsychiatricdisorders-a5e51422e624.json",
+   "d": 527.5,
+   "title": "Common functional psychiatric disorders",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a5e51422e624"
+  },
+  "CN223|commonorganicmentaldisorders": {
+   "a": "cn223/pod-commonorganicmentaldisorders-c7b41f109c06.mp3",
+   "t": "cn223/pod-commonorganicmentaldisorders-c7b41f109c06.json",
+   "d": 767.4,
+   "title": "Common organic mental disorders",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c7b41f109c06"
+  },
+  "CN223|conceptsofmentalhealthandmentalillness": {
+   "a": "cn223/pod-conceptsofmentalhealthandmentalillness-acaf323ceea9.mp3",
+   "t": "cn223/pod-conceptsofmentalhealthandmentalillness-acaf323ceea9.json",
+   "d": 570.1,
+   "title": "Concepts of mental health and mental illness",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "acaf323ceea9"
+  },
+  "CN223|etiologicalfactorsofmentalillness": {
+   "a": "cn223/pod-etiologicalfactorsofmentalillness-6b4d2c95c67d.mp3",
+   "t": "cn223/pod-etiologicalfactorsofmentalillness-6b4d2c95c67d.json",
+   "d": 477.7,
+   "title": "Etiological factors of mental illness",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6b4d2c95c67d"
+  },
+  "CN223|generalsignsandsymptomsofmentalillnesses": {
+   "a": "cn223/pod-generalsignsandsymptomsofmentalillnesses-df8c2957fd8a.mp3",
+   "t": "cn223/pod-generalsignsandsymptomsofmentalillnesses-df8c2957fd8a.json",
+   "d": 499.3,
+   "title": "General signs and symptoms of mental illnesses",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "df8c2957fd8a"
+  },
+  "CN223|healthcarewastemanagement": {
+   "a": "cn223/pod-healthcarewastemanagement-c4bb97752ab1.mp3",
+   "t": "cn223/pod-healthcarewastemanagement-c4bb97752ab1.json",
+   "d": 398.7,
+   "title": "Healthcare waste management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c4bb97752ab1"
+  },
+  "CN223|injectionsafetymethods": {
+   "a": "cn223/pod-injectionsafetymethods-6dbf6f6d62b6.mp3",
+   "t": "cn223/pod-injectionsafetymethods-6dbf6f6d62b6.json",
+   "d": 506.6,
+   "title": "Injection safety methods",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6dbf6f6d62b6"
+  },
+  "CN223|nursepatientrelationship": {
+   "a": "cn223/pod-nursepatientrelationship-5a3bedce5311.mp3",
+   "t": "cn223/pod-nursepatientrelationship-5a3bedce5311.json",
+   "d": 398.5,
+   "title": "Nurse- patient relationship",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5a3bedce5311"
+  },
+  "CN223|occupationalhealthhazardsindifferentworkplaces": {
+   "a": "cn223/pod-occupationalhealthhazardsindifferentwork-e05a775e49c5.mp3",
+   "t": "cn223/pod-occupationalhealthhazardsindifferentwork-e05a775e49c5.json",
+   "d": 369.7,
+   "title": "Occupational health hazards in different work places",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e05a775e49c5"
+  },
+  "CN223|preventionandcontrolofoccupationalhealthhazards": {
+   "a": "cn223/pod-preventionandcontrolofoccupationalhealth-0f8c1647d199.mp3",
+   "t": "cn223/pod-preventionandcontrolofoccupationalhealth-0f8c1647d199.json",
+   "d": 423.1,
+   "title": "Prevention and control of occupational health hazards",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "0f8c1647d199"
+  },
+  "CN223|referralsystem": {
+   "a": "cn223/pod-referralsystem-0784cf554980.mp3",
+   "t": "cn223/pod-referralsystem-0784cf554980.json",
+   "d": 404.9,
+   "title": "Referral system",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "0784cf554980"
+  },
+  "CN223|roleofanurseinpreventionofoccupationalhealthhazardsinworkplaces": {
+   "a": "cn223/pod-roleofanurseinpreventionofoccupationalhe-461c644f5069.mp3",
+   "t": "cn223/pod-roleofanurseinpreventionofoccupationalhe-461c644f5069.json",
+   "d": 394.5,
+   "title": "Role of a nurse in prevention of occupational health hazards in work places",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "461c644f5069"
+  },
+  "CN223|therapeuticmodalitiesinpsychiatrypsychologicalandphysicaltherapies": {
+   "a": "cn223/pod-therapeuticmodalitiesinpsychiatrypsychol-a296acb4d048.mp3",
+   "t": "cn223/pod-therapeuticmodalitiesinpsychiatrypsychol-a296acb4d048.json",
+   "d": 474.7,
+   "title": "Therapeutic modalities in psychiatry (Psychological and Physical therapies)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a296acb4d048"
+  },
+  "CN223|typesofoccupationalhealthhazards": {
+   "a": "cn223/pod-typesofoccupationalhealthhazards-8176f302cdc8.mp3",
+   "t": "cn223/pod-typesofoccupationalhealthhazards-8176f302cdc8.json",
+   "d": 474.0,
+   "title": "Types of occupational health hazards",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8176f302cdc8"
+  },
+  "CN223|workerscompensationact": {
+   "a": "cn223/pod-workerscompensationact-ce271833375c.mp3",
+   "t": "cn223/pod-workerscompensationact-ce271833375c.json",
+   "d": 460.6,
+   "title": "Workers compensation Act",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ce271833375c"
+  },
+  "CN311|anthrax": {
+   "a": "cn311/pod-anthrax-592dc88c2953.mp3",
+   "t": "cn311/pod-anthrax-592dc88c2953.json",
+   "d": 482.9,
+   "title": "Anthrax",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "592dc88c2953"
+  },
+  "CN311|brucellosis": {
+   "a": "cn311/pod-brucellosis-4352026474cd.mp3",
+   "t": "cn311/pod-brucellosis-4352026474cd.json",
+   "d": 401.0,
+   "title": "Brucellosis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4352026474cd"
+  },
+  "CN311|cataract": {
+   "a": "cn311/pod-cataract-2370fe1351f2.mp3",
+   "t": "cn311/pod-cataract-2370fe1351f2.json",
+   "d": 467.2,
+   "title": "Cataract",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2370fe1351f2"
+  },
+  "CN311|chickenpox": {
+   "a": "cn311/pod-chickenpox-ab1f3c72173a.mp3",
+   "t": "cn311/pod-chickenpox-ab1f3c72173a.json",
+   "d": 674.8,
+   "title": "Chicken Pox",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ab1f3c72173a"
+  },
+  "CN311|cholera": {
+   "a": "cn311/pod-cholera-025d5f53ec3f.mp3",
+   "t": "cn311/pod-cholera-025d5f53ec3f.json",
+   "d": 493.8,
+   "title": "Cholera",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "025d5f53ec3f"
+  },
+  "CN311|commontumoursofearnoseandthroat": {
+   "a": "cn311/pod-commontumoursofearnoseandthroat-5277acbc9229.mp3",
+   "t": "cn311/pod-commontumoursofearnoseandthroat-5277acbc9229.json",
+   "d": 447.5,
+   "title": "Common tumours of ear, nose and throat",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5277acbc9229"
+  },
+  "CN311|conjuctivitis": {
+   "a": "cn311/pod-conjuctivitis-01a4e1d8001d.mp3",
+   "t": "cn311/pod-conjuctivitis-01a4e1d8001d.json",
+   "d": 463.4,
+   "title": "Conjuctivitis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "01a4e1d8001d"
+  },
+  "CN311|cornealulcer": {
+   "a": "cn311/pod-cornealulcer-2196a34e8054.mp3",
+   "t": "cn311/pod-cornealulcer-2196a34e8054.json",
+   "d": 396.1,
+   "title": "Corneal ulcer",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2196a34e8054"
+  },
+  "CN311|diseasestransmissioncycle": {
+   "a": "cn311/pod-diseasestransmissioncycle-e28bf2a6ae76.mp3",
+   "t": "cn311/pod-diseasestransmissioncycle-e28bf2a6ae76.json",
+   "d": 582.7,
+   "title": "Diseases transmission cycle",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e28bf2a6ae76"
+  },
+  "CN311|dracunculosisguineaworm": {
+   "a": "cn311/pod-dracunculosisguineaworm-8630a2b85415.mp3",
+   "t": "cn311/pod-dracunculosisguineaworm-8630a2b85415.json",
+   "d": 414.1,
+   "title": "Dracunculosis (Guinea worm)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8630a2b85415"
+  },
+  "CN311|dysentery": {
+   "a": "cn311/pod-dysentery-8373a4554115.mp3",
+   "t": "cn311/pod-dysentery-8373a4554115.json",
+   "d": 473.4,
+   "title": "Dysentery",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8373a4554115"
+  },
+  "CN311|ebola": {
+   "a": "cn311/pod-ebola-da7a8593000c.mp3",
+   "t": "cn311/pod-ebola-da7a8593000c.json",
+   "d": 643.5,
+   "title": "Ebola",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "da7a8593000c"
+  },
+  "CN311|elephantiasisbancroftianfilariasis": {
+   "a": "cn311/pod-elephantiasisbancroftianfilariasis-4fd0600a0f72.mp3",
+   "t": "cn311/pod-elephantiasisbancroftianfilariasis-4fd0600a0f72.json",
+   "d": 431.4,
+   "title": "Elephantiasis (Bancroftian Filariasis)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4fd0600a0f72"
+  },
+  "CN311|epidemiologyofdiseases": {
+   "a": "cn311/pod-epidemiologyofdiseases-ce107d20bbc0.mp3",
+   "t": "cn311/pod-epidemiologyofdiseases-ce107d20bbc0.json",
+   "d": 610.1,
+   "title": "Epidemiology of diseases",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ce107d20bbc0"
+  },
+  "CN311|epistaxis": {
+   "a": "cn311/pod-epistaxis-460b892f2e1f.mp3",
+   "t": "cn311/pod-epistaxis-460b892f2e1f.json",
+   "d": 469.0,
+   "title": "Epistaxis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "460b892f2e1f"
+  },
+  "CN311|foreignbody": {
+   "a": "cn311/pod-foreignbody-8f6695ed1933.mp3",
+   "t": "cn311/pod-foreignbody-8f6695ed1933.json",
+   "d": 370.4,
+   "title": "Foreign body",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8f6695ed1933"
+  },
+  "CN311|gastroenteritis": {
+   "a": "cn311/pod-gastroenteritis-41fbc4f84538.mp3",
+   "t": "cn311/pod-gastroenteritis-41fbc4f84538.json",
+   "d": 629.6,
+   "title": "Gastroenteritis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "41fbc4f84538"
+  },
+  "CN311|glaucoma": {
+   "a": "cn311/pod-glaucoma-3c1040dcd492.mp3",
+   "t": "cn311/pod-glaucoma-3c1040dcd492.json",
+   "d": 436.7,
+   "title": "Glaucoma",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3c1040dcd492"
+  },
+  "CN311|helminthicdiseasesintestinalworms": {
+   "a": "cn311/pod-helminthicdiseasesintestinalworms-4976051207e9.mp3",
+   "t": "cn311/pod-helminthicdiseasesintestinalworms-4976051207e9.json",
+   "d": 420.6,
+   "title": "Helminthic diseases (Intestinal worms)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4976051207e9"
+  },
+  "CN311|hemorrhagicfevers": {
+   "a": "cn311/pod-hemorrhagicfevers-8f6f3f6eb30d.mp3",
+   "t": "cn311/pod-hemorrhagicfevers-8f6f3f6eb30d.json",
+   "d": 742.8,
+   "title": "Hemorrhagic fevers",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8f6f3f6eb30d"
+  },
+  "CN311|hepatitis": {
+   "a": "cn311/pod-hepatitis-62f0258f37fb.mp3",
+   "t": "cn311/pod-hepatitis-62f0258f37fb.json",
+   "d": 491.5,
+   "title": "Hepatitis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "62f0258f37fb"
+  },
+  "CN311|introductiontocommunicablediseases": {
+   "a": "cn311/pod-introductiontocommunicablediseases-b09e641c52cc.mp3",
+   "t": "cn311/pod-introductiontocommunicablediseases-b09e641c52cc.json",
+   "d": 720.2,
+   "title": "Introduction to communicable diseases",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b09e641c52cc"
+  },
+  "CN311|leprosy": {
+   "a": "cn311/pod-leprosy-939f4113d2af.mp3",
+   "t": "cn311/pod-leprosy-939f4113d2af.json",
+   "d": 502.5,
+   "title": "Leprosy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "939f4113d2af"
+  },
+  "CN311|malaria": {
+   "a": "cn311/pod-malaria-c95469efdb37.mp3",
+   "t": "cn311/pod-malaria-c95469efdb37.json",
+   "d": 603.3,
+   "title": "Malaria",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c95469efdb37"
+  },
+  "CN311|measles": {
+   "a": "cn311/pod-measles-ee39b8acf508.mp3",
+   "t": "cn311/pod-measles-ee39b8acf508.json",
+   "d": 358.0,
+   "title": "Measles",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ee39b8acf508"
+  },
+  "CN311|mumpsparotitis": {
+   "a": "cn311/pod-mumpsparotitis-7ca5795b8709.mp3",
+   "t": "cn311/pod-mumpsparotitis-7ca5795b8709.json",
+   "d": 614.6,
+   "title": "Mumps (Parotitis)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7ca5795b8709"
+  },
+  "CN311|onchocerciasisriverblindness": {
+   "a": "cn311/pod-onchocerciasisriverblindness-26c0618f98e7.mp3",
+   "t": "cn311/pod-onchocerciasisriverblindness-26c0618f98e7.json",
+   "d": 541.9,
+   "title": "Onchocerciasis (River blindness)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "26c0618f98e7"
+  },
+  "CN311|rabies": {
+   "a": "cn311/pod-rabies-5c71399027d7.mp3",
+   "t": "cn311/pod-rabies-5c71399027d7.json",
+   "d": 490.6,
+   "title": "Rabies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5c71399027d7"
+  },
+  "CN311|sars": {
+   "a": "cn311/pod-sars-1f3170c8b69c.mp3",
+   "t": "cn311/pod-sars-1f3170c8b69c.json",
+   "d": 492.6,
+   "title": "SARS",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1f3170c8b69c"
+  },
+  "CN311|scabies": {
+   "a": "cn311/pod-scabies-e97e4bf5a4c0.mp3",
+   "t": "cn311/pod-scabies-e97e4bf5a4c0.json",
+   "d": 452.4,
+   "title": "Scabies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e97e4bf5a4c0"
+  },
+  "CN311|schistosomiasis": {
+   "a": "cn311/pod-schistosomiasis-ea5492425409.mp3",
+   "t": "cn311/pod-schistosomiasis-ea5492425409.json",
+   "d": 478.5,
+   "title": "schistosomiasis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ea5492425409"
+  },
+  "CN311|schistosomiasissnailfeverbilharzia": {
+   "a": "cn311/pod-schistosomiasissnailfeverbilharzia-fcc27368bb80.mp3",
+   "t": "cn311/pod-schistosomiasissnailfeverbilharzia-fcc27368bb80.json",
+   "d": 490.4,
+   "title": "Schistosomiasis(Snail Fever/bilharzia)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fcc27368bb80"
+  },
+  "CN311|stye": {
+   "a": "cn311/pod-stye-e4c166829e9b.mp3",
+   "t": "cn311/pod-stye-e4c166829e9b.json",
+   "d": 441.7,
+   "title": "Stye",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e4c166829e9b"
+  },
+  "CN311|trypanosomiasissleepingsickness": {
+   "a": "cn311/pod-trypanosomiasissleepingsickness-07aed009974c.mp3",
+   "t": "cn311/pod-trypanosomiasissleepingsickness-07aed009974c.json",
+   "d": 466.9,
+   "title": "Trypanosomiasis (sleeping sickness)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "07aed009974c"
+  },
+  "CN311|tuberculosis": {
+   "a": "cn311/pod-tuberculosis-1e5ad86dcb1f.mp3",
+   "t": "cn311/pod-tuberculosis-1e5ad86dcb1f.json",
+   "d": 410.0,
+   "title": "Tuberculosis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1e5ad86dcb1f"
+  },
+  "CN311|typhoidfever": {
+   "a": "cn311/pod-typhoidfever-d2dc4e754fc2.mp3",
+   "t": "cn311/pod-typhoidfever-d2dc4e754fc2.json",
+   "d": 427.2,
+   "title": "Typhoid Fever",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d2dc4e754fc2"
+  },
+  "CN311|yellowfever": {
+   "a": "cn311/pod-yellowfever-551d098bce20.mp3",
+   "t": "cn311/pod-yellowfever-551d098bce20.json",
+   "d": 478.6,
+   "title": "Yellow Fever",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "551d098bce20"
+  },
+  "CN312|adolescentandreproductivehealth": {
+   "a": "cn312/pod-adolescentandreproductivehealth-2069ed0cf79a.mp3",
+   "t": "cn312/pod-adolescentandreproductivehealth-2069ed0cf79a.json",
+   "d": 416.0,
+   "title": "Adolescent and reproductive health",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2069ed0cf79a"
+  },
+  "CN312|adolescentfriendlyhealthservices": {
+   "a": "cn312/pod-adolescentfriendlyhealthservices-1ebe6e2d1eeb.mp3",
+   "t": "cn312/pod-adolescentfriendlyhealthservices-1ebe6e2d1eeb.json",
+   "d": 429.2,
+   "title": "Adolescent friendly health services",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1ebe6e2d1eeb"
+  },
+  "CN312|adolescenthealthanddevelopment": {
+   "a": "cn312/pod-adolescenthealthanddevelopment-f923a28d2d63.mp3",
+   "t": "cn312/pod-adolescenthealthanddevelopment-f923a28d2d63.json",
+   "d": 490.5,
+   "title": "Adolescent health and development",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f923a28d2d63"
+  },
+  "CN312|careofababyscord": {
+   "a": "cn312/pod-careofababyscord-e29622dde189.mp3",
+   "t": "cn312/pod-careofababyscord-e29622dde189.json",
+   "d": 361.7,
+   "title": "Care of a baby\u2019s cord",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e29622dde189"
+  },
+  "CN312|chancroidbalanitisandsyphilis": {
+   "a": "cn312/pod-chancroidbalanitisandsyphilis-4e9aa33997e8.mp3",
+   "t": "cn312/pod-chancroidbalanitisandsyphilis-4e9aa33997e8.json",
+   "d": 444.6,
+   "title": "Chancroid, Balanitis and Syphilis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4e9aa33997e8"
+  },
+  "CN312|communicationinguidanceandcounseling": {
+   "a": "cn312/pod-communicationinguidanceandcounseling-269a9cabd712.mp3",
+   "t": "cn312/pod-communicationinguidanceandcounseling-269a9cabd712.json",
+   "d": 528.6,
+   "title": "Communication in guidance and counseling",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "269a9cabd712"
+  },
+  "CN312|counsellingprocedureandtechniques": {
+   "a": "cn312/pod-counsellingprocedureandtechniques-c027f9e41406.mp3",
+   "t": "cn312/pod-counsellingprocedureandtechniques-c027f9e41406.json",
+   "d": 398.8,
+   "title": "Counselling procedure and Techniques",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c027f9e41406"
+  },
+  "CN312|ethicalcodesincounselling": {
+   "a": "cn312/pod-ethicalcodesincounselling-4af71967a403.mp3",
+   "t": "cn312/pod-ethicalcodesincounselling-4af71967a403.json",
+   "d": 425.8,
+   "title": "Ethical codes in counselling",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4af71967a403"
+  },
+  "CN312|examinationofplacenta": {
+   "a": "cn312/pod-examinationofplacenta-89b7de09382f.mp3",
+   "t": "cn312/pod-examinationofplacenta-89b7de09382f.json",
+   "d": 418.4,
+   "title": "Examination of placenta",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "89b7de09382f"
+  },
+  "CN312|gonorrhoeachlamydiatrichomoniasisvaginosiswartsandherpespid": {
+   "a": "cn312/pod-gonorrhoeachlamydiatrichomoniasisvaginos-39f3f960626e.mp3",
+   "t": "cn312/pod-gonorrhoeachlamydiatrichomoniasisvaginos-39f3f960626e.json",
+   "d": 505.4,
+   "title": "Gonorrhoea, Chlamydia, Trichomoniasis, Vaginosis, Warts and Herpes, PID",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "39f3f960626e"
+  },
+  "CN312|groupcounseling": {
+   "a": "cn312/pod-groupcounseling-ef41db28ae92.mp3",
+   "t": "cn312/pod-groupcounseling-ef41db28ae92.json",
+   "d": 431.5,
+   "title": "Group counseling",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ef41db28ae92"
+  },
+  "CN312|healtheducationofmothers": {
+   "a": "cn312/pod-healtheducationofmothers-07aeb6e16e01.mp3",
+   "t": "cn312/pod-healtheducationofmothers-07aeb6e16e01.json",
+   "d": 371.7,
+   "title": "Health education of mothers",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "07aeb6e16e01"
+  },
+  "CN312|hivaidsmanagement": {
+   "a": "cn312/pod-hivaidsmanagement-8df5965f44b7.mp3",
+   "t": "cn312/pod-hivaidsmanagement-8df5965f44b7.json",
+   "d": 523.0,
+   "title": "HIV/AIDS Management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8df5965f44b7"
+  },
+  "CN312|identificationofmothersatriskandtheirreferral": {
+   "a": "cn312/pod-identificationofmothersatriskandtheirref-b1613efe8bec.mp3",
+   "t": "cn312/pod-identificationofmothersatriskandtheirref-b1613efe8bec.json",
+   "d": 465.3,
+   "title": "Identification of mothers at risk and their referral",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b1613efe8bec"
+  },
+  "CN312|managementof3rdstageoflabor": {
+   "a": "cn312/pod-managementof3rdstageoflabor-558d93346f1f.mp3",
+   "t": "cn312/pod-managementof3rdstageoflabor-558d93346f1f.json",
+   "d": 367.6,
+   "title": "Management of 3rd stage of labor",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "558d93346f1f"
+  },
+  "CN312|methodsoffamilyplanning": {
+   "a": "cn312/pod-methodsoffamilyplanning-23ac1b41d63e.mp3",
+   "t": "cn312/pod-methodsoffamilyplanning-23ac1b41d63e.json",
+   "d": 530.8,
+   "title": "Methods of family planning",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "23ac1b41d63e"
+  },
+  "CN312|pillarsofsafemotherhood": {
+   "a": "cn312/pod-pillarsofsafemotherhood-f2cbf94c5107.mp3",
+   "t": "cn312/pod-pillarsofsafemotherhood-f2cbf94c5107.json",
+   "d": 484.0,
+   "title": "Pillars of safe motherhood",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f2cbf94c5107"
+  },
+  "CN312|postabortioncare": {
+   "a": "cn312/pod-postabortioncare-cb470c79a85f.mp3",
+   "t": "cn312/pod-postabortioncare-cb470c79a85f.json",
+   "d": 604.3,
+   "title": "Post abortion care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "cb470c79a85f"
+  },
+  "CN312|referralsystemformothers": {
+   "a": "cn312/pod-referralsystemformothers-de4529e64961.mp3",
+   "t": "cn312/pod-referralsystemformothers-de4529e64961.json",
+   "d": 350.9,
+   "title": "Referral system for mothers",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "de4529e64961"
+  },
+  "CN312|signsandsymptomsoflabor": {
+   "a": "cn312/pod-signsandsymptomsoflabor-d6cf64132ac5.mp3",
+   "t": "cn312/pod-signsandsymptomsoflabor-d6cf64132ac5.json",
+   "d": 448.2,
+   "title": "Signs and symptoms of Labor",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d6cf64132ac5"
+  },
+  "CN312|signsandsymptomsofpregnancy": {
+   "a": "cn312/pod-signsandsymptomsofpregnancy-6ca5dbc24be8.mp3",
+   "t": "cn312/pod-signsandsymptomsofpregnancy-6ca5dbc24be8.json",
+   "d": 412.0,
+   "title": "Signs and symptoms of Pregnancy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6ca5dbc24be8"
+  },
+  "CN312|stisintroduction": {
+   "a": "cn312/pod-stisintroduction-792043af561e.mp3",
+   "t": "cn312/pod-stisintroduction-792043af561e.json",
+   "d": 498.6,
+   "title": "STI's Introduction",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "792043af561e"
+  },
+  "CN313|businesscompetition": {
+   "a": "cn313/pod-businesscompetition-4e0f6e1d12f2.mp3",
+   "t": "cn313/pod-businesscompetition-4e0f6e1d12f2.json",
+   "d": 473.4,
+   "title": "Business competition",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4e0f6e1d12f2"
+  },
+  "CN313|businessopportunities": {
+   "a": "cn313/pod-businessopportunities-16890efe9b5a.mp3",
+   "t": "cn313/pod-businessopportunities-16890efe9b5a.json",
+   "d": 503.4,
+   "title": "Business opportunities",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "16890efe9b5a"
+  },
+  "CN313|businesssustainabilityandgrowth": {
+   "a": "cn313/pod-businesssustainabilityandgrowth-14d3c2a7522d.mp3",
+   "t": "cn313/pod-businesssustainabilityandgrowth-14d3c2a7522d.json",
+   "d": 620.6,
+   "title": "Business sustainability and growth",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "14d3c2a7522d"
+  },
+  "CN313|commonlyusedconceptsusedinhealthservicemanagement": {
+   "a": "cn313/pod-commonlyusedconceptsusedinhealthservicem-8920c8c435f5.mp3",
+   "t": "cn313/pod-commonlyusedconceptsusedinhealthservicem-8920c8c435f5.json",
+   "d": 500.9,
+   "title": "Commonly used concepts used in Health Service Management",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8920c8c435f5"
+  },
+  "CN313|communicationinhealthcare": {
+   "a": "cn313/pod-communicationinhealthcare-964fe5339262.mp3",
+   "t": "cn313/pod-communicationinhealthcare-964fe5339262.json",
+   "d": 491.6,
+   "title": "Communication in health care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "964fe5339262"
+  },
+  "CN313|conflictresolution": {
+   "a": "cn313/pod-conflictresolution-7e9b87c2ff0a.mp3",
+   "t": "cn313/pod-conflictresolution-7e9b87c2ff0a.json",
+   "d": 734.9,
+   "title": "Conflict resolution",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7e9b87c2ff0a"
+  },
+  "CN313|customercare": {
+   "a": "cn313/pod-customercare-2de9b2123b07.mp3",
+   "t": "cn313/pod-customercare-2de9b2123b07.json",
+   "d": 573.7,
+   "title": "Customer care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "2de9b2123b07"
+  },
+  "CN313|decisionmakingandcriticalthinking": {
+   "a": "cn313/pod-decisionmakingandcriticalthinking-d962f67bcba9.mp3",
+   "t": "cn313/pod-decisionmakingandcriticalthinking-d962f67bcba9.json",
+   "d": 481.2,
+   "title": "Decision-making and critical thinking",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d962f67bcba9"
+  },
+  "CN313|delegation": {
+   "a": "cn313/pod-delegation-bbf35edce702.mp3",
+   "t": "cn313/pod-delegation-bbf35edce702.json",
+   "d": 593.9,
+   "title": "Delegation",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "bbf35edce702"
+  },
+  "CN313|entrepreneurshipskills": {
+   "a": "cn313/pod-entrepreneurshipskills-343510125867.mp3",
+   "t": "cn313/pod-entrepreneurshipskills-343510125867.json",
+   "d": 524.3,
+   "title": "Entrepreneurship skills",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "343510125867"
+  },
+  "CN313|managementofhealthfacilityresources": {
+   "a": "cn313/pod-managementofhealthfacilityresources-a04c4635413a.mp3",
+   "t": "cn313/pod-managementofhealthfacilityresources-a04c4635413a.json",
+   "d": 544.8,
+   "title": "Management of health facility resources",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a04c4635413a"
+  },
+  "CN313|managementrolesinahealthfacility": {
+   "a": "cn313/pod-managementrolesinahealthfacility-044388596f8b.mp3",
+   "t": "cn313/pod-managementrolesinahealthfacility-044388596f8b.json",
+   "d": 801.3,
+   "title": "Management roles in a health facility",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "044388596f8b"
+  },
+  "CN313|marketinghealthservices": {
+   "a": "cn313/pod-marketinghealthservices-8a4258e87ea3.mp3",
+   "t": "cn313/pod-marketinghealthservices-8a4258e87ea3.json",
+   "d": 590.3,
+   "title": "Marketing Health Services",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8a4258e87ea3"
+  },
+  "CN313|monitoringandevaluatingabusiness": {
+   "a": "cn313/pod-monitoringandevaluatingabusiness-4f1da62abc8b.mp3",
+   "t": "cn313/pod-monitoringandevaluatingabusiness-4f1da62abc8b.json",
+   "d": 586.8,
+   "title": "Monitoring and evaluating a business",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4f1da62abc8b"
+  },
+  "CN313|motivation": {
+   "a": "cn313/pod-motivation-c8026db66582.mp3",
+   "t": "cn313/pod-motivation-c8026db66582.json",
+   "d": 527.1,
+   "title": "Motivation",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c8026db66582"
+  },
+  "CN313|publicrelationsinhealthservicedelivery": {
+   "a": "cn313/pod-publicrelationsinhealthservicedelivery-4e13d224db9f.mp3",
+   "t": "cn313/pod-publicrelationsinhealthservicedelivery-4e13d224db9f.json",
+   "d": 448.5,
+   "title": "Public relations in health service delivery",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4e13d224db9f"
+  },
+  "CN313|settingupabusiness": {
+   "a": "cn313/pod-settingupabusiness-bbbe1f42d47c.mp3",
+   "t": "cn313/pod-settingupabusiness-bbbe1f42d47c.json",
+   "d": 521.8,
+   "title": "Setting up a Business",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "bbbe1f42d47c"
+  },
+  "CN313|sustainabledevelopmentgoalssdgs": {
+   "a": "cn313/pod-sustainabledevelopmentgoalssdgs-3aa68e127159.mp3",
+   "t": "cn313/pod-sustainabledevelopmentgoalssdgs-3aa68e127159.json",
+   "d": 752.7,
+   "title": "Sustainable Development Goals (SDGs)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3aa68e127159"
+  },
+  "CN313|teambuilding": {
+   "a": "cn313/pod-teambuilding-11bce190f786.mp3",
+   "t": "cn313/pod-teambuilding-11bce190f786.json",
+   "d": 709.6,
+   "title": "Team Building",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "11bce190f786"
+  },
+  "CN313|typesofbusinessenterprises": {
+   "a": "cn313/pod-typesofbusinessenterprises-bad004df3208.mp3",
+   "t": "cn313/pod-typesofbusinessenterprises-bad004df3208.json",
+   "d": 489.7,
+   "title": "Types of business enterprises",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "bad004df3208"
+  },
+  "CN313|ugandahealthsector": {
+   "a": "cn313/pod-ugandahealthsector-71256473c913.mp3",
+   "t": "cn313/pod-ugandahealthsector-71256473c913.json",
+   "d": 530.8,
+   "title": "Uganda Health Sector",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "71256473c913"
   }
  }
 }
