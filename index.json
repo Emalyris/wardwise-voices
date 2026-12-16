@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-15",
+ "made": "2026-12-16",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-392dd2c0bc74.mp3",
@@ -2327,39 +2327,39 @@
    "h": "be49a6424bb1"
   },
   "CN222|apneainchildren": {
-   "a": "cn222/apneainchildren-7ace39a92e46.mp3",
-   "t": "cn222/apneainchildren-7ace39a92e46.json",
-   "d": 1486.0,
+   "a": "cn222/apneainchildren-f3282fa2bb3a.mp3",
+   "t": "cn222/apneainchildren-f3282fa2bb3a.json",
+   "d": 1467.6,
    "title": "Apnea in Children",
-   "h": "7ace39a92e46"
+   "h": "f3282fa2bb3a"
   },
   "CN222|asthmainchildren": {
-   "a": "cn222/asthmainchildren-a7a199cc4f25.mp3",
-   "t": "cn222/asthmainchildren-a7a199cc4f25.json",
-   "d": 1257.6,
+   "a": "cn222/asthmainchildren-ab7c09fff7c2.mp3",
+   "t": "cn222/asthmainchildren-ab7c09fff7c2.json",
+   "d": 1249.6,
    "title": "Asthma in Children",
-   "h": "a7a199cc4f25"
+   "h": "ab7c09fff7c2"
   },
   "CN222|braintumorsandneuroblastoma": {
-   "a": "cn222/braintumorsandneuroblastoma-822d0dbc291a.mp3",
-   "t": "cn222/braintumorsandneuroblastoma-822d0dbc291a.json",
-   "d": 1129.4,
+   "a": "cn222/braintumorsandneuroblastoma-41b8871f5682.mp3",
+   "t": "cn222/braintumorsandneuroblastoma-41b8871f5682.json",
+   "d": 1120.7,
    "title": "Brain Tumors and Neuroblastoma",
-   "h": "822d0dbc291a"
+   "h": "41b8871f5682"
   },
   "CN222|breastcancer": {
-   "a": "cn222/breastcancer-ab0db284bd76.mp3",
-   "t": "cn222/breastcancer-ab0db284bd76.json",
-   "d": 449.8,
+   "a": "cn222/breastcancer-6ec45d60307d.mp3",
+   "t": "cn222/breastcancer-6ec45d60307d.json",
+   "d": 442.9,
    "title": "Breast cancer",
-   "h": "ab0db284bd76"
+   "h": "6ec45d60307d"
   },
   "CN222|bronchopulmonarydysplasia": {
-   "a": "cn222/bronchopulmonarydysplasia-9190d1d1345f.mp3",
-   "t": "cn222/bronchopulmonarydysplasia-9190d1d1345f.json",
-   "d": 1619.1,
+   "a": "cn222/bronchopulmonarydysplasia-ccd8a0fbd4ac.mp3",
+   "t": "cn222/bronchopulmonarydysplasia-ccd8a0fbd4ac.json",
+   "d": 1607.3,
    "title": "Bronchopulmonary Dysplasia",
-   "h": "9190d1d1345f"
+   "h": "ccd8a0fbd4ac"
   },
   "CN222|burns": {
    "a": "cn222/burns-600e950bdbb3.mp3",
@@ -2397,25 +2397,25 @@
    "h": "3cdb49167f33"
   },
   "CN222|congenitaltoxoplasmosis": {
-   "a": "cn222/congenitaltoxoplasmosis-3f8611856b9c.mp3",
-   "t": "cn222/congenitaltoxoplasmosis-3f8611856b9c.json",
-   "d": 575.7,
+   "a": "cn222/congenitaltoxoplasmosis-8305191a586d.mp3",
+   "t": "cn222/congenitaltoxoplasmosis-8305191a586d.json",
+   "d": 567.9,
    "title": "Congenital Toxoplasmosis",
-   "h": "3f8611856b9c"
+   "h": "8305191a586d"
   },
   "CN222|conjunctivitis": {
-   "a": "cn222/conjunctivitis-5d25e11ab15b.mp3",
-   "t": "cn222/conjunctivitis-5d25e11ab15b.json",
-   "d": 912.9,
+   "a": "cn222/conjunctivitis-217e71a7215f.mp3",
+   "t": "cn222/conjunctivitis-217e71a7215f.json",
+   "d": 902.5,
    "title": "Conjunctivitis",
-   "h": "5d25e11ab15b"
+   "h": "217e71a7215f"
   },
   "CN222|diarrheainchildren": {
-   "a": "cn222/diarrheainchildren-5b21a7929d15.mp3",
-   "t": "cn222/diarrheainchildren-5b21a7929d15.json",
-   "d": 927.8,
+   "a": "cn222/diarrheainchildren-39338a61facc.mp3",
+   "t": "cn222/diarrheainchildren-39338a61facc.json",
+   "d": 918.1,
    "title": "Diarrhea in Children",
-   "h": "5b21a7929d15"
+   "h": "39338a61facc"
   },
   "CN222|ebola": {
    "a": "cn222/ebola-c6b16a93c4b8.mp3",
@@ -2453,53 +2453,53 @@
    "h": "d2157bf4cf4b"
   },
   "CN222|genitalurinarytrauma": {
-   "a": "cn222/genitalurinarytrauma-1e16c182d92a.mp3",
-   "t": "cn222/genitalurinarytrauma-1e16c182d92a.json",
-   "d": 557.5,
+   "a": "cn222/genitalurinarytrauma-0017ddaed516.mp3",
+   "t": "cn222/genitalurinarytrauma-0017ddaed516.json",
+   "d": 549.0,
    "title": "Genital urinary Trauma",
-   "h": "1e16c182d92a"
+   "h": "0017ddaed516"
   },
   "CN222|gitcongenitalabnormalities": {
-   "a": "cn222/gitcongenitalabnormalities-4d519f310598.mp3",
-   "t": "cn222/gitcongenitalabnormalities-4d519f310598.json",
-   "d": 493.5,
+   "a": "cn222/gitcongenitalabnormalities-59b30c4390c5.mp3",
+   "t": "cn222/gitcongenitalabnormalities-59b30c4390c5.json",
+   "d": 486.3,
    "title": "GIT Congenital Abnormalities",
-   "h": "4d519f310598"
+   "h": "59b30c4390c5"
   },
   "CN222|goiter": {
-   "a": "cn222/goiter-e2b69171ba21.mp3",
-   "t": "cn222/goiter-e2b69171ba21.json",
-   "d": 663.3,
+   "a": "cn222/goiter-fc46db0486bf.mp3",
+   "t": "cn222/goiter-fc46db0486bf.json",
+   "d": 653.2,
    "title": "Goiter",
-   "h": "e2b69171ba21"
+   "h": "fc46db0486bf"
   },
   "CN222|headinjury": {
-   "a": "cn222/headinjury-f935ecec7873.mp3",
-   "t": "cn222/headinjury-f935ecec7873.json",
-   "d": 581.9,
+   "a": "cn222/headinjury-8943bb82e998.mp3",
+   "t": "cn222/headinjury-8943bb82e998.json",
+   "d": 574.8,
    "title": "Head Injury",
-   "h": "f935ecec7873"
+   "h": "8943bb82e998"
   },
   "CN222|hearingimpairment": {
-   "a": "cn222/hearingimpairment-9aee7cdf1c3d.mp3",
-   "t": "cn222/hearingimpairment-9aee7cdf1c3d.json",
-   "d": 819.2,
+   "a": "cn222/hearingimpairment-012ef86e10f5.mp3",
+   "t": "cn222/hearingimpairment-012ef86e10f5.json",
+   "d": 806.2,
    "title": "Hearing impairment",
-   "h": "9aee7cdf1c3d"
+   "h": "012ef86e10f5"
   },
   "CN222|hivaidsinchildren": {
-   "a": "cn222/hivaidsinchildren-492a153d97ad.mp3",
-   "t": "cn222/hivaidsinchildren-492a153d97ad.json",
-   "d": 658.9,
+   "a": "cn222/hivaidsinchildren-ab19a8cb799e.mp3",
+   "t": "cn222/hivaidsinchildren-ab19a8cb799e.json",
+   "d": 648.1,
    "title": "HIV/AIDS in children",
-   "h": "492a153d97ad"
+   "h": "ab19a8cb799e"
   },
   "CN222|hodgkinsdisease": {
-   "a": "cn222/hodgkinsdisease-5b6eb29d021b.mp3",
-   "t": "cn222/hodgkinsdisease-5b6eb29d021b.json",
-   "d": 933.0,
-   "title": "Hodgkin's disease",
-   "h": "5b6eb29d021b"
+   "a": "cn222/hodgkinsdisease-c5992d4adf9e.mp3",
+   "t": "cn222/hodgkinsdisease-c5992d4adf9e.json",
+   "d": 925.4,
+   "title": "Hodgkin\u2019s disease",
+   "h": "c5992d4adf9e"
   },
   "CN222|hypoxicischemicencephalopathy": {
    "a": "cn222/hypoxicischemicencephalopathy-420e4e08fd19.mp3",
@@ -2537,25 +2537,25 @@
    "h": "02d99eb9e4b4"
   },
   "CN222|introandleukemia": {
-   "a": "cn222/introandleukemia-2822754ab521.mp3",
-   "t": "cn222/introandleukemia-2822754ab521.json",
-   "d": 1214.6,
+   "a": "cn222/introandleukemia-d11c4a126b24.mp3",
+   "t": "cn222/introandleukemia-d11c4a126b24.json",
+   "d": 1206.9,
    "title": "Intro & Leukemia",
-   "h": "2822754ab521"
+   "h": "d11c4a126b24"
   },
   "CN222|introductiontotheskeletalsysteminchildren": {
-   "a": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.mp3",
-   "t": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.json",
-   "d": 396.8,
+   "a": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.mp3",
+   "t": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.json",
+   "d": 385.1,
    "title": "Introduction to the Skeletal System in Children",
-   "h": "540ab0d8ca18"
+   "h": "7a3e57fc01a5"
   },
   "CN222|lungabscess": {
-   "a": "cn222/lungabscess-eca846a39d5b.mp3",
-   "t": "cn222/lungabscess-eca846a39d5b.json",
-   "d": 528.2,
+   "a": "cn222/lungabscess-b4031c1edbec.mp3",
+   "t": "cn222/lungabscess-b4031c1edbec.json",
+   "d": 518.7,
    "title": "Lung abscess",
-   "h": "eca846a39d5b"
+   "h": "b4031c1edbec"
   },
   "CN222|malaria": {
    "a": "cn222/malaria-33d2ce394b4f.mp3",
@@ -2593,39 +2593,39 @@
    "h": "aa1e05c8dc95"
   },
   "CN222|nephriticsyndrome": {
-   "a": "cn222/nephriticsyndrome-11732a787218.mp3",
-   "t": "cn222/nephriticsyndrome-11732a787218.json",
-   "d": 661.2,
+   "a": "cn222/nephriticsyndrome-15bd4bc20871.mp3",
+   "t": "cn222/nephriticsyndrome-15bd4bc20871.json",
+   "d": 650.0,
    "title": "Nephritic Syndrome",
-   "h": "11732a787218"
+   "h": "15bd4bc20871"
   },
   "CN222|nephroticsyndrome": {
-   "a": "cn222/nephroticsyndrome-c6f53e879738.mp3",
-   "t": "cn222/nephroticsyndrome-c6f53e879738.json",
-   "d": 776.7,
+   "a": "cn222/nephroticsyndrome-efb2dbf5bdb8.mp3",
+   "t": "cn222/nephroticsyndrome-efb2dbf5bdb8.json",
+   "d": 768.3,
    "title": "Nephrotic Syndrome",
-   "h": "c6f53e879738"
+   "h": "efb2dbf5bdb8"
   },
   "CN222|osteogenesisimperfectaoi": {
-   "a": "cn222/osteogenesisimperfectaoi-c61e7c387b42.mp3",
-   "t": "cn222/osteogenesisimperfectaoi-c61e7c387b42.json",
-   "d": 1045.5,
+   "a": "cn222/osteogenesisimperfectaoi-726a20132a2a.mp3",
+   "t": "cn222/osteogenesisimperfectaoi-726a20132a2a.json",
+   "d": 1037.7,
    "title": "Osteogenesis Imperfecta (OI)",
-   "h": "c61e7c387b42"
+   "h": "726a20132a2a"
   },
   "CN222|osteomyelitis": {
-   "a": "cn222/osteomyelitis-a1a4f6395821.mp3",
-   "t": "cn222/osteomyelitis-a1a4f6395821.json",
-   "d": 834.0,
+   "a": "cn222/osteomyelitis-26f75d7db65f.mp3",
+   "t": "cn222/osteomyelitis-26f75d7db65f.json",
+   "d": 823.8,
    "title": "Osteomyelitis",
-   "h": "a1a4f6395821"
+   "h": "26f75d7db65f"
   },
   "CN222|osteopeniaofprematurity": {
-   "a": "cn222/osteopeniaofprematurity-2f818eba9c3e.mp3",
-   "t": "cn222/osteopeniaofprematurity-2f818eba9c3e.json",
-   "d": 868.0,
+   "a": "cn222/osteopeniaofprematurity-bd3a4e987c55.mp3",
+   "t": "cn222/osteopeniaofprematurity-bd3a4e987c55.json",
+   "d": 859.9,
    "title": "Osteopenia of Prematurity",
-   "h": "2f818eba9c3e"
+   "h": "bd3a4e987c55"
   },
   "CN222|otitismedia": {
    "a": "cn222/otitismedia-117aaee24ac7.mp3",
@@ -2642,18 +2642,18 @@
    "h": "05cf7a17ada3"
   },
   "CN222|perinealabsess": {
-   "a": "cn222/perinealabsess-ff19dfc08d70.mp3",
-   "t": "cn222/perinealabsess-ff19dfc08d70.json",
-   "d": 590.6,
+   "a": "cn222/perinealabsess-c525b47f92c4.mp3",
+   "t": "cn222/perinealabsess-c525b47f92c4.json",
+   "d": 581.5,
    "title": "Perineal absess",
-   "h": "ff19dfc08d70"
+   "h": "c525b47f92c4"
   },
   "CN222|pleuraleffusion": {
-   "a": "cn222/pleuraleffusion-b2aeac44e95a.mp3",
-   "t": "cn222/pleuraleffusion-b2aeac44e95a.json",
-   "d": 533.2,
+   "a": "cn222/pleuraleffusion-6cf2ed87747c.mp3",
+   "t": "cn222/pleuraleffusion-6cf2ed87747c.json",
+   "d": 524.6,
    "title": "Pleural effusion",
-   "h": "b2aeac44e95a"
+   "h": "6cf2ed87747c"
   },
   "CN222|pneumoniainchildren": {
    "a": "cn222/pneumoniainchildren-3daeff1f576e.mp3",
@@ -2691,18 +2691,18 @@
    "h": "6ae2e91bec09"
   },
   "CN222|rupturedspleen": {
-   "a": "cn222/rupturedspleen-0ee9dad57c7c.mp3",
-   "t": "cn222/rupturedspleen-0ee9dad57c7c.json",
-   "d": 560.4,
+   "a": "cn222/rupturedspleen-c3c58438c374.mp3",
+   "t": "cn222/rupturedspleen-c3c58438c374.json",
+   "d": 548.6,
    "title": "Ruptured Spleen",
-   "h": "0ee9dad57c7c"
+   "h": "c3c58438c374"
   },
   "CN222|sicklecelldisease": {
-   "a": "cn222/sicklecelldisease-be74682ac653.mp3",
-   "t": "cn222/sicklecelldisease-be74682ac653.json",
-   "d": 766.5,
+   "a": "cn222/sicklecelldisease-ee646417bc91.mp3",
+   "t": "cn222/sicklecelldisease-ee646417bc91.json",
+   "d": 757.9,
    "title": "Sickle Cell Disease",
-   "h": "be74682ac653"
+   "h": "ee646417bc91"
   },
   "CN222|strabismus": {
    "a": "cn222/strabismus-7534ae259bcf.mp3",
@@ -2747,11 +2747,11 @@
    "h": "4a5c3f839a3b"
   },
   "CN222|wilmstumornephroblastoma": {
-   "a": "cn222/wilmstumornephroblastoma-8411ddc53953.mp3",
-   "t": "cn222/wilmstumornephroblastoma-8411ddc53953.json",
-   "d": 913.2,
+   "a": "cn222/wilmstumornephroblastoma-e261f1f3f062.mp3",
+   "t": "cn222/wilmstumornephroblastoma-e261f1f3f062.json",
+   "d": 904.0,
    "title": "Wilms Tumor (Nephroblastoma)",
-   "h": "8411ddc53953"
+   "h": "e261f1f3f062"
   },
   "CN223|assessmentofthementallyill": {
    "a": "cn223/assessmentofthementallyill-860ad47c72b8.mp3",
@@ -2809,33 +2809,96 @@
    "title": "Healthcare waste management",
    "h": "0f304a739ab6"
   },
+  "CN223|injectionsafetymethods": {
+   "a": "cn223/injectionsafetymethods-73de7f79d48d.mp3",
+   "t": "cn223/injectionsafetymethods-73de7f79d48d.json",
+   "d": 356.1,
+   "title": "Injection safety methods",
+   "h": "73de7f79d48d"
+  },
+  "CN223|nursepatientrelationship": {
+   "a": "cn223/nursepatientrelationship-6e9ec90980d4.mp3",
+   "t": "cn223/nursepatientrelationship-6e9ec90980d4.json",
+   "d": 358.7,
+   "title": "Nurse- patient relationship",
+   "h": "6e9ec90980d4"
+  },
+  "CN223|occupationalhealthhazardsindifferentworkplaces": {
+   "a": "cn223/occupationalhealthhazardsindifferentwork-a9cea13cb5c2.mp3",
+   "t": "cn223/occupationalhealthhazardsindifferentwork-a9cea13cb5c2.json",
+   "d": 407.0,
+   "title": "Occupational health hazards in different work places",
+   "h": "a9cea13cb5c2"
+  },
+  "CN223|preventionandcontrolofoccupationalhealthhazards": {
+   "a": "cn223/preventionandcontrolofoccupationalhealth-26f86ee429d1.mp3",
+   "t": "cn223/preventionandcontrolofoccupationalhealth-26f86ee429d1.json",
+   "d": 458.7,
+   "title": "Prevention and control of occupational health hazards",
+   "h": "26f86ee429d1"
+  },
+  "CN223|referralsystem": {
+   "a": "cn223/referralsystem-757e51e610f8.mp3",
+   "t": "cn223/referralsystem-757e51e610f8.json",
+   "d": 339.6,
+   "title": "Referral system",
+   "h": "757e51e610f8"
+  },
+  "CN223|roleofanurseinpreventionofoccupationalhealthhazardsinworkplaces": {
+   "a": "cn223/roleofanurseinpreventionofoccupationalhe-47b744576765.mp3",
+   "t": "cn223/roleofanurseinpreventionofoccupationalhe-47b744576765.json",
+   "d": 301.3,
+   "title": "Role of a nurse in prevention of occupational health hazards in work places",
+   "h": "47b744576765"
+  },
+  "CN223|substancealcoholabuse": {
+   "a": "cn223/substancealcoholabuse-0c9526dd9c2f.mp3",
+   "t": "cn223/substancealcoholabuse-0c9526dd9c2f.json",
+   "d": 408.0,
+   "title": "Substance/alcohol abuse",
+   "h": "0c9526dd9c2f"
+  },
+  "CN223|therapeuticenvironment": {
+   "a": "cn223/therapeuticenvironment-806714f26e66.mp3",
+   "t": "cn223/therapeuticenvironment-806714f26e66.json",
+   "d": 314.3,
+   "title": "Therapeutic environment",
+   "h": "806714f26e66"
+  },
+  "CN223|workerscompensationact": {
+   "a": "cn223/workerscompensationact-57f8865a19bc.mp3",
+   "t": "cn223/workerscompensationact-57f8865a19bc.json",
+   "d": 718.1,
+   "title": "Workers compensation Act",
+   "h": "57f8865a19bc"
+  },
   "CN311|anthrax": {
-   "a": "cn311/anthrax-e89c0148e29e.mp3",
-   "t": "cn311/anthrax-e89c0148e29e.json",
-   "d": 369.7,
+   "a": "cn311/anthrax-c00e1ae398ac.mp3",
+   "t": "cn311/anthrax-c00e1ae398ac.json",
+   "d": 431.6,
    "title": "Anthrax",
-   "h": "e89c0148e29e"
+   "h": "c00e1ae398ac"
   },
   "CN311|brucellosis": {
-   "a": "cn311/brucellosis-1b045ee2829a.mp3",
-   "t": "cn311/brucellosis-1b045ee2829a.json",
-   "d": 319.4,
+   "a": "cn311/brucellosis-ba70878d41f5.mp3",
+   "t": "cn311/brucellosis-ba70878d41f5.json",
+   "d": 266.9,
    "title": "Brucellosis",
-   "h": "1b045ee2829a"
+   "h": "ba70878d41f5"
   },
   "CN311|cataract": {
-   "a": "cn311/cataract-c477e5437264.mp3",
-   "t": "cn311/cataract-c477e5437264.json",
-   "d": 909.8,
+   "a": "cn311/cataract-25a6b0af01ae.mp3",
+   "t": "cn311/cataract-25a6b0af01ae.json",
+   "d": 458.9,
    "title": "Cataract",
-   "h": "c477e5437264"
+   "h": "25a6b0af01ae"
   },
   "CN311|chickenpox": {
-   "a": "cn311/chickenpox-b6419c02b042.mp3",
-   "t": "cn311/chickenpox-b6419c02b042.json",
-   "d": 360.1,
+   "a": "cn311/chickenpox-30242fd34861.mp3",
+   "t": "cn311/chickenpox-30242fd34861.json",
+   "d": 520.5,
    "title": "Chicken Pox",
-   "h": "b6419c02b042"
+   "h": "30242fd34861"
   },
   "CN311|cholera": {
    "a": "cn311/cholera-ece1c7f75073.mp3",
