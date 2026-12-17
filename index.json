@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-16",
+ "made": "2026-12-17",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-392dd2c0bc74.mp3",
@@ -2383,18 +2383,18 @@
    "h": "82899e9ac992"
   },
   "CN222|congenitalcataracts": {
-   "a": "cn222/congenitalcataracts-4618ead1f879.mp3",
-   "t": "cn222/congenitalcataracts-4618ead1f879.json",
-   "d": 722.9,
+   "a": "cn222/congenitalcataracts-04ba5112c05f.mp3",
+   "t": "cn222/congenitalcataracts-04ba5112c05f.json",
+   "d": 715.3,
    "title": "Congenital Cataracts",
-   "h": "4618ead1f879"
+   "h": "04ba5112c05f"
   },
   "CN222|congenitalglaucomaandretinoblastoma": {
-   "a": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.mp3",
-   "t": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.json",
-   "d": 826.2,
+   "a": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.mp3",
+   "t": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.json",
+   "d": 814.6,
    "title": "Congenital Glaucoma & Retinoblastoma",
-   "h": "3cdb49167f33"
+   "h": "620b9df432af"
   },
   "CN222|congenitaltoxoplasmosis": {
    "a": "cn222/congenitaltoxoplasmosis-8305191a586d.mp3",
@@ -2411,18 +2411,18 @@
    "h": "217e71a7215f"
   },
   "CN222|diarrheainchildren": {
-   "a": "cn222/diarrheainchildren-39338a61facc.mp3",
-   "t": "cn222/diarrheainchildren-39338a61facc.json",
-   "d": 918.1,
+   "a": "cn222/diarrheainchildren-5b21a7929d15.mp3",
+   "t": "cn222/diarrheainchildren-5b21a7929d15.json",
+   "d": 927.8,
    "title": "Diarrhea in Children",
-   "h": "39338a61facc"
+   "h": "5b21a7929d15"
   },
   "CN222|ebola": {
-   "a": "cn222/ebola-c6b16a93c4b8.mp3",
-   "t": "cn222/ebola-c6b16a93c4b8.json",
-   "d": 698.8,
+   "a": "cn222/ebola-4fc789e4e785.mp3",
+   "t": "cn222/ebola-4fc789e4e785.json",
+   "d": 707.8,
    "title": "Ebola",
-   "h": "c6b16a93c4b8"
+   "h": "4fc789e4e785"
   },
   "CN222|educatemothersonpreventionofaccidents": {
    "a": "cn222/educatemothersonpreventionofaccidents-8b275b3817ef.mp3",
@@ -2453,18 +2453,18 @@
    "h": "d2157bf4cf4b"
   },
   "CN222|genitalurinarytrauma": {
-   "a": "cn222/genitalurinarytrauma-0017ddaed516.mp3",
-   "t": "cn222/genitalurinarytrauma-0017ddaed516.json",
-   "d": 549.0,
+   "a": "cn222/genitalurinarytrauma-1e16c182d92a.mp3",
+   "t": "cn222/genitalurinarytrauma-1e16c182d92a.json",
+   "d": 557.5,
    "title": "Genital urinary Trauma",
-   "h": "0017ddaed516"
+   "h": "1e16c182d92a"
   },
   "CN222|gitcongenitalabnormalities": {
-   "a": "cn222/gitcongenitalabnormalities-59b30c4390c5.mp3",
-   "t": "cn222/gitcongenitalabnormalities-59b30c4390c5.json",
-   "d": 486.3,
+   "a": "cn222/gitcongenitalabnormalities-4d519f310598.mp3",
+   "t": "cn222/gitcongenitalabnormalities-4d519f310598.json",
+   "d": 493.5,
    "title": "GIT Congenital Abnormalities",
-   "h": "59b30c4390c5"
+   "h": "4d519f310598"
   },
   "CN222|goiter": {
    "a": "cn222/goiter-fc46db0486bf.mp3",
@@ -2523,18 +2523,18 @@
    "h": "4e9f168a1d90"
   },
   "CN222|intestinalworms": {
-   "a": "cn222/intestinalworms-ad14ae701dd1.mp3",
-   "t": "cn222/intestinalworms-ad14ae701dd1.json",
-   "d": 779.0,
+   "a": "cn222/intestinalworms-9f80269974b9.mp3",
+   "t": "cn222/intestinalworms-9f80269974b9.json",
+   "d": 768.9,
    "title": "Intestinal Worms",
-   "h": "ad14ae701dd1"
+   "h": "9f80269974b9"
   },
   "CN222|intracranialhemorrhage": {
-   "a": "cn222/intracranialhemorrhage-02d99eb9e4b4.mp3",
-   "t": "cn222/intracranialhemorrhage-02d99eb9e4b4.json",
-   "d": 711.4,
+   "a": "cn222/intracranialhemorrhage-dfc0d13ae506.mp3",
+   "t": "cn222/intracranialhemorrhage-dfc0d13ae506.json",
+   "d": 703.2,
    "title": "Intracranial Hemorrhage",
-   "h": "02d99eb9e4b4"
+   "h": "dfc0d13ae506"
   },
   "CN222|introandleukemia": {
    "a": "cn222/introandleukemia-d11c4a126b24.mp3",
@@ -2551,18 +2551,18 @@
    "h": "7a3e57fc01a5"
   },
   "CN222|lungabscess": {
-   "a": "cn222/lungabscess-b4031c1edbec.mp3",
-   "t": "cn222/lungabscess-b4031c1edbec.json",
-   "d": 518.7,
+   "a": "cn222/lungabscess-eca846a39d5b.mp3",
+   "t": "cn222/lungabscess-eca846a39d5b.json",
+   "d": 528.2,
    "title": "Lung abscess",
-   "h": "b4031c1edbec"
+   "h": "eca846a39d5b"
   },
   "CN222|malaria": {
-   "a": "cn222/malaria-33d2ce394b4f.mp3",
-   "t": "cn222/malaria-33d2ce394b4f.json",
-   "d": 819.5,
+   "a": "cn222/malaria-03bb121f900d.mp3",
+   "t": "cn222/malaria-03bb121f900d.json",
+   "d": 829.8,
    "title": "Malaria",
-   "h": "33d2ce394b4f"
+   "h": "03bb121f900d"
   },
   "CN222|malnutrition": {
    "a": "cn222/malnutrition-be4c10bd4ebd.mp3",
@@ -2593,18 +2593,18 @@
    "h": "aa1e05c8dc95"
   },
   "CN222|nephriticsyndrome": {
-   "a": "cn222/nephriticsyndrome-15bd4bc20871.mp3",
-   "t": "cn222/nephriticsyndrome-15bd4bc20871.json",
-   "d": 650.0,
+   "a": "cn222/nephriticsyndrome-11732a787218.mp3",
+   "t": "cn222/nephriticsyndrome-11732a787218.json",
+   "d": 661.2,
    "title": "Nephritic Syndrome",
-   "h": "15bd4bc20871"
+   "h": "11732a787218"
   },
   "CN222|nephroticsyndrome": {
-   "a": "cn222/nephroticsyndrome-efb2dbf5bdb8.mp3",
-   "t": "cn222/nephroticsyndrome-efb2dbf5bdb8.json",
-   "d": 768.3,
+   "a": "cn222/nephroticsyndrome-c6f53e879738.mp3",
+   "t": "cn222/nephroticsyndrome-c6f53e879738.json",
+   "d": 776.7,
    "title": "Nephrotic Syndrome",
-   "h": "efb2dbf5bdb8"
+   "h": "c6f53e879738"
   },
   "CN222|osteogenesisimperfectaoi": {
    "a": "cn222/osteogenesisimperfectaoi-726a20132a2a.mp3",
@@ -2677,18 +2677,18 @@
    "h": "877782629ce0"
   },
   "CN222|respiratorydistresssyndrome": {
-   "a": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.mp3",
-   "t": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.json",
-   "d": 1225.8,
+   "a": "cn222/respiratorydistresssyndrome-a1771e3177ea.mp3",
+   "t": "cn222/respiratorydistresssyndrome-a1771e3177ea.json",
+   "d": 1206.7,
    "title": "Respiratory Distress Syndrome",
-   "h": "a1dbf3ce0189"
+   "h": "a1771e3177ea"
   },
   "CN222|rheumaticheartdisease": {
-   "a": "cn222/rheumaticheartdisease-6ae2e91bec09.mp3",
-   "t": "cn222/rheumaticheartdisease-6ae2e91bec09.json",
-   "d": 872.5,
+   "a": "cn222/rheumaticheartdisease-1bd8d01d4130.mp3",
+   "t": "cn222/rheumaticheartdisease-1bd8d01d4130.json",
+   "d": 863.1,
    "title": "Rheumatic Heart Disease",
-   "h": "6ae2e91bec09"
+   "h": "1bd8d01d4130"
   },
   "CN222|rupturedspleen": {
    "a": "cn222/rupturedspleen-c3c58438c374.mp3",
@@ -2712,11 +2712,11 @@
    "h": "7534ae259bcf"
   },
   "CN222|thyrotoxicosisthyroidectomy": {
-   "a": "cn222/thyrotoxicosisthyroidectomy-32c595a9af0b.mp3",
-   "t": "cn222/thyrotoxicosisthyroidectomy-32c595a9af0b.json",
-   "d": 686.0,
+   "a": "cn222/thyrotoxicosisthyroidectomy-b1de5cd9126d.mp3",
+   "t": "cn222/thyrotoxicosisthyroidectomy-b1de5cd9126d.json",
+   "d": 695.1,
    "title": "Thyrotoxicosis/thyroidectomy",
-   "h": "32c595a9af0b"
+   "h": "b1de5cd9126d"
   },
   "CN222|tonsillitistonsillectomy": {
    "a": "cn222/tonsillitistonsillectomy-9d70d9980c21.mp3",
@@ -2747,11 +2747,11 @@
    "h": "4a5c3f839a3b"
   },
   "CN222|wilmstumornephroblastoma": {
-   "a": "cn222/wilmstumornephroblastoma-e261f1f3f062.mp3",
-   "t": "cn222/wilmstumornephroblastoma-e261f1f3f062.json",
-   "d": 904.0,
+   "a": "cn222/wilmstumornephroblastoma-8411ddc53953.mp3",
+   "t": "cn222/wilmstumornephroblastoma-8411ddc53953.json",
+   "d": 913.2,
    "title": "Wilms Tumor (Nephroblastoma)",
-   "h": "e261f1f3f062"
+   "h": "8411ddc53953"
   },
   "CN223|assessmentofthementallyill": {
    "a": "cn223/assessmentofthementallyill-860ad47c72b8.mp3",
@@ -2873,11 +2873,11 @@
    "h": "57f8865a19bc"
   },
   "CN311|anthrax": {
-   "a": "cn311/anthrax-c00e1ae398ac.mp3",
-   "t": "cn311/anthrax-c00e1ae398ac.json",
-   "d": 431.6,
+   "a": "cn311/anthrax-e89c0148e29e.mp3",
+   "t": "cn311/anthrax-e89c0148e29e.json",
+   "d": 369.7,
    "title": "Anthrax",
-   "h": "c00e1ae398ac"
+   "h": "e89c0148e29e"
   },
   "CN311|brucellosis": {
    "a": "cn311/brucellosis-ba70878d41f5.mp3",
@@ -2901,18 +2901,25 @@
    "h": "30242fd34861"
   },
   "CN311|cholera": {
-   "a": "cn311/cholera-ece1c7f75073.mp3",
-   "t": "cn311/cholera-ece1c7f75073.json",
-   "d": 673.5,
+   "a": "cn311/cholera-3bddf48d7b24.mp3",
+   "t": "cn311/cholera-3bddf48d7b24.json",
+   "d": 368.8,
    "title": "Cholera",
-   "h": "ece1c7f75073"
+   "h": "3bddf48d7b24"
   },
   "CN311|commontumoursofearnoseandthroat": {
-   "a": "cn311/commontumoursofearnoseandthroat-198800d707a2.mp3",
-   "t": "cn311/commontumoursofearnoseandthroat-198800d707a2.json",
-   "d": 1681.3,
+   "a": "cn311/commontumoursofearnoseandthroat-b46c0310869f.mp3",
+   "t": "cn311/commontumoursofearnoseandthroat-b46c0310869f.json",
+   "d": 400.3,
    "title": "Common tumours of ear, nose and throat",
-   "h": "198800d707a2"
+   "h": "b46c0310869f"
+  },
+  "CN311|conjuctivitis": {
+   "a": "cn311/conjuctivitis-a5e87fd9f64c.mp3",
+   "t": "cn311/conjuctivitis-a5e87fd9f64c.json",
+   "d": 382.0,
+   "title": "Conjuctivitis",
+   "h": "a5e87fd9f64c"
   },
   "CN311|conjunctivitis": {
    "a": "cn311/conjunctivitis-afa974d95b5c.mp3",
@@ -2922,46 +2929,46 @@
    "h": "afa974d95b5c"
   },
   "CN311|cornealulcer": {
-   "a": "cn311/cornealulcer-aadc4750c146.mp3",
-   "t": "cn311/cornealulcer-aadc4750c146.json",
-   "d": 654.2,
+   "a": "cn311/cornealulcer-dda91706701c.mp3",
+   "t": "cn311/cornealulcer-dda91706701c.json",
+   "d": 375.7,
    "title": "Corneal ulcer",
-   "h": "aadc4750c146"
+   "h": "dda91706701c"
   },
   "CN311|diseasestransmissioncycle": {
-   "a": "cn311/diseasestransmissioncycle-fe9857794235.mp3",
-   "t": "cn311/diseasestransmissioncycle-fe9857794235.json",
-   "d": 266.4,
+   "a": "cn311/diseasestransmissioncycle-2337bb198571.mp3",
+   "t": "cn311/diseasestransmissioncycle-2337bb198571.json",
+   "d": 446.8,
    "title": "Diseases transmission cycle",
-   "h": "fe9857794235"
+   "h": "2337bb198571"
   },
   "CN311|dracunculosisguineaworm": {
-   "a": "cn311/dracunculosisguineaworm-5f60525d57da.mp3",
-   "t": "cn311/dracunculosisguineaworm-5f60525d57da.json",
-   "d": 295.3,
+   "a": "cn311/dracunculosisguineaworm-30be6a3cea60.mp3",
+   "t": "cn311/dracunculosisguineaworm-30be6a3cea60.json",
+   "d": 355.6,
    "title": "Dracunculosis (Guinea worm)",
-   "h": "5f60525d57da"
+   "h": "30be6a3cea60"
   },
   "CN311|dysentery": {
-   "a": "cn311/dysentery-2d177a145077.mp3",
-   "t": "cn311/dysentery-2d177a145077.json",
-   "d": 819.0,
+   "a": "cn311/dysentery-398cd14023f6.mp3",
+   "t": "cn311/dysentery-398cd14023f6.json",
+   "d": 404.3,
    "title": "Dysentery",
-   "h": "2d177a145077"
+   "h": "398cd14023f6"
   },
   "CN311|ebola": {
-   "a": "cn311/ebola-c23e73db0b08.mp3",
-   "t": "cn311/ebola-c23e73db0b08.json",
-   "d": 364.7,
+   "a": "cn311/ebola-7395499c4978.mp3",
+   "t": "cn311/ebola-7395499c4978.json",
+   "d": 461.3,
    "title": "Ebola",
-   "h": "c23e73db0b08"
+   "h": "7395499c4978"
   },
   "CN311|elephantiasisbancroftianfilariasis": {
-   "a": "cn311/elephantiasisbancroftianfilariasis-2cb094063ba3.mp3",
-   "t": "cn311/elephantiasisbancroftianfilariasis-2cb094063ba3.json",
-   "d": 348.4,
+   "a": "cn311/elephantiasisbancroftianfilariasis-0f3ca38b460d.mp3",
+   "t": "cn311/elephantiasisbancroftianfilariasis-0f3ca38b460d.json",
+   "d": 308.2,
    "title": "Elephantiasis (Bancroftian Filariasis)",
-   "h": "2cb094063ba3"
+   "h": "0f3ca38b460d"
   },
   "CN311|epidemiologyofdiseases": {
    "a": "cn311/epidemiologyofdiseases-222b150287ff.mp3",
@@ -3020,88 +3027,95 @@
    "h": "af6968bf4693"
   },
   "CN311|hemorrhagicfevers": {
-   "a": "cn311/hemorrhagicfevers-93167b96542c.mp3",
-   "t": "cn311/hemorrhagicfevers-93167b96542c.json",
-   "d": 294.3,
+   "a": "cn311/hemorrhagicfevers-59962ce362ea.mp3",
+   "t": "cn311/hemorrhagicfevers-59962ce362ea.json",
+   "d": 669.1,
    "title": "Hemorrhagic fevers",
-   "h": "93167b96542c"
+   "h": "59962ce362ea"
   },
   "CN311|hepatitis": {
-   "a": "cn311/hepatitis-a468a6c647f7.mp3",
-   "t": "cn311/hepatitis-a468a6c647f7.json",
-   "d": 786.6,
+   "a": "cn311/hepatitis-4ce2a291a0ea.mp3",
+   "t": "cn311/hepatitis-4ce2a291a0ea.json",
+   "d": 434.9,
    "title": "Hepatitis",
-   "h": "a468a6c647f7"
+   "h": "4ce2a291a0ea"
   },
   "CN311|introductiontocommunicablediseases": {
-   "a": "cn311/introductiontocommunicablediseases-d70f5f953ce4.mp3",
-   "t": "cn311/introductiontocommunicablediseases-d70f5f953ce4.json",
-   "d": 478.6,
+   "a": "cn311/introductiontocommunicablediseases-7c6fd175abdc.mp3",
+   "t": "cn311/introductiontocommunicablediseases-7c6fd175abdc.json",
+   "d": 1022.6,
    "title": "Introduction to communicable diseases",
-   "h": "d70f5f953ce4"
+   "h": "7c6fd175abdc"
   },
   "CN311|leprosy": {
-   "a": "cn311/leprosy-19d5fa60c463.mp3",
-   "t": "cn311/leprosy-19d5fa60c463.json",
-   "d": 478.6,
+   "a": "cn311/leprosy-8193de9e9ce2.mp3",
+   "t": "cn311/leprosy-8193de9e9ce2.json",
+   "d": 506.4,
    "title": "Leprosy",
-   "h": "19d5fa60c463"
+   "h": "8193de9e9ce2"
   },
   "CN311|malaria": {
-   "a": "cn311/malaria-35a2a4f7f79c.mp3",
-   "t": "cn311/malaria-35a2a4f7f79c.json",
-   "d": 1262.6,
+   "a": "cn311/malaria-13ecacca3c50.mp3",
+   "t": "cn311/malaria-13ecacca3c50.json",
+   "d": 556.5,
    "title": "Malaria",
-   "h": "35a2a4f7f79c"
+   "h": "13ecacca3c50"
   },
   "CN311|measles": {
-   "a": "cn311/measles-92737747a830.mp3",
-   "t": "cn311/measles-92737747a830.json",
-   "d": 450.3,
+   "a": "cn311/measles-86e4c53b20fc.mp3",
+   "t": "cn311/measles-86e4c53b20fc.json",
+   "d": 459.8,
    "title": "Measles",
-   "h": "92737747a830"
+   "h": "86e4c53b20fc"
   },
   "CN311|mumpsparotitis": {
-   "a": "cn311/mumpsparotitis-9fb5c112dd3d.mp3",
-   "t": "cn311/mumpsparotitis-9fb5c112dd3d.json",
-   "d": 336.9,
+   "a": "cn311/mumpsparotitis-cce9f22d9b8a.mp3",
+   "t": "cn311/mumpsparotitis-cce9f22d9b8a.json",
+   "d": 509.4,
    "title": "Mumps (Parotitis)",
-   "h": "9fb5c112dd3d"
+   "h": "cce9f22d9b8a"
   },
   "CN311|onchocerciasisriverblindness": {
-   "a": "cn311/onchocerciasisriverblindness-c3e8aea19efa.mp3",
-   "t": "cn311/onchocerciasisriverblindness-c3e8aea19efa.json",
-   "d": 332.2,
+   "a": "cn311/onchocerciasisriverblindness-ec24960b1a43.mp3",
+   "t": "cn311/onchocerciasisriverblindness-ec24960b1a43.json",
+   "d": 391.6,
    "title": "Onchocerciasis (River blindness)",
-   "h": "c3e8aea19efa"
+   "h": "ec24960b1a43"
   },
   "CN311|rabies": {
-   "a": "cn311/rabies-2b1adc3f48cc.mp3",
-   "t": "cn311/rabies-2b1adc3f48cc.json",
-   "d": 844.9,
+   "a": "cn311/rabies-48a25acc8744.mp3",
+   "t": "cn311/rabies-48a25acc8744.json",
+   "d": 460.0,
    "title": "Rabies",
-   "h": "2b1adc3f48cc"
+   "h": "48a25acc8744"
   },
   "CN311|sars": {
-   "a": "cn311/sars-4bc81c10dfc2.mp3",
-   "t": "cn311/sars-4bc81c10dfc2.json",
-   "d": 346.5,
+   "a": "cn311/sars-f6196eb54ada.mp3",
+   "t": "cn311/sars-f6196eb54ada.json",
+   "d": 365.4,
    "title": "SARS",
-   "h": "4bc81c10dfc2"
+   "h": "f6196eb54ada"
   },
   "CN311|scabies": {
-   "a": "cn311/scabies-e8e0410e8367.mp3",
-   "t": "cn311/scabies-e8e0410e8367.json",
-   "d": 475.1,
+   "a": "cn311/scabies-09c5bd4097ba.mp3",
+   "t": "cn311/scabies-09c5bd4097ba.json",
+   "d": 382.0,
    "title": "Scabies",
-   "h": "e8e0410e8367"
+   "h": "09c5bd4097ba"
+  },
+  "CN311|schistosomiasis": {
+   "a": "cn311/schistosomiasis-1fd8192c6c16.mp3",
+   "t": "cn311/schistosomiasis-1fd8192c6c16.json",
+   "d": 358.7,
+   "title": "schistosomiasis",
+   "h": "1fd8192c6c16"
   },
   "CN311|schistosomiasissnailfeverbilharzia": {
-   "a": "cn311/schistosomiasissnailfeverbilharzia-d8a9ec71a9b2.mp3",
-   "t": "cn311/schistosomiasissnailfeverbilharzia-d8a9ec71a9b2.json",
-   "d": 311.9,
-   "title": "Schistosomiasis (Snail Fever/bilharzia)",
-   "h": "d8a9ec71a9b2"
+   "a": "cn311/schistosomiasissnailfeverbilharzia-e698c5c8da7c.mp3",
+   "t": "cn311/schistosomiasissnailfeverbilharzia-e698c5c8da7c.json",
+   "d": 351.3,
+   "title": "Schistosomiasis(Snail Fever/bilharzia)",
+   "h": "e698c5c8da7c"
   },
   "CN311|stye": {
    "a": "cn311/stye-2c9b7f9449e1.mp3",
