@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-17",
+ "made": "2026-12-18",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-392dd2c0bc74.mp3",
@@ -1914,11 +1914,11 @@
    "h": "31dca58a724e"
   },
   "CN213|characteristicfeaturesofanormalinfantandchild": {
-   "a": "cn213/characteristicfeaturesofanormalinfantand-0ba32f3b9eac.mp3",
-   "t": "cn213/characteristicfeaturesofanormalinfantand-0ba32f3b9eac.json",
-   "d": 872.6,
+   "a": "cn213/characteristicfeaturesofanormalinfantand-aab3433ba313.mp3",
+   "t": "cn213/characteristicfeaturesofanormalinfantand-aab3433ba313.json",
+   "d": 815.4,
    "title": "Characteristic features of a normal infant and child",
-   "h": "0ba32f3b9eac"
+   "h": "aab3433ba313"
   },
   "CN213|childgrowthanddevelopment": {
    "a": "cn213/childgrowthanddevelopment-d04ca4309ed0.mp3",
@@ -2369,11 +2369,11 @@
    "h": "600e950bdbb3"
   },
   "CN222|choleraoutbreak": {
-   "a": "cn222/choleraoutbreak-6dad38fe8901.mp3",
-   "t": "cn222/choleraoutbreak-6dad38fe8901.json",
-   "d": 1094.4,
+   "a": "cn222/choleraoutbreak-0cabd0ffd32f.mp3",
+   "t": "cn222/choleraoutbreak-0cabd0ffd32f.json",
+   "d": 1087.2,
    "title": "Cholera Outbreak",
-   "h": "6dad38fe8901"
+   "h": "0cabd0ffd32f"
   },
   "CN222|commonhealthproblemsduringchildhood": {
    "a": "cn222/commonhealthproblemsduringchildhood-82899e9ac992.mp3",
@@ -2383,32 +2383,32 @@
    "h": "82899e9ac992"
   },
   "CN222|congenitalcataracts": {
-   "a": "cn222/congenitalcataracts-04ba5112c05f.mp3",
-   "t": "cn222/congenitalcataracts-04ba5112c05f.json",
-   "d": 715.3,
+   "a": "cn222/congenitalcataracts-4618ead1f879.mp3",
+   "t": "cn222/congenitalcataracts-4618ead1f879.json",
+   "d": 722.9,
    "title": "Congenital Cataracts",
-   "h": "04ba5112c05f"
+   "h": "4618ead1f879"
   },
   "CN222|congenitalglaucomaandretinoblastoma": {
-   "a": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.mp3",
-   "t": "cn222/congenitalglaucomaandretinoblastoma-620b9df432af.json",
-   "d": 814.6,
+   "a": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.mp3",
+   "t": "cn222/congenitalglaucomaandretinoblastoma-3cdb49167f33.json",
+   "d": 826.2,
    "title": "Congenital Glaucoma & Retinoblastoma",
-   "h": "620b9df432af"
+   "h": "3cdb49167f33"
   },
   "CN222|congenitaltoxoplasmosis": {
-   "a": "cn222/congenitaltoxoplasmosis-8305191a586d.mp3",
-   "t": "cn222/congenitaltoxoplasmosis-8305191a586d.json",
-   "d": 567.9,
+   "a": "cn222/congenitaltoxoplasmosis-3f8611856b9c.mp3",
+   "t": "cn222/congenitaltoxoplasmosis-3f8611856b9c.json",
+   "d": 575.7,
    "title": "Congenital Toxoplasmosis",
-   "h": "8305191a586d"
+   "h": "3f8611856b9c"
   },
   "CN222|conjunctivitis": {
-   "a": "cn222/conjunctivitis-217e71a7215f.mp3",
-   "t": "cn222/conjunctivitis-217e71a7215f.json",
-   "d": 902.5,
+   "a": "cn222/conjunctivitis-5d25e11ab15b.mp3",
+   "t": "cn222/conjunctivitis-5d25e11ab15b.json",
+   "d": 912.9,
    "title": "Conjunctivitis",
-   "h": "217e71a7215f"
+   "h": "5d25e11ab15b"
   },
   "CN222|diarrheainchildren": {
    "a": "cn222/diarrheainchildren-5b21a7929d15.mp3",
@@ -2453,18 +2453,18 @@
    "h": "d2157bf4cf4b"
   },
   "CN222|genitalurinarytrauma": {
-   "a": "cn222/genitalurinarytrauma-1e16c182d92a.mp3",
-   "t": "cn222/genitalurinarytrauma-1e16c182d92a.json",
-   "d": 557.5,
+   "a": "cn222/genitalurinarytrauma-0017ddaed516.mp3",
+   "t": "cn222/genitalurinarytrauma-0017ddaed516.json",
+   "d": 549.0,
    "title": "Genital urinary Trauma",
-   "h": "1e16c182d92a"
+   "h": "0017ddaed516"
   },
   "CN222|gitcongenitalabnormalities": {
-   "a": "cn222/gitcongenitalabnormalities-4d519f310598.mp3",
-   "t": "cn222/gitcongenitalabnormalities-4d519f310598.json",
-   "d": 493.5,
+   "a": "cn222/gitcongenitalabnormalities-59b30c4390c5.mp3",
+   "t": "cn222/gitcongenitalabnormalities-59b30c4390c5.json",
+   "d": 486.3,
    "title": "GIT Congenital Abnormalities",
-   "h": "4d519f310598"
+   "h": "59b30c4390c5"
   },
   "CN222|goiter": {
    "a": "cn222/goiter-fc46db0486bf.mp3",
@@ -2509,11 +2509,11 @@
    "h": "420e4e08fd19"
   },
   "CN222|infectionofthebreast": {
-   "a": "cn222/infectionofthebreast-544eaf006dc6.mp3",
-   "t": "cn222/infectionofthebreast-544eaf006dc6.json",
-   "d": 482.7,
+   "a": "cn222/infectionofthebreast-d6ca8426aaa2.mp3",
+   "t": "cn222/infectionofthebreast-d6ca8426aaa2.json",
+   "d": 474.5,
    "title": "Infection of the breast",
-   "h": "544eaf006dc6"
+   "h": "d6ca8426aaa2"
   },
   "CN222|integratedmanagementofchildhoodillnesses": {
    "a": "cn222/integratedmanagementofchildhoodillnesses-4e9f168a1d90.mp3",
@@ -2523,32 +2523,32 @@
    "h": "4e9f168a1d90"
   },
   "CN222|intestinalworms": {
-   "a": "cn222/intestinalworms-9f80269974b9.mp3",
-   "t": "cn222/intestinalworms-9f80269974b9.json",
-   "d": 768.9,
+   "a": "cn222/intestinalworms-ad14ae701dd1.mp3",
+   "t": "cn222/intestinalworms-ad14ae701dd1.json",
+   "d": 779.0,
    "title": "Intestinal Worms",
-   "h": "9f80269974b9"
+   "h": "ad14ae701dd1"
   },
   "CN222|intracranialhemorrhage": {
-   "a": "cn222/intracranialhemorrhage-dfc0d13ae506.mp3",
-   "t": "cn222/intracranialhemorrhage-dfc0d13ae506.json",
-   "d": 703.2,
+   "a": "cn222/intracranialhemorrhage-02d99eb9e4b4.mp3",
+   "t": "cn222/intracranialhemorrhage-02d99eb9e4b4.json",
+   "d": 711.4,
    "title": "Intracranial Hemorrhage",
-   "h": "dfc0d13ae506"
+   "h": "02d99eb9e4b4"
   },
   "CN222|introandleukemia": {
-   "a": "cn222/introandleukemia-d11c4a126b24.mp3",
-   "t": "cn222/introandleukemia-d11c4a126b24.json",
-   "d": 1206.9,
+   "a": "cn222/introandleukemia-2822754ab521.mp3",
+   "t": "cn222/introandleukemia-2822754ab521.json",
+   "d": 1214.6,
    "title": "Intro & Leukemia",
-   "h": "d11c4a126b24"
+   "h": "2822754ab521"
   },
   "CN222|introductiontotheskeletalsysteminchildren": {
-   "a": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.mp3",
-   "t": "cn222/introductiontotheskeletalsysteminchildre-7a3e57fc01a5.json",
-   "d": 385.1,
+   "a": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.mp3",
+   "t": "cn222/introductiontotheskeletalsysteminchildre-540ab0d8ca18.json",
+   "d": 396.8,
    "title": "Introduction to the Skeletal System in Children",
-   "h": "7a3e57fc01a5"
+   "h": "540ab0d8ca18"
   },
   "CN222|lungabscess": {
    "a": "cn222/lungabscess-eca846a39d5b.mp3",
@@ -2600,11 +2600,11 @@
    "h": "11732a787218"
   },
   "CN222|nephroticsyndrome": {
-   "a": "cn222/nephroticsyndrome-c6f53e879738.mp3",
-   "t": "cn222/nephroticsyndrome-c6f53e879738.json",
-   "d": 776.7,
+   "a": "cn222/nephroticsyndrome-efb2dbf5bdb8.mp3",
+   "t": "cn222/nephroticsyndrome-efb2dbf5bdb8.json",
+   "d": 768.3,
    "title": "Nephrotic Syndrome",
-   "h": "c6f53e879738"
+   "h": "efb2dbf5bdb8"
   },
   "CN222|osteogenesisimperfectaoi": {
    "a": "cn222/osteogenesisimperfectaoi-726a20132a2a.mp3",
@@ -2656,18 +2656,18 @@
    "h": "6cf2ed87747c"
   },
   "CN222|pneumoniainchildren": {
-   "a": "cn222/pneumoniainchildren-3daeff1f576e.mp3",
-   "t": "cn222/pneumoniainchildren-3daeff1f576e.json",
-   "d": 1317.7,
+   "a": "cn222/pneumoniainchildren-a83e81312bb1.mp3",
+   "t": "cn222/pneumoniainchildren-a83e81312bb1.json",
+   "d": 1304.4,
    "title": "Pneumonia in Children",
-   "h": "3daeff1f576e"
+   "h": "a83e81312bb1"
   },
   "CN222|providefirstaidmanagementofvariousaccidentsinchildren": {
-   "a": "cn222/providefirstaidmanagementofvariousaccide-8d92fd68191c.mp3",
-   "t": "cn222/providefirstaidmanagementofvariousaccide-8d92fd68191c.json",
-   "d": 720.9,
+   "a": "cn222/providefirstaidmanagementofvariousaccide-58029f3c3ace.mp3",
+   "t": "cn222/providefirstaidmanagementofvariousaccide-58029f3c3ace.json",
+   "d": 711.7,
    "title": "Provide first aid management of various accidents in children",
-   "h": "8d92fd68191c"
+   "h": "58029f3c3ace"
   },
   "CN222|rectalprolapse": {
    "a": "cn222/rectalprolapse-877782629ce0.mp3",
@@ -2677,32 +2677,32 @@
    "h": "877782629ce0"
   },
   "CN222|respiratorydistresssyndrome": {
-   "a": "cn222/respiratorydistresssyndrome-a1771e3177ea.mp3",
-   "t": "cn222/respiratorydistresssyndrome-a1771e3177ea.json",
-   "d": 1206.7,
+   "a": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.mp3",
+   "t": "cn222/respiratorydistresssyndrome-a1dbf3ce0189.json",
+   "d": 1225.8,
    "title": "Respiratory Distress Syndrome",
-   "h": "a1771e3177ea"
+   "h": "a1dbf3ce0189"
   },
   "CN222|rheumaticheartdisease": {
-   "a": "cn222/rheumaticheartdisease-1bd8d01d4130.mp3",
-   "t": "cn222/rheumaticheartdisease-1bd8d01d4130.json",
-   "d": 863.1,
+   "a": "cn222/rheumaticheartdisease-6ae2e91bec09.mp3",
+   "t": "cn222/rheumaticheartdisease-6ae2e91bec09.json",
+   "d": 872.5,
    "title": "Rheumatic Heart Disease",
-   "h": "1bd8d01d4130"
+   "h": "6ae2e91bec09"
   },
   "CN222|rupturedspleen": {
-   "a": "cn222/rupturedspleen-c3c58438c374.mp3",
-   "t": "cn222/rupturedspleen-c3c58438c374.json",
-   "d": 548.6,
+   "a": "cn222/rupturedspleen-0ee9dad57c7c.mp3",
+   "t": "cn222/rupturedspleen-0ee9dad57c7c.json",
+   "d": 560.4,
    "title": "Ruptured Spleen",
-   "h": "c3c58438c374"
+   "h": "0ee9dad57c7c"
   },
   "CN222|sicklecelldisease": {
-   "a": "cn222/sicklecelldisease-ee646417bc91.mp3",
-   "t": "cn222/sicklecelldisease-ee646417bc91.json",
-   "d": 757.9,
+   "a": "cn222/sicklecelldisease-be74682ac653.mp3",
+   "t": "cn222/sicklecelldisease-be74682ac653.json",
+   "d": 766.5,
    "title": "Sickle Cell Disease",
-   "h": "ee646417bc91"
+   "h": "be74682ac653"
   },
   "CN222|strabismus": {
    "a": "cn222/strabismus-7534ae259bcf.mp3",
@@ -2943,32 +2943,32 @@
    "h": "2337bb198571"
   },
   "CN311|dracunculosisguineaworm": {
-   "a": "cn311/dracunculosisguineaworm-30be6a3cea60.mp3",
-   "t": "cn311/dracunculosisguineaworm-30be6a3cea60.json",
-   "d": 355.6,
+   "a": "cn311/dracunculosisguineaworm-5f60525d57da.mp3",
+   "t": "cn311/dracunculosisguineaworm-5f60525d57da.json",
+   "d": 295.3,
    "title": "Dracunculosis (Guinea worm)",
-   "h": "30be6a3cea60"
+   "h": "5f60525d57da"
   },
   "CN311|dysentery": {
-   "a": "cn311/dysentery-398cd14023f6.mp3",
-   "t": "cn311/dysentery-398cd14023f6.json",
-   "d": 404.3,
+   "a": "cn311/dysentery-2d177a145077.mp3",
+   "t": "cn311/dysentery-2d177a145077.json",
+   "d": 819.0,
    "title": "Dysentery",
-   "h": "398cd14023f6"
+   "h": "2d177a145077"
   },
   "CN311|ebola": {
-   "a": "cn311/ebola-7395499c4978.mp3",
-   "t": "cn311/ebola-7395499c4978.json",
-   "d": 461.3,
+   "a": "cn311/ebola-c23e73db0b08.mp3",
+   "t": "cn311/ebola-c23e73db0b08.json",
+   "d": 364.7,
    "title": "Ebola",
-   "h": "7395499c4978"
+   "h": "c23e73db0b08"
   },
   "CN311|elephantiasisbancroftianfilariasis": {
-   "a": "cn311/elephantiasisbancroftianfilariasis-0f3ca38b460d.mp3",
-   "t": "cn311/elephantiasisbancroftianfilariasis-0f3ca38b460d.json",
-   "d": 308.2,
+   "a": "cn311/elephantiasisbancroftianfilariasis-2cb094063ba3.mp3",
+   "t": "cn311/elephantiasisbancroftianfilariasis-2cb094063ba3.json",
+   "d": 348.4,
    "title": "Elephantiasis (Bancroftian Filariasis)",
-   "h": "0f3ca38b460d"
+   "h": "2cb094063ba3"
   },
   "CN311|epidemiologyofdiseases": {
    "a": "cn311/epidemiologyofdiseases-222b150287ff.mp3",
@@ -2992,11 +2992,11 @@
    "h": "ccca4dbdf053"
   },
   "CN311|foreignbodiesinearnoseandthroat": {
-   "a": "cn311/foreignbodiesinearnoseandthroat-bbd962c39922.mp3",
-   "t": "cn311/foreignbodiesinearnoseandthroat-bbd962c39922.json",
-   "d": 404.3,
+   "a": "cn311/foreignbodiesinearnoseandthroat-48334905f4a6.mp3",
+   "t": "cn311/foreignbodiesinearnoseandthroat-48334905f4a6.json",
+   "d": 404.4,
    "title": "Foreign bodies in ear, nose and throat",
-   "h": "bbd962c39922"
+   "h": "48334905f4a6"
   },
   "CN311|foreignbody": {
    "a": "cn311/foreignbody-cfe1d92a08d9.mp3",
@@ -3083,25 +3083,25 @@
    "h": "ec24960b1a43"
   },
   "CN311|rabies": {
-   "a": "cn311/rabies-48a25acc8744.mp3",
-   "t": "cn311/rabies-48a25acc8744.json",
-   "d": 460.0,
+   "a": "cn311/rabies-2b1adc3f48cc.mp3",
+   "t": "cn311/rabies-2b1adc3f48cc.json",
+   "d": 844.9,
    "title": "Rabies",
-   "h": "48a25acc8744"
+   "h": "2b1adc3f48cc"
   },
   "CN311|sars": {
-   "a": "cn311/sars-f6196eb54ada.mp3",
-   "t": "cn311/sars-f6196eb54ada.json",
-   "d": 365.4,
+   "a": "cn311/sars-4bc81c10dfc2.mp3",
+   "t": "cn311/sars-4bc81c10dfc2.json",
+   "d": 346.5,
    "title": "SARS",
-   "h": "f6196eb54ada"
+   "h": "4bc81c10dfc2"
   },
   "CN311|scabies": {
-   "a": "cn311/scabies-09c5bd4097ba.mp3",
-   "t": "cn311/scabies-09c5bd4097ba.json",
-   "d": 382.0,
+   "a": "cn311/scabies-e8e0410e8367.mp3",
+   "t": "cn311/scabies-e8e0410e8367.json",
+   "d": 475.1,
    "title": "Scabies",
-   "h": "09c5bd4097ba"
+   "h": "e8e0410e8367"
   },
   "CN311|schistosomiasis": {
    "a": "cn311/schistosomiasis-1fd8192c6c16.mp3",
@@ -3111,11 +3111,11 @@
    "h": "1fd8192c6c16"
   },
   "CN311|schistosomiasissnailfeverbilharzia": {
-   "a": "cn311/schistosomiasissnailfeverbilharzia-e698c5c8da7c.mp3",
-   "t": "cn311/schistosomiasissnailfeverbilharzia-e698c5c8da7c.json",
-   "d": 351.3,
-   "title": "Schistosomiasis(Snail Fever/bilharzia)",
-   "h": "e698c5c8da7c"
+   "a": "cn311/schistosomiasissnailfeverbilharzia-d8a9ec71a9b2.mp3",
+   "t": "cn311/schistosomiasissnailfeverbilharzia-d8a9ec71a9b2.json",
+   "d": 311.9,
+   "title": "Schistosomiasis (Snail Fever/bilharzia)",
+   "h": "d8a9ec71a9b2"
   },
   "CN311|stye": {
    "a": "cn311/stye-2c9b7f9449e1.mp3",
@@ -3167,39 +3167,46 @@
    "h": "be2db3bcfcba"
   },
   "CN312|adolescentandreproductivehealth": {
-   "a": "cn312/adolescentandreproductivehealth-efacec50430b.mp3",
-   "t": "cn312/adolescentandreproductivehealth-efacec50430b.json",
-   "d": 768.1,
+   "a": "cn312/adolescentandreproductivehealth-90bac2ebbd38.mp3",
+   "t": "cn312/adolescentandreproductivehealth-90bac2ebbd38.json",
+   "d": 602.5,
    "title": "Adolescent and reproductive health",
-   "h": "efacec50430b"
+   "h": "90bac2ebbd38"
   },
   "CN312|adolescentfriendlyhealthservices": {
-   "a": "cn312/adolescentfriendlyhealthservices-ef061212f3af.mp3",
-   "t": "cn312/adolescentfriendlyhealthservices-ef061212f3af.json",
-   "d": 687.6,
+   "a": "cn312/adolescentfriendlyhealthservices-56a98ee97193.mp3",
+   "t": "cn312/adolescentfriendlyhealthservices-56a98ee97193.json",
+   "d": 583.0,
    "title": "Adolescent friendly health services",
-   "h": "ef061212f3af"
+   "h": "56a98ee97193"
   },
   "CN312|adolescenthealthanddevelopment": {
-   "a": "cn312/adolescenthealthanddevelopment-6b7e11cd5b9a.mp3",
-   "t": "cn312/adolescenthealthanddevelopment-6b7e11cd5b9a.json",
-   "d": 626.9,
+   "a": "cn312/adolescenthealthanddevelopment-6b34a6991408.mp3",
+   "t": "cn312/adolescenthealthanddevelopment-6b34a6991408.json",
+   "d": 685.4,
    "title": "Adolescent health and development",
-   "h": "6b7e11cd5b9a"
+   "h": "6b34a6991408"
   },
   "CN312|careofababyscord": {
-   "a": "cn312/careofababyscord-f31f04634980.mp3",
-   "t": "cn312/careofababyscord-f31f04634980.json",
-   "d": 265.4,
-   "title": "Care of a baby's cord",
-   "h": "f31f04634980"
+   "a": "cn312/careofababyscord-26ec25b85298.mp3",
+   "t": "cn312/careofababyscord-26ec25b85298.json",
+   "d": 273.6,
+   "title": "Care of a baby\u2019s cord",
+   "h": "26ec25b85298"
   },
   "CN312|chancroidbalanitisandsyphilis": {
-   "a": "cn312/chancroidbalanitisandsyphilis-86a0b6855d00.mp3",
-   "t": "cn312/chancroidbalanitisandsyphilis-86a0b6855d00.json",
-   "d": 538.7,
+   "a": "cn312/chancroidbalanitisandsyphilis-76fe05101e2a.mp3",
+   "t": "cn312/chancroidbalanitisandsyphilis-76fe05101e2a.json",
+   "d": 490.5,
    "title": "Chancroid, Balanitis and Syphilis",
-   "h": "86a0b6855d00"
+   "h": "76fe05101e2a"
+  },
+  "CN312|communicationinguidanceandcounseling": {
+   "a": "cn312/communicationinguidanceandcounseling-4bf3dc3f52ac.mp3",
+   "t": "cn312/communicationinguidanceandcounseling-4bf3dc3f52ac.json",
+   "d": 627.9,
+   "title": "Communication in guidance and counseling",
+   "h": "4bf3dc3f52ac"
   },
   "CN312|communicationinguidanceandcounselling": {
    "a": "cn312/communicationinguidanceandcounselling-0dea4fffbd15.mp3",
@@ -3209,18 +3216,18 @@
    "h": "0dea4fffbd15"
   },
   "CN312|counsellingprocedureandtechniques": {
-   "a": "cn312/counsellingprocedureandtechniques-5b3a53063ac9.mp3",
-   "t": "cn312/counsellingprocedureandtechniques-5b3a53063ac9.json",
-   "d": 247.3,
+   "a": "cn312/counsellingprocedureandtechniques-fa327aae114e.mp3",
+   "t": "cn312/counsellingprocedureandtechniques-fa327aae114e.json",
+   "d": 334.6,
    "title": "Counselling procedure and Techniques",
-   "h": "5b3a53063ac9"
+   "h": "fa327aae114e"
   },
   "CN312|ethicalcodesincounselling": {
-   "a": "cn312/ethicalcodesincounselling-d06914cc556e.mp3",
-   "t": "cn312/ethicalcodesincounselling-d06914cc556e.json",
-   "d": 229.0,
+   "a": "cn312/ethicalcodesincounselling-a1f5d33c8dc6.mp3",
+   "t": "cn312/ethicalcodesincounselling-a1f5d33c8dc6.json",
+   "d": 393.5,
    "title": "Ethical codes in counselling",
-   "h": "d06914cc556e"
+   "h": "a1f5d33c8dc6"
   },
   "CN312|examinationofplacenta": {
    "a": "cn312/examinationofplacenta-166e2b96f771.mp3",
@@ -3235,6 +3242,13 @@
    "d": 858.9,
    "title": "Gonorrhoea, Chlamydia, Trichomoniasis, Vaginosis, Warts and Herpes, PID",
    "h": "3cb2cf43e3bf"
+  },
+  "CN312|groupcounseling": {
+   "a": "cn312/groupcounseling-1212c1665395.mp3",
+   "t": "cn312/groupcounseling-1212c1665395.json",
+   "d": 402.7,
+   "title": "Group counseling",
+   "h": "1212c1665395"
   },
   "CN312|groupcounselling": {
    "a": "cn312/groupcounselling-d29dd7a5c50b.mp3",
@@ -3278,6 +3292,13 @@
    "title": "Management of 2nd stage of labor",
    "h": "68173a7b880c"
   },
+  "CN312|managementof2rdstageoflabor": {
+   "a": "cn312/managementof2rdstageoflabor-0536de7a7741.mp3",
+   "t": "cn312/managementof2rdstageoflabor-0536de7a7741.json",
+   "d": 614.1,
+   "title": "Management of 2rd stage of labor",
+   "h": "0536de7a7741"
+  },
   "CN312|managementof3rdstageoflabor": {
    "a": "cn312/managementof3rdstageoflabor-5240f3f95051.mp3",
    "t": "cn312/managementof3rdstageoflabor-5240f3f95051.json",
@@ -3307,32 +3328,116 @@
    "h": "b4e2211de0f3"
   },
   "CN312|referralsystemformothers": {
-   "a": "cn312/referralsystemformothers-1caa3adf8408.mp3",
-   "t": "cn312/referralsystemformothers-1caa3adf8408.json",
-   "d": 250.5,
+   "a": "cn312/referralsystemformothers-a7305a369ed5.mp3",
+   "t": "cn312/referralsystemformothers-a7305a369ed5.json",
+   "d": 314.3,
    "title": "Referral system for mothers",
-   "h": "1caa3adf8408"
+   "h": "a7305a369ed5"
   },
   "CN312|signsandsymptomsoflabor": {
-   "a": "cn312/signsandsymptomsoflabor-f03baad9c781.mp3",
-   "t": "cn312/signsandsymptomsoflabor-f03baad9c781.json",
-   "d": 994.8,
+   "a": "cn312/signsandsymptomsoflabor-80a8dcb9d143.mp3",
+   "t": "cn312/signsandsymptomsoflabor-80a8dcb9d143.json",
+   "d": 581.3,
    "title": "Signs and symptoms of Labor",
-   "h": "f03baad9c781"
+   "h": "80a8dcb9d143"
   },
   "CN312|signsandsymptomsofpregnancy": {
-   "a": "cn312/signsandsymptomsofpregnancy-c710ad921514.mp3",
-   "t": "cn312/signsandsymptomsofpregnancy-c710ad921514.json",
-   "d": 1166.0,
+   "a": "cn312/signsandsymptomsofpregnancy-360a8ec4a983.mp3",
+   "t": "cn312/signsandsymptomsofpregnancy-360a8ec4a983.json",
+   "d": 761.7,
    "title": "Signs and symptoms of Pregnancy",
-   "h": "c710ad921514"
+   "h": "360a8ec4a983"
   },
   "CN312|stisintroduction": {
-   "a": "cn312/stisintroduction-897b1f1418a3.mp3",
-   "t": "cn312/stisintroduction-897b1f1418a3.json",
-   "d": 531.7,
+   "a": "cn312/stisintroduction-50b6158b78e1.mp3",
+   "t": "cn312/stisintroduction-50b6158b78e1.json",
+   "d": 751.6,
    "title": "STI's Introduction",
-   "h": "897b1f1418a3"
+   "h": "50b6158b78e1"
+  },
+  "CN313|businesscompetition": {
+   "a": "cn313/businesscompetition-667218a845a4.mp3",
+   "t": "cn313/businesscompetition-667218a845a4.json",
+   "d": 487.3,
+   "title": "Business competition",
+   "h": "667218a845a4"
+  },
+  "CN313|businessopportunities": {
+   "a": "cn313/businessopportunities-a5a37e0fc750.mp3",
+   "t": "cn313/businessopportunities-a5a37e0fc750.json",
+   "d": 617.9,
+   "title": "Business opportunities",
+   "h": "a5a37e0fc750"
+  },
+  "CN313|businesssustainabilityandgrowth": {
+   "a": "cn313/businesssustainabilityandgrowth-598dddfff2af.mp3",
+   "t": "cn313/businesssustainabilityandgrowth-598dddfff2af.json",
+   "d": 665.7,
+   "title": "Business sustainability and growth",
+   "h": "598dddfff2af"
+  },
+  "CN313|commonlyusedconceptsusedinhealthservicemanagement": {
+   "a": "cn313/commonlyusedconceptsusedinhealthservicem-9ed9d1756bdb.mp3",
+   "t": "cn313/commonlyusedconceptsusedinhealthservicem-9ed9d1756bdb.json",
+   "d": 563.9,
+   "title": "Commonly used concepts used in Health Service Management",
+   "h": "9ed9d1756bdb"
+  },
+  "CN313|communicationinhealthcare": {
+   "a": "cn313/communicationinhealthcare-4483e71ef8b8.mp3",
+   "t": "cn313/communicationinhealthcare-4483e71ef8b8.json",
+   "d": 336.5,
+   "title": "Communication in health care",
+   "h": "4483e71ef8b8"
+  },
+  "CN313|conflictresolution": {
+   "a": "cn313/conflictresolution-638a462e0f50.mp3",
+   "t": "cn313/conflictresolution-638a462e0f50.json",
+   "d": 564.3,
+   "title": "Conflict resolution",
+   "h": "638a462e0f50"
+  },
+  "CN313|customercare": {
+   "a": "cn313/customercare-ef9097a22bdf.mp3",
+   "t": "cn313/customercare-ef9097a22bdf.json",
+   "d": 459.2,
+   "title": "Customer care",
+   "h": "ef9097a22bdf"
+  },
+  "CN313|decisionmakingandcriticalthinking": {
+   "a": "cn313/decisionmakingandcriticalthinking-ac7f2a6a9efd.mp3",
+   "t": "cn313/decisionmakingandcriticalthinking-ac7f2a6a9efd.json",
+   "d": 310.7,
+   "title": "Decision-making and critical thinking",
+   "h": "ac7f2a6a9efd"
+  },
+  "CN313|delegation": {
+   "a": "cn313/delegation-3d0031697a3c.mp3",
+   "t": "cn313/delegation-3d0031697a3c.json",
+   "d": 449.7,
+   "title": "Delegation",
+   "h": "3d0031697a3c"
+  },
+  "CN313|entrepreneurshipskills": {
+   "a": "cn313/entrepreneurshipskills-27b2be843373.mp3",
+   "t": "cn313/entrepreneurshipskills-27b2be843373.json",
+   "d": 474.1,
+   "title": "Entrepreneurship skills",
+   "h": "27b2be843373"
+  },
+  "CN313|introductiontoentrepreneurship": {
+   "a": "cn313/introductiontoentrepreneurship-324a928e2fa8.mp3",
+   "t": "cn313/introductiontoentrepreneurship-324a928e2fa8.json",
+   "d": 779.7,
+   "title": "Introduction to Entrepreneurship",
+   "h": "324a928e2fa8"
+  },
+  "CN313|leadershipinhealthcaredelivery": {
+   "a": "cn313/leadershipinhealthcaredelivery-bdf6d274cf61.mp3",
+   "t": "cn313/leadershipinhealthcaredelivery-bdf6d274cf61.json",
+   "d": 879.3,
+   "title": "Leadership in Healthcare delivery",
+   "h": "bdf6d274cf61"
   }
  },
  "podcasts": {
