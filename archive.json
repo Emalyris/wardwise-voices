@@ -1284,6 +1284,14 @@
   ],
   "CN222|perinealabsess": [
    {
+    "h": "8c70ca22b9e8",
+    "title": "Perineal absess",
+    "d": 583.7,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__perinealabsess-8c70ca22b9e8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__perinealabsess-8c70ca22b9e8.json"
+   },
+   {
     "h": "283c4cd64cc0",
     "title": "Perineal absess",
     "d": 592.9,
@@ -1304,6 +1312,14 @@
   ],
   "CN222|tonsillitistonsillectomy": [
    {
+    "h": "2a8490a0f95a",
+    "title": "Tonsillitis-Tonsillectomy",
+    "d": 552.7,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__tonsillitistonsillectomy-2a8490a0f95a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__tonsillitistonsillectomy-2a8490a0f95a.json"
+   },
+   {
     "h": "544c5ade27a4",
     "title": "Tonsillitis-Tonsillectomy",
     "d": 562.2,
@@ -1313,6 +1329,14 @@
    }
   ],
   "CN222|traumaofthechest": [
+   {
+    "h": "b80a6276c0d1",
+    "title": "Trauma of the chest",
+    "d": 608.1,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__traumaofthechest-b80a6276c0d1.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__traumaofthechest-b80a6276c0d1.json"
+   },
    {
     "h": "52fae72f516b",
     "title": "Trauma of the chest",
@@ -1324,6 +1348,14 @@
   ],
   "CN222|urethralstrictures": [
    {
+    "h": "471abf7c92ce",
+    "title": "Urethral Strictures",
+    "d": 547.2,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__urethralstrictures-471abf7c92ce.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__urethralstrictures-471abf7c92ce.json"
+   },
+   {
     "h": "158163000bb7",
     "title": "Urethral Strictures",
     "d": 555.0,
@@ -1333,6 +1365,14 @@
    }
   ],
   "CN222|wilmstumornephroblastoma": [
+   {
+    "h": "3adc8ec846a9",
+    "title": "Wilms Tumor (Nephroblastoma)",
+    "d": 913.4,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__wilmstumornephroblastoma-3adc8ec846a9.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__wilmstumornephroblastoma-3adc8ec846a9.json"
+   },
    {
     "h": "a046aea15b1d",
     "title": "Wilms Tumor (Nephroblastoma)",
@@ -1970,6 +2010,246 @@
     "archived": "2026-12-21-1057",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-21-1057-1/notes__cn222__pericarditis-9d3346a6f89f.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-21-1057-1/notes__cn222__pericarditis-9d3346a6f89f.json"
+   }
+  ],
+  "CN222|pleuraleffusion": [
+   {
+    "h": "702920e8f8a9",
+    "title": "Pleural effusion",
+    "d": 530.8,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__pleuraleffusion-702920e8f8a9.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__pleuraleffusion-702920e8f8a9.json"
+   }
+  ],
+  "CN222|pneumoniainchildren": [
+   {
+    "h": "0fc890f1e13e",
+    "title": "Pneumonia in Children",
+    "d": 1313.2,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__pneumoniainchildren-0fc890f1e13e.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__pneumoniainchildren-0fc890f1e13e.json"
+   }
+  ],
+  "CN222|providefirstaidmanagementofvariousaccidentsinchildren": [
+   {
+    "h": "5b37f92f19b8",
+    "title": "Provide first aid management of various accidents in children",
+    "d": 715.5,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__providefirstaidmanagementofvariousaccide-5b37f92f19b8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__providefirstaidmanagementofvariousaccide-5b37f92f19b8.json"
+   }
+  ],
+  "CN222|rectalprolapse": [
+   {
+    "h": "d16766a5adec",
+    "title": "Rectal prolapse",
+    "d": 482.8,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rectalprolapse-d16766a5adec.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rectalprolapse-d16766a5adec.json"
+   }
+  ],
+  "CN222|respiratorydistresssyndrome": [
+   {
+    "h": "37d8344f62de",
+    "title": "Respiratory Distress Syndrome",
+    "d": 1213.0,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__respiratorydistresssyndrome-37d8344f62de.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__respiratorydistresssyndrome-37d8344f62de.json"
+   }
+  ],
+  "CN222|rheumaticheartdisease": [
+   {
+    "h": "ceb4e355b413",
+    "title": "Rheumatic Heart Disease",
+    "d": 871.3,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rheumaticheartdisease-ceb4e355b413.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rheumaticheartdisease-ceb4e355b413.json"
+   }
+  ],
+  "CN222|rupturedspleen": [
+   {
+    "h": "4aa21edbe648",
+    "title": "Ruptured Spleen",
+    "d": 550.8,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rupturedspleen-4aa21edbe648.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn222__rupturedspleen-4aa21edbe648.json"
+   }
+  ],
+  "CN223|assessmentofthementallyill": [
+   {
+    "h": "692a923b7f85",
+    "title": "Assessment of the mentally ill",
+    "d": 580.2,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__assessmentofthementallyill-692a923b7f85.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__assessmentofthementallyill-692a923b7f85.json"
+   }
+  ],
+  "CN223|classificationofmentalillnesses": [
+   {
+    "h": "b651057f1290",
+    "title": "Classification of mental illnesses",
+    "d": 570.6,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__classificationofmentalillnesses-b651057f1290.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__classificationofmentalillnesses-b651057f1290.json"
+   }
+  ],
+  "CN223|commonfunctionalpsychiatricdisorders": [
+   {
+    "h": "b2a3bfff9437",
+    "title": "Common functional psychiatric disorders",
+    "d": 395.0,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__commonfunctionalpsychiatricdisorders-b2a3bfff9437.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__commonfunctionalpsychiatricdisorders-b2a3bfff9437.json"
+   }
+  ],
+  "CN223|commonorganicmentaldisorders": [
+   {
+    "h": "0f27f32d8988",
+    "title": "Common organic mental disorders",
+    "d": 588.4,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__commonorganicmentaldisorders-0f27f32d8988.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__commonorganicmentaldisorders-0f27f32d8988.json"
+   }
+  ],
+  "CN223|conceptsofmentalhealthandmentalillness": [
+   {
+    "h": "97c23213407e",
+    "title": "Concepts of mental health and mental illness",
+    "d": 631.1,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__conceptsofmentalhealthandmentalillness-97c23213407e.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__conceptsofmentalhealthandmentalillness-97c23213407e.json"
+   }
+  ],
+  "CN223|etiologicalfactorsofmentalillness": [
+   {
+    "h": "f3345b6b72f3",
+    "title": "Etiological factors of mental illness",
+    "d": 587.3,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__etiologicalfactorsofmentalillness-f3345b6b72f3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__etiologicalfactorsofmentalillness-f3345b6b72f3.json"
+   }
+  ],
+  "CN223|generalsignsandsymptomsofmentalillnesses": [
+   {
+    "h": "80532c55cb16",
+    "title": "General signs and symptoms of mental illnesses",
+    "d": 870.9,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__generalsignsandsymptomsofmentalillnesses-80532c55cb16.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__generalsignsandsymptomsofmentalillnesses-80532c55cb16.json"
+   }
+  ],
+  "CN223|healthcarewastemanagement": [
+   {
+    "h": "b98f370081c7",
+    "title": "Healthcare waste management",
+    "d": 327.0,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__healthcarewastemanagement-b98f370081c7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__healthcarewastemanagement-b98f370081c7.json"
+   }
+  ],
+  "CN223|injectionsafetymethods": [
+   {
+    "h": "8ed78c22f19f",
+    "title": "Injection safety methods",
+    "d": 357.9,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__injectionsafetymethods-8ed78c22f19f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__injectionsafetymethods-8ed78c22f19f.json"
+   }
+  ],
+  "CN223|nursepatientrelationship": [
+   {
+    "h": "f0f1873c11d2",
+    "title": "Nurse- patient relationship",
+    "d": 360.1,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__nursepatientrelationship-f0f1873c11d2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__nursepatientrelationship-f0f1873c11d2.json"
+   }
+  ],
+  "CN223|occupationalhealthhazardsindifferentworkplaces": [
+   {
+    "h": "bff064386276",
+    "title": "Occupational health hazards in different work places",
+    "d": 408.8,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__occupationalhealthhazardsindifferentwork-bff064386276.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__occupationalhealthhazardsindifferentwork-bff064386276.json"
+   }
+  ],
+  "CN223|preventionandcontrolofoccupationalhealthhazards": [
+   {
+    "h": "7acc0b9d51c7",
+    "title": "Prevention and control of occupational health hazards",
+    "d": 460.3,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__preventionandcontrolofoccupationalhealth-7acc0b9d51c7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__preventionandcontrolofoccupationalhealth-7acc0b9d51c7.json"
+   }
+  ],
+  "CN223|referralsystem": [
+   {
+    "h": "dfbe299bdf81",
+    "title": "Referral system",
+    "d": 341.2,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__referralsystem-dfbe299bdf81.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__referralsystem-dfbe299bdf81.json"
+   }
+  ],
+  "CN223|roleofanurseinpreventionofoccupationalhealthhazardsinworkplaces": [
+   {
+    "h": "eb5f36d2d91b",
+    "title": "Role of a nurse in prevention of occupational health hazards in work places",
+    "d": 302.6,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__roleofanurseinpreventionofoccupationalhe-eb5f36d2d91b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__roleofanurseinpreventionofoccupationalhe-eb5f36d2d91b.json"
+   }
+  ],
+  "CN223|therapeuticmodalitiesinpsychiatrypsychologicalandphysicaltherapies": [
+   {
+    "h": "67c14dcceb15",
+    "title": "Therapeutic modalities in psychiatry (Psychological and Physical therapies)",
+    "d": 555.5,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__therapeuticmodalitiesinpsychiatrypsychol-67c14dcceb15.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__therapeuticmodalitiesinpsychiatrypsychol-67c14dcceb15.json"
+   }
+  ],
+  "CN223|typesofoccupationalhealthhazards": [
+   {
+    "h": "ecf76cd9054a",
+    "title": "Types of occupational health hazards",
+    "d": 358.3,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__typesofoccupationalhealthhazards-ecf76cd9054a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__typesofoccupationalhealthhazards-ecf76cd9054a.json"
+   }
+  ],
+  "CN223|workerscompensationact": [
+   {
+    "h": "0ade8589845b",
+    "title": "Workers compensation Act",
+    "d": 720.6,
+    "archived": "2026-12-22-1103",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__workerscompensationact-0ade8589845b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-22-1103-1/notes__cn223__workerscompensationact-0ade8589845b.json"
    }
   ]
  }

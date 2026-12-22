@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-21",
+ "made": "2026-12-22",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-54a271a3f6a7.mp3",
@@ -2733,60 +2733,60 @@
    "h": "cf4e57db1d33"
   },
   "CN222|perinealabsess": {
-   "a": "cn222/perinealabsess-8c70ca22b9e8.mp3",
-   "t": "cn222/perinealabsess-8c70ca22b9e8.json",
-   "d": 583.7,
+   "a": "cn222/perinealabsess-9fb39b478f7f.mp3",
+   "t": "cn222/perinealabsess-9fb39b478f7f.json",
+   "d": 926.5,
    "title": "Perineal absess",
-   "h": "8c70ca22b9e8"
+   "h": "9fb39b478f7f"
   },
   "CN222|pleuraleffusion": {
-   "a": "cn222/pleuraleffusion-702920e8f8a9.mp3",
-   "t": "cn222/pleuraleffusion-702920e8f8a9.json",
-   "d": 530.8,
+   "a": "cn222/pleuraleffusion-a1ae5fa7fb28.mp3",
+   "t": "cn222/pleuraleffusion-a1ae5fa7fb28.json",
+   "d": 829.1,
    "title": "Pleural effusion",
-   "h": "702920e8f8a9"
+   "h": "a1ae5fa7fb28"
   },
   "CN222|pneumoniainchildren": {
-   "a": "cn222/pneumoniainchildren-0fc890f1e13e.mp3",
-   "t": "cn222/pneumoniainchildren-0fc890f1e13e.json",
-   "d": 1313.2,
+   "a": "cn222/pneumoniainchildren-035cae7f8862.mp3",
+   "t": "cn222/pneumoniainchildren-035cae7f8862.json",
+   "d": 1506.9,
    "title": "Pneumonia in Children",
-   "h": "0fc890f1e13e"
+   "h": "035cae7f8862"
   },
   "CN222|providefirstaidmanagementofvariousaccidentsinchildren": {
-   "a": "cn222/providefirstaidmanagementofvariousaccide-5b37f92f19b8.mp3",
-   "t": "cn222/providefirstaidmanagementofvariousaccide-5b37f92f19b8.json",
-   "d": 715.5,
+   "a": "cn222/providefirstaidmanagementofvariousaccide-852aee215697.mp3",
+   "t": "cn222/providefirstaidmanagementofvariousaccide-852aee215697.json",
+   "d": 902.1,
    "title": "Provide first aid management of various accidents in children",
-   "h": "5b37f92f19b8"
+   "h": "852aee215697"
   },
   "CN222|rectalprolapse": {
-   "a": "cn222/rectalprolapse-d16766a5adec.mp3",
-   "t": "cn222/rectalprolapse-d16766a5adec.json",
-   "d": 482.8,
+   "a": "cn222/rectalprolapse-d58bdf690f2c.mp3",
+   "t": "cn222/rectalprolapse-d58bdf690f2c.json",
+   "d": 799.1,
    "title": "Rectal prolapse",
-   "h": "d16766a5adec"
+   "h": "d58bdf690f2c"
   },
   "CN222|respiratorydistresssyndrome": {
-   "a": "cn222/respiratorydistresssyndrome-37d8344f62de.mp3",
-   "t": "cn222/respiratorydistresssyndrome-37d8344f62de.json",
-   "d": 1213.0,
+   "a": "cn222/respiratorydistresssyndrome-d6820411c026.mp3",
+   "t": "cn222/respiratorydistresssyndrome-d6820411c026.json",
+   "d": 1310.5,
    "title": "Respiratory Distress Syndrome",
-   "h": "37d8344f62de"
+   "h": "d6820411c026"
   },
   "CN222|rheumaticheartdisease": {
-   "a": "cn222/rheumaticheartdisease-ceb4e355b413.mp3",
-   "t": "cn222/rheumaticheartdisease-ceb4e355b413.json",
-   "d": 871.3,
+   "a": "cn222/rheumaticheartdisease-42f9d294cca5.mp3",
+   "t": "cn222/rheumaticheartdisease-42f9d294cca5.json",
+   "d": 1092.8,
    "title": "Rheumatic Heart Disease",
-   "h": "ceb4e355b413"
+   "h": "42f9d294cca5"
   },
   "CN222|rupturedspleen": {
-   "a": "cn222/rupturedspleen-4aa21edbe648.mp3",
-   "t": "cn222/rupturedspleen-4aa21edbe648.json",
-   "d": 550.8,
+   "a": "cn222/rupturedspleen-3ace076d680c.mp3",
+   "t": "cn222/rupturedspleen-3ace076d680c.json",
+   "d": 946.1,
    "title": "Ruptured Spleen",
-   "h": "4aa21edbe648"
+   "h": "3ace076d680c"
   },
   "CN222|sicklecelldisease": {
    "a": "cn222/sicklecelldisease-de76f0fc4987.mp3",
@@ -2810,18 +2810,18 @@
    "h": "b1de5cd9126d"
   },
   "CN222|tonsillitistonsillectomy": {
-   "a": "cn222/tonsillitistonsillectomy-2a8490a0f95a.mp3",
-   "t": "cn222/tonsillitistonsillectomy-2a8490a0f95a.json",
-   "d": 552.7,
+   "a": "cn222/tonsillitistonsillectomy-2f74bbf9d0bb.mp3",
+   "t": "cn222/tonsillitistonsillectomy-2f74bbf9d0bb.json",
+   "d": 979.7,
    "title": "Tonsillitis-Tonsillectomy",
-   "h": "2a8490a0f95a"
+   "h": "2f74bbf9d0bb"
   },
   "CN222|traumaofthechest": {
-   "a": "cn222/traumaofthechest-b80a6276c0d1.mp3",
-   "t": "cn222/traumaofthechest-b80a6276c0d1.json",
-   "d": 608.1,
+   "a": "cn222/traumaofthechest-7f66a01bde29.mp3",
+   "t": "cn222/traumaofthechest-7f66a01bde29.json",
+   "d": 890.8,
    "title": "Trauma of the chest",
-   "h": "b80a6276c0d1"
+   "h": "7f66a01bde29"
   },
   "CN222|tuberculosis": {
    "a": "cn222/tuberculosis-4c0a43769f59.mp3",
@@ -2831,116 +2831,116 @@
    "h": "4c0a43769f59"
   },
   "CN222|urethralstrictures": {
-   "a": "cn222/urethralstrictures-471abf7c92ce.mp3",
-   "t": "cn222/urethralstrictures-471abf7c92ce.json",
-   "d": 547.2,
+   "a": "cn222/urethralstrictures-22036cc173b9.mp3",
+   "t": "cn222/urethralstrictures-22036cc173b9.json",
+   "d": 812.0,
    "title": "Urethral Strictures",
-   "h": "471abf7c92ce"
+   "h": "22036cc173b9"
   },
   "CN222|wilmstumornephroblastoma": {
-   "a": "cn222/wilmstumornephroblastoma-3adc8ec846a9.mp3",
-   "t": "cn222/wilmstumornephroblastoma-3adc8ec846a9.json",
-   "d": 913.4,
+   "a": "cn222/wilmstumornephroblastoma-159a56a3c5c5.mp3",
+   "t": "cn222/wilmstumornephroblastoma-159a56a3c5c5.json",
+   "d": 1000.4,
    "title": "Wilms Tumor (Nephroblastoma)",
-   "h": "3adc8ec846a9"
+   "h": "159a56a3c5c5"
   },
   "CN223|assessmentofthementallyill": {
-   "a": "cn223/assessmentofthementallyill-692a923b7f85.mp3",
-   "t": "cn223/assessmentofthementallyill-692a923b7f85.json",
-   "d": 580.2,
+   "a": "cn223/assessmentofthementallyill-fc24ac0eb1e8.mp3",
+   "t": "cn223/assessmentofthementallyill-fc24ac0eb1e8.json",
+   "d": 993.1,
    "title": "Assessment of the mentally ill",
-   "h": "692a923b7f85"
+   "h": "fc24ac0eb1e8"
   },
   "CN223|classificationofmentalillnesses": {
-   "a": "cn223/classificationofmentalillnesses-b651057f1290.mp3",
-   "t": "cn223/classificationofmentalillnesses-b651057f1290.json",
-   "d": 570.6,
+   "a": "cn223/classificationofmentalillnesses-f5cb3d8b9f58.mp3",
+   "t": "cn223/classificationofmentalillnesses-f5cb3d8b9f58.json",
+   "d": 1011.4,
    "title": "Classification of mental illnesses",
-   "h": "b651057f1290"
+   "h": "f5cb3d8b9f58"
   },
   "CN223|commonfunctionalpsychiatricdisorders": {
-   "a": "cn223/commonfunctionalpsychiatricdisorders-b2a3bfff9437.mp3",
-   "t": "cn223/commonfunctionalpsychiatricdisorders-b2a3bfff9437.json",
-   "d": 395.0,
+   "a": "cn223/commonfunctionalpsychiatricdisorders-482fc01313c9.mp3",
+   "t": "cn223/commonfunctionalpsychiatricdisorders-482fc01313c9.json",
+   "d": 1180.5,
    "title": "Common functional psychiatric disorders",
-   "h": "b2a3bfff9437"
+   "h": "482fc01313c9"
   },
   "CN223|commonorganicmentaldisorders": {
-   "a": "cn223/commonorganicmentaldisorders-0f27f32d8988.mp3",
-   "t": "cn223/commonorganicmentaldisorders-0f27f32d8988.json",
-   "d": 588.4,
+   "a": "cn223/commonorganicmentaldisorders-a79d7d71da5d.mp3",
+   "t": "cn223/commonorganicmentaldisorders-a79d7d71da5d.json",
+   "d": 1084.2,
    "title": "Common organic mental disorders",
-   "h": "0f27f32d8988"
+   "h": "a79d7d71da5d"
   },
   "CN223|conceptsofmentalhealthandmentalillness": {
-   "a": "cn223/conceptsofmentalhealthandmentalillness-97c23213407e.mp3",
-   "t": "cn223/conceptsofmentalhealthandmentalillness-97c23213407e.json",
-   "d": 631.1,
+   "a": "cn223/conceptsofmentalhealthandmentalillness-b20229991947.mp3",
+   "t": "cn223/conceptsofmentalhealthandmentalillness-b20229991947.json",
+   "d": 983.5,
    "title": "Concepts of mental health and mental illness",
-   "h": "97c23213407e"
+   "h": "b20229991947"
   },
   "CN223|etiologicalfactorsofmentalillness": {
-   "a": "cn223/etiologicalfactorsofmentalillness-f3345b6b72f3.mp3",
-   "t": "cn223/etiologicalfactorsofmentalillness-f3345b6b72f3.json",
-   "d": 587.3,
+   "a": "cn223/etiologicalfactorsofmentalillness-64700992f6b4.mp3",
+   "t": "cn223/etiologicalfactorsofmentalillness-64700992f6b4.json",
+   "d": 880.6,
    "title": "Etiological factors of mental illness",
-   "h": "f3345b6b72f3"
+   "h": "64700992f6b4"
   },
   "CN223|generalsignsandsymptomsofmentalillnesses": {
-   "a": "cn223/generalsignsandsymptomsofmentalillnesses-80532c55cb16.mp3",
-   "t": "cn223/generalsignsandsymptomsofmentalillnesses-80532c55cb16.json",
-   "d": 870.9,
+   "a": "cn223/generalsignsandsymptomsofmentalillnesses-3bb641f597b2.mp3",
+   "t": "cn223/generalsignsandsymptomsofmentalillnesses-3bb641f597b2.json",
+   "d": 1131.8,
    "title": "General signs and symptoms of mental illnesses",
-   "h": "80532c55cb16"
+   "h": "3bb641f597b2"
   },
   "CN223|healthcarewastemanagement": {
-   "a": "cn223/healthcarewastemanagement-b98f370081c7.mp3",
-   "t": "cn223/healthcarewastemanagement-b98f370081c7.json",
-   "d": 327.0,
+   "a": "cn223/healthcarewastemanagement-7deee07547b8.mp3",
+   "t": "cn223/healthcarewastemanagement-7deee07547b8.json",
+   "d": 669.8,
    "title": "Healthcare waste management",
-   "h": "b98f370081c7"
+   "h": "7deee07547b8"
   },
   "CN223|injectionsafetymethods": {
-   "a": "cn223/injectionsafetymethods-8ed78c22f19f.mp3",
-   "t": "cn223/injectionsafetymethods-8ed78c22f19f.json",
-   "d": 357.9,
+   "a": "cn223/injectionsafetymethods-a6a942758cfd.mp3",
+   "t": "cn223/injectionsafetymethods-a6a942758cfd.json",
+   "d": 637.8,
    "title": "Injection safety methods",
-   "h": "8ed78c22f19f"
+   "h": "a6a942758cfd"
   },
   "CN223|nursepatientrelationship": {
-   "a": "cn223/nursepatientrelationship-f0f1873c11d2.mp3",
-   "t": "cn223/nursepatientrelationship-f0f1873c11d2.json",
-   "d": 360.1,
+   "a": "cn223/nursepatientrelationship-a0d627b1fbc2.mp3",
+   "t": "cn223/nursepatientrelationship-a0d627b1fbc2.json",
+   "d": 730.0,
    "title": "Nurse- patient relationship",
-   "h": "f0f1873c11d2"
+   "h": "a0d627b1fbc2"
   },
   "CN223|occupationalhealthhazardsindifferentworkplaces": {
-   "a": "cn223/occupationalhealthhazardsindifferentwork-bff064386276.mp3",
-   "t": "cn223/occupationalhealthhazardsindifferentwork-bff064386276.json",
-   "d": 408.8,
+   "a": "cn223/occupationalhealthhazardsindifferentwork-5ef5d170b15f.mp3",
+   "t": "cn223/occupationalhealthhazardsindifferentwork-5ef5d170b15f.json",
+   "d": 690.5,
    "title": "Occupational health hazards in different work places",
-   "h": "bff064386276"
+   "h": "5ef5d170b15f"
   },
   "CN223|preventionandcontrolofoccupationalhealthhazards": {
-   "a": "cn223/preventionandcontrolofoccupationalhealth-7acc0b9d51c7.mp3",
-   "t": "cn223/preventionandcontrolofoccupationalhealth-7acc0b9d51c7.json",
-   "d": 460.3,
+   "a": "cn223/preventionandcontrolofoccupationalhealth-fb4f12a5ba3f.mp3",
+   "t": "cn223/preventionandcontrolofoccupationalhealth-fb4f12a5ba3f.json",
+   "d": 759.0,
    "title": "Prevention and control of occupational health hazards",
-   "h": "7acc0b9d51c7"
+   "h": "fb4f12a5ba3f"
   },
   "CN223|referralsystem": {
-   "a": "cn223/referralsystem-dfbe299bdf81.mp3",
-   "t": "cn223/referralsystem-dfbe299bdf81.json",
-   "d": 341.2,
+   "a": "cn223/referralsystem-1f4938f5ddf7.mp3",
+   "t": "cn223/referralsystem-1f4938f5ddf7.json",
+   "d": 697.9,
    "title": "Referral system",
-   "h": "dfbe299bdf81"
+   "h": "1f4938f5ddf7"
   },
   "CN223|roleofanurseinpreventionofoccupationalhealthhazardsinworkplaces": {
-   "a": "cn223/roleofanurseinpreventionofoccupationalhe-eb5f36d2d91b.mp3",
-   "t": "cn223/roleofanurseinpreventionofoccupationalhe-eb5f36d2d91b.json",
-   "d": 302.6,
+   "a": "cn223/roleofanurseinpreventionofoccupationalhe-0389122cd750.mp3",
+   "t": "cn223/roleofanurseinpreventionofoccupationalhe-0389122cd750.json",
+   "d": 701.3,
    "title": "Role of a nurse in prevention of occupational health hazards in work places",
-   "h": "eb5f36d2d91b"
+   "h": "0389122cd750"
   },
   "CN223|substancealcoholabuse": {
    "a": "cn223/substancealcoholabuse-0c9526dd9c2f.mp3",
@@ -2957,25 +2957,25 @@
    "h": "806714f26e66"
   },
   "CN223|therapeuticmodalitiesinpsychiatrypsychologicalandphysicaltherapies": {
-   "a": "cn223/therapeuticmodalitiesinpsychiatrypsychol-67c14dcceb15.mp3",
-   "t": "cn223/therapeuticmodalitiesinpsychiatrypsychol-67c14dcceb15.json",
-   "d": 555.5,
+   "a": "cn223/therapeuticmodalitiesinpsychiatrypsychol-4ad3ca18bec8.mp3",
+   "t": "cn223/therapeuticmodalitiesinpsychiatrypsychol-4ad3ca18bec8.json",
+   "d": 1044.8,
    "title": "Therapeutic modalities in psychiatry (Psychological and Physical therapies)",
-   "h": "67c14dcceb15"
+   "h": "4ad3ca18bec8"
   },
   "CN223|typesofoccupationalhealthhazards": {
-   "a": "cn223/typesofoccupationalhealthhazards-ecf76cd9054a.mp3",
-   "t": "cn223/typesofoccupationalhealthhazards-ecf76cd9054a.json",
-   "d": 358.3,
+   "a": "cn223/typesofoccupationalhealthhazards-f1d1d2ef2289.mp3",
+   "t": "cn223/typesofoccupationalhealthhazards-f1d1d2ef2289.json",
+   "d": 745.4,
    "title": "Types of occupational health hazards",
-   "h": "ecf76cd9054a"
+   "h": "f1d1d2ef2289"
   },
   "CN223|workerscompensationact": {
-   "a": "cn223/workerscompensationact-0ade8589845b.mp3",
-   "t": "cn223/workerscompensationact-0ade8589845b.json",
-   "d": 720.6,
+   "a": "cn223/workerscompensationact-f120e0397326.mp3",
+   "t": "cn223/workerscompensationact-f120e0397326.json",
+   "d": 919.6,
    "title": "Workers compensation Act",
-   "h": "0ade8589845b"
+   "h": "f120e0397326"
   },
   "CN311|anthrax": {
    "a": "cn311/anthrax-26f2f0db5d59.mp3",
