@@ -1302,6 +1302,14 @@
   ],
   "CN222|strabismus": [
    {
+    "h": "7db2f7809895",
+    "title": "Strabismus",
+    "d": 748.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__strabismus-7db2f7809895.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__strabismus-7db2f7809895.json"
+   },
+   {
     "h": "7534ae259bcf",
     "title": "Strabismus",
     "d": 746.0,
@@ -2364,6 +2372,14 @@
   ],
   "CN211|pharyngitis": [
    {
+    "h": "1200eb9bdb67",
+    "title": "Pharyngitis",
+    "d": 940.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__pharyngitis-1200eb9bdb67.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__pharyngitis-1200eb9bdb67.json"
+   },
+   {
     "h": "bc7e91578689",
     "title": "Pharyngitis",
     "d": 556.5,
@@ -2380,6 +2396,656 @@
     "archived": "2026-12-25-1009",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-25-1009-1/notes__cn212__abortion-4351bdb542af.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-25-1009-1/notes__cn212__abortion-4351bdb542af.json"
+   }
+  ],
+  "CN121|therespiratorysystem": [
+   {
+    "h": "87d81ba050e4",
+    "title": "The Respiratory system",
+    "d": 1632.7,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn121__therespiratorysystem-87d81ba050e4.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn121__therespiratorysystem-87d81ba050e4.json"
+   }
+  ],
+  "CN121|theurinarysystem": [
+   {
+    "h": "88108c75d9b5",
+    "title": "The Urinary System",
+    "d": 1815.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn121__theurinarysystem-88108c75d9b5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn121__theurinarysystem-88108c75d9b5.json"
+   }
+  ],
+  "CN211|commoncold": [
+   {
+    "h": "ddf0cbb8a2f5",
+    "title": "Common cold",
+    "d": 629.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__commoncold-ddf0cbb8a2f5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__commoncold-ddf0cbb8a2f5.json"
+   }
+  ],
+  "CN211|conceptsofessentialdrugsandrationalmedicineuse": [
+   {
+    "h": "d7647324f47d",
+    "title": "Concepts of Essential Drugs and Rational Medicine use",
+    "d": 436.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__conceptsofessentialdrugsandrationalmedic-d7647324f47d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__conceptsofessentialdrugsandrationalmedic-d7647324f47d.json"
+   }
+  ],
+  "CN211|congestivecardiacfailure": [
+   {
+    "h": "0ded5e45066d",
+    "title": "Congestive Cardiac Failure",
+    "d": 734.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__congestivecardiacfailure-0ded5e45066d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__congestivecardiacfailure-0ded5e45066d.json"
+   }
+  ],
+  "CN211|emphysema": [
+   {
+    "h": "b17d71389215",
+    "title": "Emphysema",
+    "d": 668.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__emphysema-b17d71389215.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__emphysema-b17d71389215.json"
+   }
+  ],
+  "CN211|endocarditis": [
+   {
+    "h": "ef94bb491e0c",
+    "title": "Endocarditis",
+    "d": 625.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__endocarditis-ef94bb491e0c.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__endocarditis-ef94bb491e0c.json"
+   }
+  ],
+  "CN211|generalsignsandsymptomsofcardiovasculardisorders": [
+   {
+    "h": "13f6af001478",
+    "title": "General signs and symptoms of Cardiovascular disorders",
+    "d": 556.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__generalsignsandsymptomsofcardiovasculard-13f6af001478.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__generalsignsandsymptomsofcardiovasculard-13f6af001478.json"
+   }
+  ],
+  "CN211|hypertension": [
+   {
+    "h": "643f4fe24c21",
+    "title": "Hypertension",
+    "d": 664.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__hypertension-643f4fe24c21.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__hypertension-643f4fe24c21.json"
+   }
+  ],
+  "CN211|inflammatorydisordersoftheheartandbloodvessels": [
+   {
+    "h": "08ff102969af",
+    "title": "Inflammatory disorders of the Heart and Blood Vessels",
+    "d": 503.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__inflammatorydisordersoftheheartandbloodv-08ff102969af.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__inflammatorydisordersoftheheartandbloodv-08ff102969af.json"
+   }
+  ],
+  "CN211|influenza": [
+   {
+    "h": "ef2f65356fc2",
+    "title": "Influenza",
+    "d": 601.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__influenza-ef2f65356fc2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__influenza-ef2f65356fc2.json"
+   }
+  ],
+  "CN211|leukemia": [
+   {
+    "h": "836195158cf0",
+    "title": "Leukemia",
+    "d": 550.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__leukemia-836195158cf0.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__leukemia-836195158cf0.json"
+   }
+  ],
+  "CN211|levelsofdiseaseprevention": [
+   {
+    "h": "c0227cb96592",
+    "title": "Levels of disease prevention",
+    "d": 923.7,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__levelsofdiseaseprevention-c0227cb96592.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__levelsofdiseaseprevention-c0227cb96592.json"
+   }
+  ],
+  "CN211|pneumonia": [
+   {
+    "h": "21783efc2d70",
+    "title": "Pneumonia",
+    "d": 678.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__pneumonia-21783efc2d70.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__pneumonia-21783efc2d70.json"
+   }
+  ],
+  "CN211|rheumaticheartdisease": [
+   {
+    "h": "ddcb2f3a829f",
+    "title": "Rheumatic Heart Disease",
+    "d": 531.0,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__rheumaticheartdisease-ddcb2f3a829f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__rheumaticheartdisease-ddcb2f3a829f.json"
+   }
+  ],
+  "CN211|sinusitis": [
+   {
+    "h": "58794acd76aa",
+    "title": "Sinusitis",
+    "d": 559.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__sinusitis-58794acd76aa.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__sinusitis-58794acd76aa.json"
+   }
+  ],
+  "CN211|sourcesandpreparationofmedicines": [
+   {
+    "h": "6ba27cf5ea04",
+    "title": "Sources and preparation of Medicines",
+    "d": 839.7,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__sourcesandpreparationofmedicines-6ba27cf5ea04.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__sourcesandpreparationofmedicines-6ba27cf5ea04.json"
+   }
+  ],
+  "CN211|termsusedinmedicalnursing": [
+   {
+    "h": "84cf61e3c2aa",
+    "title": "Terms used in Medical Nursing",
+    "d": 744.5,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__termsusedinmedicalnursing-84cf61e3c2aa.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__termsusedinmedicalnursing-84cf61e3c2aa.json"
+   }
+  ],
+  "CN211|termsusedinpharmacology": [
+   {
+    "h": "a9a88b0a8b20",
+    "title": "Terms used in Pharmacology",
+    "d": 704.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__termsusedinpharmacology-a9a88b0a8b20.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__termsusedinpharmacology-a9a88b0a8b20.json"
+   }
+  ],
+  "CN211|tuberculosis": [
+   {
+    "h": "8bd8cad4dec8",
+    "title": "Tuberculosis",
+    "d": 829.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__tuberculosis-8bd8cad4dec8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn211__tuberculosis-8bd8cad4dec8.json"
+   }
+  ],
+  "CN212|anthrax": [
+   {
+    "h": "2e92e3d903fc",
+    "title": "Anthrax",
+    "d": 499.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__anthrax-2e92e3d903fc.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__anthrax-2e92e3d903fc.json"
+   }
+  ],
+  "CN212|aseptictechnique": [
+   {
+    "h": "450e564d4c25",
+    "title": "Aseptic technique",
+    "d": 422.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__aseptictechnique-450e564d4c25.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__aseptictechnique-450e564d4c25.json"
+   }
+  ],
+  "CN212|bloodtransfusion": [
+   {
+    "h": "9fcde1397162",
+    "title": "Blood Transfusion",
+    "d": 734.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__bloodtransfusion-9fcde1397162.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__bloodtransfusion-9fcde1397162.json"
+   }
+  ],
+  "CN212|burns": [
+   {
+    "h": "3c345f3700a2",
+    "title": "Burns",
+    "d": 1437.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__burns-3c345f3700a2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__burns-3c345f3700a2.json"
+   }
+  ],
+  "CN212|cancersofreproductivehealthorgansbreastcervixuterusovaries": [
+   {
+    "h": "6bead26bad9a",
+    "title": "Cancers of Reproductive Health Organs (Breast, Cervix, Uterus, Ovaries)",
+    "d": 827.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__cancersofreproductivehealthorgansbreastc-6bead26bad9a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__cancersofreproductivehealthorgansbreastc-6bead26bad9a.json"
+   }
+  ],
+  "CN212|cervicalerosiontraumaandpolyps": [
+   {
+    "h": "59be3e3d4cbb",
+    "title": "Cervical erosion, trauma and polyps",
+    "d": 694.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__cervicalerosiontraumaandpolyps-59be3e3d4cbb.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__cervicalerosiontraumaandpolyps-59be3e3d4cbb.json"
+   }
+  ],
+  "CN212|ectopicpregnancy": [
+   {
+    "h": "26b6e8ac5283",
+    "title": "Ectopic Pregnancy",
+    "d": 549.2,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__ectopicpregnancy-26b6e8ac5283.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__ectopicpregnancy-26b6e8ac5283.json"
+   }
+  ],
+  "CN212|gangrene": [
+   {
+    "h": "2adc2b282e2e",
+    "title": "Gangrene",
+    "d": 1237.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__gangrene-2adc2b282e2e.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__gangrene-2adc2b282e2e.json"
+   }
+  ],
+  "CN212|hemorrhage": [
+   {
+    "h": "ed426612358c",
+    "title": "Hemorrhage",
+    "d": 1319.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__hemorrhage-ed426612358c.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__hemorrhage-ed426612358c.json"
+   }
+  ],
+  "CN212|inflammation": [
+   {
+    "h": "d20e8c5bd8c5",
+    "title": "Inflammation",
+    "d": 636.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__inflammation-d20e8c5bd8c5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__inflammation-d20e8c5bd8c5.json"
+   }
+  ],
+  "CN212|intraoperativecare": [
+   {
+    "h": "d8951f93a65a",
+    "title": "Intra-operative Care",
+    "d": 635.0,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__intraoperativecare-d8951f93a65a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__intraoperativecare-d8951f93a65a.json"
+   }
+  ],
+  "CN212|naturalbodydefensemechanisms": [
+   {
+    "h": "f68808116aae",
+    "title": "Natural body defense mechanisms",
+    "d": 593.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__naturalbodydefensemechanisms-f68808116aae.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__naturalbodydefensemechanisms-f68808116aae.json"
+   }
+  ],
+  "CN212|pelvicinflammatorydiseases": [
+   {
+    "h": "84d30e5c8626",
+    "title": "Pelvic Inflammatory Diseases",
+    "d": 586.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__pelvicinflammatorydiseases-84d30e5c8626.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__pelvicinflammatorydiseases-84d30e5c8626.json"
+   }
+  ],
+  "CN212|preoperativecare": [
+   {
+    "h": "94f0c3a7d737",
+    "title": "Pre-Operative Care",
+    "d": 1023.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__preoperativecare-94f0c3a7d737.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__preoperativecare-94f0c3a7d737.json"
+   }
+  ],
+  "CN212|specialinvestigationsinsurgicalnursing": [
+   {
+    "h": "81628aebec34",
+    "title": "Special investigations in surgical nursing",
+    "d": 565.0,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__specialinvestigationsinsurgicalnursing-81628aebec34.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__specialinvestigationsinsurgicalnursing-81628aebec34.json"
+   }
+  ],
+  "CN212|surgicalshock": [
+   {
+    "h": "44fee3b440bd",
+    "title": "Surgical Shock",
+    "d": 1067.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__surgicalshock-44fee3b440bd.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__surgicalshock-44fee3b440bd.json"
+   }
+  ],
+  "CN212|termsusedinsurgicalnursing": [
+   {
+    "h": "d0e520625049",
+    "title": "Terms used in surgical nursing",
+    "d": 463.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__termsusedinsurgicalnursing-d0e520625049.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__termsusedinsurgicalnursing-d0e520625049.json"
+   }
+  ],
+  "CN212|tetanus": [
+   {
+    "h": "497ba342e672",
+    "title": "Tetanus",
+    "d": 758.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__tetanus-497ba342e672.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__tetanus-497ba342e672.json"
+   }
+  ],
+  "CN212|vesicovaginalfistulavvfandrectovaginalfistularvf": [
+   {
+    "h": "c2aaea5d6fe8",
+    "title": "Vesico-Vaginal Fistula (VVF) and Recto-Vaginal fistula (RVF)",
+    "d": 712.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__vesicovaginalfistulavvfandrectovaginalfi-c2aaea5d6fe8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__vesicovaginalfistulavvfandrectovaginalfi-c2aaea5d6fe8.json"
+   }
+  ],
+  "CN212|wounds": [
+   {
+    "h": "d30c00479010",
+    "title": "Wounds",
+    "d": 580.0,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__wounds-d30c00479010.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn212__wounds-d30c00479010.json"
+   }
+  ],
+  "CN213|psychosocialsupporttoterminallyillpatients": [
+   {
+    "h": "07f5cf6eb738",
+    "title": "Psychosocial support to terminally ill patients",
+    "d": 1352.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__psychosocialsupporttoterminallyillpatien-07f5cf6eb738.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__psychosocialsupporttoterminallyillpatien-07f5cf6eb738.json"
+   }
+  ],
+  "CN213|spiritualneedsincancerandaidspatients": [
+   {
+    "h": "a104f9a16d9a",
+    "title": "Spiritual needs in cancer and AIDS patients",
+    "d": 1096.5,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__spiritualneedsincancerandaidspatients-a104f9a16d9a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__spiritualneedsincancerandaidspatients-a104f9a16d9a.json"
+   }
+  ],
+  "CN213|symptomandsymptomcontrol": [
+   {
+    "h": "681b43ac7b08",
+    "title": "Symptom and symptom control",
+    "d": 1503.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__symptomandsymptomcontrol-681b43ac7b08.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn213__symptomandsymptomcontrol-681b43ac7b08.json"
+   }
+  ],
+  "CN221|generalsignsandsymptomsofthenervoussystemdisorders": [
+   {
+    "h": "426c52816238",
+    "title": "General signs and symptoms of the nervous system disorders",
+    "d": 740.4,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__generalsignsandsymptomsofthenervoussyste-426c52816238.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__generalsignsandsymptomsofthenervoussyste-426c52816238.json"
+   }
+  ],
+  "CN221|glomerulonephritis": [
+   {
+    "h": "51d8ca0da077",
+    "title": "Glomerulonephritis",
+    "d": 693.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__glomerulonephritis-51d8ca0da077.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__glomerulonephritis-51d8ca0da077.json"
+   }
+  ],
+  "CN221|urethritis": [
+   {
+    "h": "d432c752978f",
+    "title": "Urethritis",
+    "d": 686.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__urethritis-d432c752978f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__urethritis-d432c752978f.json"
+   }
+  ],
+  "CN221|urinarysystem": [
+   {
+    "h": "df499ab1afbd",
+    "title": "Urinary system",
+    "d": 348.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__urinarysystem-df499ab1afbd.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn221__urinarysystem-df499ab1afbd.json"
+   }
+  ],
+  "CN222|diarrheainchildren": [
+   {
+    "h": "5b21a7929d15",
+    "title": "Diarrhea in Children",
+    "d": 927.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__diarrheainchildren-5b21a7929d15.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__diarrheainchildren-5b21a7929d15.json"
+   }
+  ],
+  "CN222|ebola": [
+   {
+    "h": "4fc789e4e785",
+    "title": "Ebola",
+    "d": 707.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__ebola-4fc789e4e785.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__ebola-4fc789e4e785.json"
+   }
+  ],
+  "CN222|lungabscess": [
+   {
+    "h": "eca846a39d5b",
+    "title": "Lung abscess",
+    "d": 528.2,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__lungabscess-eca846a39d5b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__lungabscess-eca846a39d5b.json"
+   }
+  ],
+  "CN222|malaria": [
+   {
+    "h": "03bb121f900d",
+    "title": "Malaria",
+    "d": 829.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__malaria-03bb121f900d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__malaria-03bb121f900d.json"
+   }
+  ],
+  "CN222|malnutrition": [
+   {
+    "h": "0be1ebab0151",
+    "title": "Malnutrition",
+    "d": 695.6,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__malnutrition-0be1ebab0151.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__malnutrition-0be1ebab0151.json"
+   }
+  ],
+  "CN222|sicklecelldisease": [
+   {
+    "h": "de76f0fc4987",
+    "title": "Sickle Cell Disease",
+    "d": 772.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__sicklecelldisease-de76f0fc4987.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__sicklecelldisease-de76f0fc4987.json"
+   }
+  ],
+  "CN222|thyrotoxicosisthyroidectomy": [
+   {
+    "h": "b1de5cd9126d",
+    "title": "Thyrotoxicosis/thyroidectomy",
+    "d": 695.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__thyrotoxicosisthyroidectomy-b1de5cd9126d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__thyrotoxicosisthyroidectomy-b1de5cd9126d.json"
+   }
+  ],
+  "CN222|tuberculosis": [
+   {
+    "h": "4c0a43769f59",
+    "title": "Tuberculosis",
+    "d": 733.5,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__tuberculosis-4c0a43769f59.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn222__tuberculosis-4c0a43769f59.json"
+   }
+  ],
+  "CN223|substancealcoholabuse": [
+   {
+    "h": "0c9526dd9c2f",
+    "title": "Substance/alcohol abuse",
+    "d": 408.0,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn223__substancealcoholabuse-0c9526dd9c2f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn223__substancealcoholabuse-0c9526dd9c2f.json"
+   }
+  ],
+  "CN223|therapeuticenvironment": [
+   {
+    "h": "806714f26e66",
+    "title": "Therapeutic environment",
+    "d": 314.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn223__therapeuticenvironment-806714f26e66.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn223__therapeuticenvironment-806714f26e66.json"
+   }
+  ],
+  "CN311|eyetrauma": [
+   {
+    "h": "28743781fec8",
+    "title": "Eye Trauma",
+    "d": 1462.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__eyetrauma-28743781fec8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__eyetrauma-28743781fec8.json"
+   }
+  ],
+  "CN311|foreignbodiesinearnoseandthroat": [
+   {
+    "h": "fbae2d272fb0",
+    "title": "Foreign bodies in ear, nose and throat",
+    "d": 406.2,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__foreignbodiesinearnoseandthroat-fbae2d272fb0.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__foreignbodiesinearnoseandthroat-fbae2d272fb0.json"
+   }
+  ],
+  "CN311|tetanus": [
+   {
+    "h": "9b0167e10130",
+    "title": "Tetanus",
+    "d": 696.8,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__tetanus-9b0167e10130.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__tetanus-9b0167e10130.json"
+   }
+  ],
+  "CN311|trachoma": [
+   {
+    "h": "5f8a5b4c7be7",
+    "title": "Trachoma",
+    "d": 1452.9,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__trachoma-5f8a5b4c7be7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn311__trachoma-5f8a5b4c7be7.json"
+   }
+  ],
+  "CN312|introductiontoguidanceandcounselling": [
+   {
+    "h": "76cffe26b0c3",
+    "title": "Introduction to Guidance and Counselling",
+    "d": 810.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn312__introductiontoguidanceandcounselling-76cffe26b0c3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn312__introductiontoguidanceandcounselling-76cffe26b0c3.json"
+   }
+  ],
+  "CN312|managementof2rdstageoflabor": [
+   {
+    "h": "0536de7a7741",
+    "title": "Management of 2rd stage of labor",
+    "d": 614.1,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn312__managementof2rdstageoflabor-0536de7a7741.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn312__managementof2rdstageoflabor-0536de7a7741.json"
+   }
+  ],
+  "CN313|introductiontoentrepreneurship": [
+   {
+    "h": "324a928e2fa8",
+    "title": "Introduction to Entrepreneurship",
+    "d": 779.7,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__introductiontoentrepreneurship-324a928e2fa8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__introductiontoentrepreneurship-324a928e2fa8.json"
+   }
+  ],
+  "CN313|leadershipinhealthcaredelivery": [
+   {
+    "h": "bdf6d274cf61",
+    "title": "Leadership in Healthcare delivery",
+    "d": 879.3,
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__leadershipinhealthcaredelivery-bdf6d274cf61.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__leadershipinhealthcaredelivery-bdf6d274cf61.json"
    }
   ]
  },
@@ -2466,6 +3132,20 @@
     "archived": "2026-12-25-1009",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-25-1009-1/podcasts__cn222__pod-thyrotoxicosisthyroidectomy-c92731687d25.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-25-1009-1/podcasts__cn222__pod-thyrotoxicosisthyroidectomy-c92731687d25.json"
+   }
+  ],
+  "CN312|adolescenthealthanddevelopment": [
+   {
+    "h": "f84217955fda",
+    "title": "Adolescent health and development",
+    "d": 501.0,
+    "hosts": [
+     "AMARA",
+     "DANIEL"
+    ],
+    "archived": "2026-12-26-1012",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/podcasts__cn312__pod-adolescenthealthanddevelopment-f84217955fda.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/podcasts__cn312__pod-adolescenthealthanddevelopment-f84217955fda.json"
    }
   ]
  }
