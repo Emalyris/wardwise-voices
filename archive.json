@@ -2750,6 +2750,14 @@
   ],
   "CN212|surgicalshock": [
    {
+    "h": "fabeb3c3e988",
+    "title": "Surgical Shock",
+    "d": 1077.5,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__surgicalshock-fabeb3c3e988.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__surgicalshock-fabeb3c3e988.json"
+   },
+   {
     "h": "44fee3b440bd",
     "title": "Surgical Shock",
     "d": 1067.3,
@@ -2759,6 +2767,14 @@
    }
   ],
   "CN212|termsusedinsurgicalnursing": [
+   {
+    "h": "d1b4bd8b61ba",
+    "title": "Terms used in surgical nursing",
+    "d": 466.3,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__termsusedinsurgicalnursing-d1b4bd8b61ba.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__termsusedinsurgicalnursing-d1b4bd8b61ba.json"
+   },
    {
     "h": "d0e520625049",
     "title": "Terms used in surgical nursing",
@@ -3046,6 +3062,256 @@
     "archived": "2026-12-26-1012",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__leadershipinhealthcaredelivery-bdf6d274cf61.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-26-1012-1/notes__cn313__leadershipinhealthcaredelivery-bdf6d274cf61.json"
+   }
+  ],
+  "CN211|generalcausesofdiseaseinthehumanbody": [
+   {
+    "h": "adcaa3fb8660",
+    "title": "General causes of disease in the human body",
+    "d": 906.3,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__generalcausesofdiseaseinthehumanbody-adcaa3fb8660.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__generalcausesofdiseaseinthehumanbody-adcaa3fb8660.json"
+   }
+  ],
+  "CN211|generalprinciplesofmanagingdisease": [
+   {
+    "h": "bef3aa78694a",
+    "title": "General principles of managing disease",
+    "d": 428.0,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__generalprinciplesofmanagingdisease-bef3aa78694a.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__generalprinciplesofmanagingdisease-bef3aa78694a.json"
+   }
+  ],
+  "CN211|thrombusandembolus": [
+   {
+    "h": "f3f83be3eba2",
+    "title": "Thrombus and Embolus",
+    "d": 830.4,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__thrombusandembolus-f3f83be3eba2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__thrombusandembolus-f3f83be3eba2.json"
+   }
+  ],
+  "CN211|tonsillitis": [
+   {
+    "h": "12417b2f78dc",
+    "title": "Tonsillitis",
+    "d": 622.9,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__tonsillitis-12417b2f78dc.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn211__tonsillitis-12417b2f78dc.json"
+   }
+  ],
+  "CN212|fluidsandelectrolyteimbalance": [
+   {
+    "h": "95f18341be34",
+    "title": "Fluids and Electrolyte Imbalance",
+    "d": 865.1,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__fluidsandelectrolyteimbalance-95f18341be34.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__fluidsandelectrolyteimbalance-95f18341be34.json"
+   }
+  ],
+  "CN212|fractures": [
+   {
+    "h": "7d808b5c85bc",
+    "title": "Fractures",
+    "d": 653.0,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__fractures-7d808b5c85bc.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__fractures-7d808b5c85bc.json"
+   }
+  ],
+  "CN212|historyofsurgery": [
+   {
+    "h": "11819b03fac5",
+    "title": "History of surgery",
+    "d": 435.1,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__historyofsurgery-11819b03fac5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__historyofsurgery-11819b03fac5.json"
+   }
+  ],
+  "CN212|immunity": [
+   {
+    "h": "2ddae0c5a413",
+    "title": "Immunity",
+    "d": 673.0,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__immunity-2ddae0c5a413.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__immunity-2ddae0c5a413.json"
+   }
+  ],
+  "CN212|infertility": [
+   {
+    "h": "66a22c5cf0fe",
+    "title": "Infertility",
+    "d": 746.6,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__infertility-66a22c5cf0fe.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__infertility-66a22c5cf0fe.json"
+   }
+  ],
+  "CN212|introductiontosurgicalnursing": [
+   {
+    "h": "994a1f974ac1",
+    "title": "Introduction to surgical Nursing",
+    "d": 472.1,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__introductiontosurgicalnursing-994a1f974ac1.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__introductiontosurgicalnursing-994a1f974ac1.json"
+   }
+  ],
+  "CN212|menstruationdisorders": [
+   {
+    "h": "0d1879d97326",
+    "title": "Menstruation disorders",
+    "d": 683.6,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__menstruationdisorders-0d1879d97326.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__menstruationdisorders-0d1879d97326.json"
+   }
+  ],
+  "CN212|postoperativecare": [
+   {
+    "h": "81951d6ed465",
+    "title": "Post-operative Care",
+    "d": 650.9,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__postoperativecare-81951d6ed465.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn212__postoperativecare-81951d6ed465.json"
+   }
+  ],
+  "CN213|bereavement": [
+   {
+    "h": "5da417ed42d2",
+    "title": "Bereavement",
+    "d": 1078.5,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__bereavement-5da417ed42d2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__bereavement-5da417ed42d2.json"
+   }
+  ],
+  "CN213|breastfeedinganditseffectsonchildgrowthanddevelopment": [
+   {
+    "h": "e78c656aa6c4",
+    "title": "Breastfeeding and its effects on child growth and development",
+    "d": 944.8,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__breastfeedinganditseffectsonchildgrowtha-e78c656aa6c4.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__breastfeedinganditseffectsonchildgrowtha-e78c656aa6c4.json"
+   }
+  ],
+  "CN213|careofthenewborn": [
+   {
+    "h": "1d50e9157095",
+    "title": "Care of the new born",
+    "d": 722.5,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__careofthenewborn-1d50e9157095.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__careofthenewborn-1d50e9157095.json"
+   }
+  ],
+  "CN213|characteristicfeaturesofanormalinfantandchild": [
+   {
+    "h": "db7d907975a9",
+    "title": "Characteristic features of a normal infant and child",
+    "d": 877.2,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__characteristicfeaturesofanormalinfantand-db7d907975a9.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__characteristicfeaturesofanormalinfantand-db7d907975a9.json"
+   }
+  ],
+  "CN213|childgrowthanddevelopment": [
+   {
+    "h": "e690fa5505cf",
+    "title": "Child growth and development",
+    "d": 730.8,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__childgrowthanddevelopment-e690fa5505cf.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__childgrowthanddevelopment-e690fa5505cf.json"
+   }
+  ],
+  "CN213|childhealthandnutrition": [
+   {
+    "h": "0cc996d45d58",
+    "title": "Child health and nutrition",
+    "d": 1278.1,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__childhealthandnutrition-0cc996d45d58.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__childhealthandnutrition-0cc996d45d58.json"
+   }
+  ],
+  "CN213|communicationprocess": [
+   {
+    "h": "fb5645e03f8d",
+    "title": "Communication process",
+    "d": 1156.6,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__communicationprocess-fb5645e03f8d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__communicationprocess-fb5645e03f8d.json"
+   }
+  ],
+  "CN213|deathanddying": [
+   {
+    "h": "434c09489234",
+    "title": "Death and dying",
+    "d": 1438.9,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__deathanddying-434c09489234.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__deathanddying-434c09489234.json"
+   }
+  ],
+  "CN213|growthmonitoringandpromotion": [
+   {
+    "h": "a745ed27ede5",
+    "title": "Growth Monitoring and Promotion",
+    "d": 772.5,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__growthmonitoringandpromotion-a745ed27ede5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__growthmonitoringandpromotion-a745ed27ede5.json"
+   }
+  ],
+  "CN213|hospiceconcept": [
+   {
+    "h": "dc47fac269f3",
+    "title": "Hospice concept",
+    "d": 1000.5,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__hospiceconcept-dc47fac269f3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__hospiceconcept-dc47fac269f3.json"
+   }
+  ],
+  "CN213|introductiontopaediatrics": [
+   {
+    "h": "dae7921307d0",
+    "title": "Introduction to Paediatrics",
+    "d": 951.0,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__introductiontopaediatrics-dae7921307d0.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__introductiontopaediatrics-dae7921307d0.json"
+   }
+  ],
+  "CN213|malnutritioninchildren": [
+   {
+    "h": "75bc9e05d4c7",
+    "title": "Malnutrition in children",
+    "d": 861.2,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__malnutritioninchildren-75bc9e05d4c7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__malnutritioninchildren-75bc9e05d4c7.json"
+   }
+  ],
+  "CN213|painandpaincontrol": [
+   {
+    "h": "8260ea3c37a8",
+    "title": "Pain and pain control",
+    "d": 1324.7,
+    "archived": "2026-12-27-0939",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__painandpaincontrol-8260ea3c37a8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-27-0939-1/notes__cn213__painandpaincontrol-8260ea3c37a8.json"
    }
   ]
  },
