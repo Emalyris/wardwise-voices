@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-27",
+ "made": "2026-12-28",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-54a271a3f6a7.mp3",
@@ -940,12 +940,278 @@
    "title": "Klumpkes palsy",
    "h": "613f27d1d078"
   },
+  "CM222|nutritionaldisordersinchildren": {
+   "a": "cm222/nutritionaldisordersinchildren-cd3df73521eb.mp3",
+   "t": "cm222/nutritionaldisordersinchildren-cd3df73521eb.json",
+   "d": 2629.9,
+   "title": "Nutritional disorders in children",
+   "h": "cd3df73521eb"
+  },
+  "CM222|obstetricpharmacology": {
+   "a": "cm222/obstetricpharmacology-0706f350a181.mp3",
+   "t": "cm222/obstetricpharmacology-0706f350a181.json",
+   "d": 2216.3,
+   "title": "Obstetric Pharmacology",
+   "h": "0706f350a181"
+  },
+  "CM222|rupturedinternalorgans": {
+   "a": "cm222/rupturedinternalorgans-56afc7f1eac8.mp3",
+   "t": "cm222/rupturedinternalorgans-56afc7f1eac8.json",
+   "d": 1575.9,
+   "title": "Ruptured internal organs",
+   "h": "56afc7f1eac8"
+  },
+  "CM311|abortion": {
+   "a": "cm311/abortion-1e44ad0abd3a.mp3",
+   "t": "cm311/abortion-1e44ad0abd3a.json",
+   "d": 1105.3,
+   "title": "Abortion",
+   "h": "1e44ad0abd3a"
+  },
+  "CM311|adolescentfriendlyhealthservices": {
+   "a": "cm311/adolescentfriendlyhealthservices-ca733a585d1b.mp3",
+   "t": "cm311/adolescentfriendlyhealthservices-ca733a585d1b.json",
+   "d": 918.8,
+   "title": "Adolescent friendly health services",
+   "h": "ca733a585d1b"
+  },
+  "CM311|adolescentreproductivehealthanddevelopment": {
+   "a": "cm311/adolescentreproductivehealthanddevelopme-2393147e3b8d.mp3",
+   "t": "cm311/adolescentreproductivehealthanddevelopme-2393147e3b8d.json",
+   "d": 954.0,
+   "title": "Adolescent Reproductive Health and Development",
+   "h": "2393147e3b8d"
+  },
+  "CM311|adolescentsexuality": {
+   "a": "cm311/adolescentsexuality-4168705c380b.mp3",
+   "t": "cm311/adolescentsexuality-4168705c380b.json",
+   "d": 906.6,
+   "title": "Adolescent Sexuality",
+   "h": "4168705c380b"
+  },
+  "CM311|basicfactsaboutstis": {
+   "a": "cm311/basicfactsaboutstis-7d27313f4f0d.mp3",
+   "t": "cm311/basicfactsaboutstis-7d27313f4f0d.json",
+   "d": 978.9,
+   "title": "Basic Facts about STIs",
+   "h": "7d27313f4f0d"
+  },
+  "CM311|cervicalerosiontraumaandpolyps": {
+   "a": "cm311/cervicalerosiontraumaandpolyps-c76674a4c77b.mp3",
+   "t": "cm311/cervicalerosiontraumaandpolyps-c76674a4c77b.json",
+   "d": 977.2,
+   "title": "Cervical erosion, trauma and polyps",
+   "h": "c76674a4c77b"
+  },
+  "CM311|chancroidbalanitisandsyphilis": {
+   "a": "cm311/chancroidbalanitisandsyphilis-305b23bc3316.mp3",
+   "t": "cm311/chancroidbalanitisandsyphilis-305b23bc3316.json",
+   "d": 1049.2,
+   "title": "Chancroid, Balanitis and Syphilis",
+   "h": "305b23bc3316"
+  },
+  "CM311|domesticviolence": {
+   "a": "cm311/domesticviolence-d644a374df74.mp3",
+   "t": "cm311/domesticviolence-d644a374df74.json",
+   "d": 957.1,
+   "title": "Domestic violence",
+   "h": "d644a374df74"
+  },
+  "CM311|dysfunctionaluterinebleeding": {
+   "a": "cm311/dysfunctionaluterinebleeding-52884a5ccde3.mp3",
+   "t": "cm311/dysfunctionaluterinebleeding-52884a5ccde3.json",
+   "d": 1051.2,
+   "title": "Dysfunctional uterine bleeding",
+   "h": "52884a5ccde3"
+  },
+  "CM311|ectopicpregnancy": {
+   "a": "cm311/ectopicpregnancy-0a3bc346f406.mp3",
+   "t": "cm311/ectopicpregnancy-0a3bc346f406.json",
+   "d": 976.3,
+   "title": "Ectopic Pregnancy",
+   "h": "0a3bc346f406"
+  },
+  "CM311|familyplanningcounseling": {
+   "a": "cm311/familyplanningcounseling-5370af345482.mp3",
+   "t": "cm311/familyplanningcounseling-5370af345482.json",
+   "d": 931.0,
+   "title": "Family Planning Counseling",
+   "h": "5370af345482"
+  },
+  "CM311|familyplanningmethodsandtheirmodeofaction": {
+   "a": "cm311/familyplanningmethodsandtheirmodeofactio-37260771ce14.mp3",
+   "t": "cm311/familyplanningmethodsandtheirmodeofactio-37260771ce14.json",
+   "d": 1010.9,
+   "title": "Family planning methods and their mode of action",
+   "h": "37260771ce14"
+  },
+  "CM311|fibroids": {
+   "a": "cm311/fibroids-4f1a38a243dd.mp3",
+   "t": "cm311/fibroids-4f1a38a243dd.json",
+   "d": 935.2,
+   "title": "Fibroids",
+   "h": "4f1a38a243dd"
+  },
+  "CM311|gendersexualbasedviolence": {
+   "a": "cm311/gendersexualbasedviolence-46b571b44b10.mp3",
+   "t": "cm311/gendersexualbasedviolence-46b571b44b10.json",
+   "d": 1100.6,
+   "title": "Gender/sexual based violence",
+   "h": "46b571b44b10"
+  },
+  "CM311|genitalcancersbreastcervixuterusandovaries": {
+   "a": "cm311/genitalcancersbreastcervixuterusandovari-54fa382f5186.mp3",
+   "t": "cm311/genitalcancersbreastcervixuterusandovari-54fa382f5186.json",
+   "d": 1415.2,
+   "title": "Genital cancers (Breast, Cervix, Uterus, and Ovaries)",
+   "h": "54fa382f5186"
+  },
+  "CM311|genitalulcersyndrome": {
+   "a": "cm311/genitalulcersyndrome-7a2488530ab0.mp3",
+   "t": "cm311/genitalulcersyndrome-7a2488530ab0.json",
+   "d": 1064.0,
+   "title": "Genital Ulcer Syndrome",
+   "h": "7a2488530ab0"
+  },
+  "CM311|gonorrhoeachlamydiatrichomoniasisvaginosiswartsandherpespid": {
+   "a": "cm311/gonorrhoeachlamydiatrichomoniasisvaginos-02f50e04d31e.mp3",
+   "t": "cm311/gonorrhoeachlamydiatrichomoniasisvaginos-02f50e04d31e.json",
+   "d": 1252.7,
+   "title": "Gonorrhoea, Chlamydia, Trichomoniasis, Vaginosis, Warts and Herpes, PID",
+   "h": "02f50e04d31e"
+  },
+  "CM311|hormonalmethods": {
+   "a": "cm311/hormonalmethods-2081ca82a3a1.mp3",
+   "t": "cm311/hormonalmethods-2081ca82a3a1.json",
+   "d": 1272.9,
+   "title": "Hormonal Methods",
+   "h": "2081ca82a3a1"
+  },
+  "CM311|integrationofreproductivehealthservices": {
+   "a": "cm311/integrationofreproductivehealthservices-f99ca173b33d.mp3",
+   "t": "cm311/integrationofreproductivehealthservices-f99ca173b33d.json",
+   "d": 925.0,
+   "title": "Integration of Reproductive Health Services",
+   "h": "f99ca173b33d"
+  },
+  "CM311|introductiontoreproductivehealth": {
+   "a": "cm311/introductiontoreproductivehealth-85aa3b486755.mp3",
+   "t": "cm311/introductiontoreproductivehealth-85aa3b486755.json",
+   "d": 1001.7,
+   "title": "Introduction to Reproductive Health",
+   "h": "85aa3b486755"
+  },
+  "CM311|introductiontostis": {
+   "a": "cm311/introductiontostis-77a504f2e792.mp3",
+   "t": "cm311/introductiontostis-77a504f2e792.json",
+   "d": 1075.8,
+   "title": "Introduction to STIs",
+   "h": "77a504f2e792"
+  },
+  "CM311|lowerabdominalpainsyndrome": {
+   "a": "cm311/lowerabdominalpainsyndrome-667053c5e2cb.mp3",
+   "t": "cm311/lowerabdominalpainsyndrome-667053c5e2cb.json",
+   "d": 1100.6,
+   "title": "Lower Abdominal Pain Syndrome",
+   "h": "667053c5e2cb"
+  },
+  "CM311|maleinvolvementinrh": {
+   "a": "cm311/maleinvolvementinrh-005eef1520a6.mp3",
+   "t": "cm311/maleinvolvementinrh-005eef1520a6.json",
+   "d": 905.9,
+   "title": "Male involvement in RH",
+   "h": "005eef1520a6"
+  },
+  "CM311|menstruationdisorders": {
+   "a": "cm311/menstruationdisorders-f6e1066f7989.mp3",
+   "t": "cm311/menstruationdisorders-f6e1066f7989.json",
+   "d": 1357.6,
+   "title": "Menstruation disorders",
+   "h": "f6e1066f7989"
+  },
+  "CM311|nonhormonalmethodsandpermanentmethods": {
+   "a": "cm311/nonhormonalmethodsandpermanentmethods-724412359ba7.mp3",
+   "t": "cm311/nonhormonalmethodsandpermanentmethods-724412359ba7.json",
+   "d": 1099.0,
+   "title": "Non-Hormonal Methods & Permanent Methods",
+   "h": "724412359ba7"
+  },
+  "CM311|pelvicinflammatorydiseases": {
+   "a": "cm311/pelvicinflammatorydiseases-75bb4bc2e594.mp3",
+   "t": "cm311/pelvicinflammatorydiseases-75bb4bc2e594.json",
+   "d": 1092.9,
+   "title": "Pelvic Inflammatory Diseases",
+   "h": "75bb4bc2e594"
+  },
+  "CM311|safemotherhood": {
+   "a": "cm311/safemotherhood-6633319d3fa6.mp3",
+   "t": "cm311/safemotherhood-6633319d3fa6.json",
+   "d": 949.6,
+   "title": "Safe motherhood",
+   "h": "6633319d3fa6"
+  },
+  "CM311|structuralabnormalities": {
+   "a": "cm311/structuralabnormalities-c4cf6be77a4a.mp3",
+   "t": "cm311/structuralabnormalities-c4cf6be77a4a.json",
+   "d": 948.6,
+   "title": "Structural abnormalities",
+   "h": "c4cf6be77a4a"
+  },
+  "CM311|syndromicmanagementofsti": {
+   "a": "cm311/syndromicmanagementofsti-d1d426ed3544.mp3",
+   "t": "cm311/syndromicmanagementofsti-d1d426ed3544.json",
+   "d": 1093.2,
+   "title": "Syndromic management of STI",
+   "h": "d1d426ed3544"
+  },
+  "CM311|urethraldischargesyndrome": {
+   "a": "cm311/urethraldischargesyndrome-1294479c7e65.mp3",
+   "t": "cm311/urethraldischargesyndrome-1294479c7e65.json",
+   "d": 1050.0,
+   "title": "Urethral Discharge Syndrome",
+   "h": "1294479c7e65"
+  },
+  "CM311|uterineprolapse": {
+   "a": "cm311/uterineprolapse-c3322a862e94.mp3",
+   "t": "cm311/uterineprolapse-c3322a862e94.json",
+   "d": 960.9,
+   "title": "Uterine prolapse",
+   "h": "c3322a862e94"
+  },
+  "CM311|vesicovaginalfistulavvfandrectovaginalfistularvf": {
+   "a": "cm311/vesicovaginalfistulavvfandrectovaginalfi-5a7fbc51714b.mp3",
+   "t": "cm311/vesicovaginalfistulavvfandrectovaginalfi-5a7fbc51714b.json",
+   "d": 1088.7,
+   "title": "Vesico-Vaginal Fistula (VVF) and Recto-Vaginal fistula (RVF)",
+   "h": "5a7fbc51714b"
+  },
+  "CM311|vulnerablegroups": {
+   "a": "cm311/vulnerablegroups-2b8e159539d1.mp3",
+   "t": "cm311/vulnerablegroups-2b8e159539d1.json",
+   "d": 919.0,
+   "title": "Vulnerable groups",
+   "h": "2b8e159539d1"
+  },
+  "CM312|assessmentofthementallyill": {
+   "a": "cm312/assessmentofthementallyill-ac709b14df53.mp3",
+   "t": "cm312/assessmentofthementallyill-ac709b14df53.json",
+   "d": 1577.8,
+   "title": "Assessment of the mentally ill",
+   "h": "ac709b14df53"
+  },
   "CM312|classificationofmentalillnesses": {
    "a": "cm312/classificationofmentalillnesses-1dae7b80509b.mp3",
    "t": "cm312/classificationofmentalillnesses-1dae7b80509b.json",
    "d": 885.5,
    "title": "Classification of mental illnesses",
    "h": "1dae7b80509b"
+  },
+  "CM312|commonmentalpsychiatricconditionsinmidwiferypractice": {
+   "a": "cm312/commonmentalpsychiatricconditionsinmidwi-5a9d0becbdb3.mp3",
+   "t": "cm312/commonmentalpsychiatricconditionsinmidwi-5a9d0becbdb3.json",
+   "d": 1688.2,
+   "title": "Common mental/ psychiatric conditions in midwifery practice",
+   "h": "5a9d0becbdb3"
   },
   "CM312|conceptsofmentalhealthandmentalillness": {
    "a": "cm312/conceptsofmentalhealthandmentalillness-19ba6aac43b9.mp3",
@@ -954,12 +1220,40 @@
    "title": "Concepts of mental health and mental illness",
    "h": "19ba6aac43b9"
   },
+  "CM312|ethicalcodesincounselling": {
+   "a": "cm312/ethicalcodesincounselling-089d5f501324.mp3",
+   "t": "cm312/ethicalcodesincounselling-089d5f501324.json",
+   "d": 1254.6,
+   "title": "Ethical codes in counselling",
+   "h": "089d5f501324"
+  },
+  "CM312|etiologicalfactorsofmentalillness": {
+   "a": "cm312/etiologicalfactorsofmentalillness-2b25690a98ba.mp3",
+   "t": "cm312/etiologicalfactorsofmentalillness-2b25690a98ba.json",
+   "d": 916.0,
+   "title": "Etiological factors of mental illness",
+   "h": "2b25690a98ba"
+  },
   "CM313|budgeting": {
    "a": "cm313/budgeting-2f681a3ac351.mp3",
    "t": "cm313/budgeting-2f681a3ac351.json",
    "d": 1104.6,
    "title": "Budgeting",
    "h": "2f681a3ac351"
+  },
+  "CM313|businesssustainabilityandgrowth": {
+   "a": "cm313/businesssustainabilityandgrowth-fade458fd5e9.mp3",
+   "t": "cm313/businesssustainabilityandgrowth-fade458fd5e9.json",
+   "d": 959.3,
+   "title": "Business sustainability and growth",
+   "h": "fade458fd5e9"
+  },
+  "CM313|communicationinhealthcare": {
+   "a": "cm313/communicationinhealthcare-a6cefad7dc22.mp3",
+   "t": "cm313/communicationinhealthcare-a6cefad7dc22.json",
+   "d": 998.0,
+   "title": "Communication in health care",
+   "h": "a6cefad7dc22"
   },
   "CM313|conflictresolution": {
    "a": "cm313/conflictresolution-b138ec5bbb19.mp3",
@@ -2334,11 +2628,11 @@
    "h": "115f97b2c6c4"
   },
   "CN212|tumors": {
-   "a": "cn212/tumors-b9e418d5d4c2.mp3",
-   "t": "cn212/tumors-b9e418d5d4c2.json",
-   "d": 603.9,
+   "a": "cn212/tumors-923338fa0e82.mp3",
+   "t": "cn212/tumors-923338fa0e82.json",
+   "d": 1088.5,
    "title": "Tumors",
-   "h": "b9e418d5d4c2"
+   "h": "923338fa0e82"
   },
   "CN212|vesicovaginalfistulavvfandrectovaginalfistularvf": {
    "a": "cn212/vesicovaginalfistulavvfandrectovaginalfi-1f90e3a6c474.mp3",
