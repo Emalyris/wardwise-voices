@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-29",
+ "made": "2026-12-30",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-54a271a3f6a7.mp3",
@@ -3986,32 +3986,32 @@
    "h": "d794bb923a74"
   },
   "CN311|hepatitis": {
-   "a": "cn311/hepatitis-faa3f175f58c.mp3",
-   "t": "cn311/hepatitis-faa3f175f58c.json",
-   "d": 437.2,
+   "a": "cn311/hepatitis-c2c9ff7467eb.mp3",
+   "t": "cn311/hepatitis-c2c9ff7467eb.json",
+   "d": 1370.5,
    "title": "Hepatitis",
-   "h": "faa3f175f58c"
+   "h": "c2c9ff7467eb"
   },
   "CN311|introductiontocommunicablediseases": {
-   "a": "cn311/introductiontocommunicablediseases-d9f3c4fc70fb.mp3",
-   "t": "cn311/introductiontocommunicablediseases-d9f3c4fc70fb.json",
-   "d": 1025.5,
+   "a": "cn311/introductiontocommunicablediseases-06ed971088ea.mp3",
+   "t": "cn311/introductiontocommunicablediseases-06ed971088ea.json",
+   "d": 1132.0,
    "title": "Introduction to communicable diseases",
-   "h": "d9f3c4fc70fb"
+   "h": "06ed971088ea"
   },
   "CN311|leprosy": {
-   "a": "cn311/leprosy-6caef0ca9a83.mp3",
-   "t": "cn311/leprosy-6caef0ca9a83.json",
-   "d": 508.7,
+   "a": "cn311/leprosy-7979b6ae08cd.mp3",
+   "t": "cn311/leprosy-7979b6ae08cd.json",
+   "d": 1215.5,
    "title": "Leprosy",
-   "h": "6caef0ca9a83"
+   "h": "7979b6ae08cd"
   },
   "CN311|malaria": {
-   "a": "cn311/malaria-c3b211e36bc5.mp3",
-   "t": "cn311/malaria-c3b211e36bc5.json",
-   "d": 566.5,
+   "a": "cn311/malaria-53ceb40baba8.mp3",
+   "t": "cn311/malaria-53ceb40baba8.json",
+   "d": 1680.2,
    "title": "Malaria",
-   "h": "c3b211e36bc5"
+   "h": "53ceb40baba8"
   },
   "CN311|measles": {
    "a": "cn311/measles-a44d58340612.mp3",
@@ -4028,130 +4028,130 @@
    "h": "dbe348379084"
   },
   "CN311|onchocerciasisriverblindness": {
-   "a": "cn311/onchocerciasisriverblindness-e825d8ed95f4.mp3",
-   "t": "cn311/onchocerciasisriverblindness-e825d8ed95f4.json",
-   "d": 396.3,
+   "a": "cn311/onchocerciasisriverblindness-fbeb4d93a30e.mp3",
+   "t": "cn311/onchocerciasisriverblindness-fbeb4d93a30e.json",
+   "d": 829.4,
    "title": "Onchocerciasis (River blindness)",
-   "h": "e825d8ed95f4"
+   "h": "fbeb4d93a30e"
   },
   "CN311|rabies": {
-   "a": "cn311/rabies-60a5a08dd7fc.mp3",
-   "t": "cn311/rabies-60a5a08dd7fc.json",
-   "d": 464.9,
+   "a": "cn311/rabies-8a12e7a79e70.mp3",
+   "t": "cn311/rabies-8a12e7a79e70.json",
+   "d": 1123.5,
    "title": "Rabies",
-   "h": "60a5a08dd7fc"
+   "h": "8a12e7a79e70"
   },
   "CN311|sars": {
-   "a": "cn311/sars-244512b7922a.mp3",
-   "t": "cn311/sars-244512b7922a.json",
-   "d": 367.5,
+   "a": "cn311/sars-c63a43e881ff.mp3",
+   "t": "cn311/sars-c63a43e881ff.json",
+   "d": 853.6,
    "title": "SARS",
-   "h": "244512b7922a"
+   "h": "c63a43e881ff"
   },
   "CN311|scabies": {
-   "a": "cn311/scabies-da97371b0bf2.mp3",
-   "t": "cn311/scabies-da97371b0bf2.json",
-   "d": 384.1,
+   "a": "cn311/scabies-2b7d9ae59c9b.mp3",
+   "t": "cn311/scabies-2b7d9ae59c9b.json",
+   "d": 964.1,
    "title": "Scabies",
-   "h": "da97371b0bf2"
+   "h": "2b7d9ae59c9b"
   },
   "CN311|schistosomiasis": {
-   "a": "cn311/schistosomiasis-03f74a53676d.mp3",
-   "t": "cn311/schistosomiasis-03f74a53676d.json",
-   "d": 363.5,
+   "a": "cn311/schistosomiasis-dfaa64462071.mp3",
+   "t": "cn311/schistosomiasis-dfaa64462071.json",
+   "d": 871.2,
    "title": "schistosomiasis",
-   "h": "03f74a53676d"
+   "h": "dfaa64462071"
   },
   "CN311|schistosomiasissnailfeverbilharzia": {
-   "a": "cn311/schistosomiasissnailfeverbilharzia-bcfc8f8ace6d.mp3",
-   "t": "cn311/schistosomiasissnailfeverbilharzia-bcfc8f8ace6d.json",
-   "d": 356.1,
+   "a": "cn311/schistosomiasissnailfeverbilharzia-0f0f9aef61f2.mp3",
+   "t": "cn311/schistosomiasissnailfeverbilharzia-0f0f9aef61f2.json",
+   "d": 867.2,
    "title": "Schistosomiasis(Snail Fever/bilharzia)",
-   "h": "bcfc8f8ace6d"
+   "h": "0f0f9aef61f2"
   },
   "CN311|stye": {
-   "a": "cn311/stye-b16cce78a70c.mp3",
-   "t": "cn311/stye-b16cce78a70c.json",
-   "d": 320.4,
+   "a": "cn311/stye-ab914dadf6fa.mp3",
+   "t": "cn311/stye-ab914dadf6fa.json",
+   "d": 832.2,
    "title": "Stye",
-   "h": "b16cce78a70c"
+   "h": "ab914dadf6fa"
   },
   "CN311|tetanus": {
-   "a": "cn311/tetanus-a9ea2f3643b3.mp3",
-   "t": "cn311/tetanus-a9ea2f3643b3.json",
-   "d": 530.9,
+   "a": "cn311/tetanus-159eeadd746a.mp3",
+   "t": "cn311/tetanus-159eeadd746a.json",
+   "d": 1202.8,
    "title": "Tetanus",
-   "h": "a9ea2f3643b3"
+   "h": "159eeadd746a"
   },
   "CN311|trachoma": {
-   "a": "cn311/trachoma-fbc5ae444ecd.mp3",
-   "t": "cn311/trachoma-fbc5ae444ecd.json",
-   "d": 310.9,
+   "a": "cn311/trachoma-1aad8ab2f8aa.mp3",
+   "t": "cn311/trachoma-1aad8ab2f8aa.json",
+   "d": 1047.9,
    "title": "Trachoma",
-   "h": "fbc5ae444ecd"
+   "h": "1aad8ab2f8aa"
   },
   "CN311|trypanosomiasissleepingsickness": {
-   "a": "cn311/trypanosomiasissleepingsickness-172eb2147a08.mp3",
-   "t": "cn311/trypanosomiasissleepingsickness-172eb2147a08.json",
-   "d": 586.6,
+   "a": "cn311/trypanosomiasissleepingsickness-e6f901c467bb.mp3",
+   "t": "cn311/trypanosomiasissleepingsickness-e6f901c467bb.json",
+   "d": 980.3,
    "title": "Trypanosomiasis (sleeping sickness)",
-   "h": "172eb2147a08"
+   "h": "e6f901c467bb"
   },
   "CN311|tuberculosis": {
-   "a": "cn311/tuberculosis-8e0025a27831.mp3",
-   "t": "cn311/tuberculosis-8e0025a27831.json",
-   "d": 375.8,
+   "a": "cn311/tuberculosis-8f4cafb6e50f.mp3",
+   "t": "cn311/tuberculosis-8f4cafb6e50f.json",
+   "d": 1351.0,
    "title": "Tuberculosis",
-   "h": "8e0025a27831"
+   "h": "8f4cafb6e50f"
   },
   "CN311|typhoidfever": {
-   "a": "cn311/typhoidfever-6cac60e1982b.mp3",
-   "t": "cn311/typhoidfever-6cac60e1982b.json",
-   "d": 519.4,
+   "a": "cn311/typhoidfever-efa5dd23bf18.mp3",
+   "t": "cn311/typhoidfever-efa5dd23bf18.json",
+   "d": 910.8,
    "title": "Typhoid Fever",
-   "h": "6cac60e1982b"
+   "h": "efa5dd23bf18"
   },
   "CN311|yellowfever": {
-   "a": "cn311/yellowfever-453377947610.mp3",
-   "t": "cn311/yellowfever-453377947610.json",
-   "d": 455.5,
+   "a": "cn311/yellowfever-eb02b4087cc0.mp3",
+   "t": "cn311/yellowfever-eb02b4087cc0.json",
+   "d": 795.8,
    "title": "Yellow Fever",
-   "h": "453377947610"
+   "h": "eb02b4087cc0"
   },
   "CN312|adolescentandreproductivehealth": {
-   "a": "cn312/adolescentandreproductivehealth-4aa020df782b.mp3",
-   "t": "cn312/adolescentandreproductivehealth-4aa020df782b.json",
-   "d": 604.4,
+   "a": "cn312/adolescentandreproductivehealth-575bdf79a425.mp3",
+   "t": "cn312/adolescentandreproductivehealth-575bdf79a425.json",
+   "d": 1045.9,
    "title": "Adolescent and reproductive health",
-   "h": "4aa020df782b"
+   "h": "575bdf79a425"
   },
   "CN312|adolescentfriendlyhealthservices": {
-   "a": "cn312/adolescentfriendlyhealthservices-9f85e7c14e0f.mp3",
-   "t": "cn312/adolescentfriendlyhealthservices-9f85e7c14e0f.json",
-   "d": 585.3,
+   "a": "cn312/adolescentfriendlyhealthservices-171fc236aa8c.mp3",
+   "t": "cn312/adolescentfriendlyhealthservices-171fc236aa8c.json",
+   "d": 980.0,
    "title": "Adolescent friendly health services",
-   "h": "9f85e7c14e0f"
+   "h": "171fc236aa8c"
   },
   "CN312|adolescenthealthanddevelopment": {
-   "a": "cn312/adolescenthealthanddevelopment-019caac1cfbf.mp3",
-   "t": "cn312/adolescenthealthanddevelopment-019caac1cfbf.json",
-   "d": 687.6,
+   "a": "cn312/adolescenthealthanddevelopment-e276209f5684.mp3",
+   "t": "cn312/adolescenthealthanddevelopment-e276209f5684.json",
+   "d": 987.1,
    "title": "Adolescent health and development",
-   "h": "019caac1cfbf"
+   "h": "e276209f5684"
   },
   "CN312|careofababyscord": {
-   "a": "cn312/careofababyscord-15b17c71c406.mp3",
-   "t": "cn312/careofababyscord-15b17c71c406.json",
-   "d": 274.9,
+   "a": "cn312/careofababyscord-b4d93a5f1ecc.mp3",
+   "t": "cn312/careofababyscord-b4d93a5f1ecc.json",
+   "d": 831.4,
    "title": "Care of a baby\u2019s cord",
-   "h": "15b17c71c406"
+   "h": "b4d93a5f1ecc"
   },
   "CN312|chancroidbalanitisandsyphilis": {
-   "a": "cn312/chancroidbalanitisandsyphilis-70b10ebe33af.mp3",
-   "t": "cn312/chancroidbalanitisandsyphilis-70b10ebe33af.json",
-   "d": 496.6,
+   "a": "cn312/chancroidbalanitisandsyphilis-6d636e9d89a2.mp3",
+   "t": "cn312/chancroidbalanitisandsyphilis-6d636e9d89a2.json",
+   "d": 1212.9,
    "title": "Chancroid, Balanitis and Syphilis",
-   "h": "70b10ebe33af"
+   "h": "6d636e9d89a2"
   },
   "CN312|communicationinguidanceandcounseling": {
    "a": "cn312/communicationinguidanceandcounseling-e9da213de853.mp3",
@@ -4175,32 +4175,32 @@
    "h": "0930f2e09df1"
   },
   "CN312|ethicalcodesincounselling": {
-   "a": "cn312/ethicalcodesincounselling-b005324fa0cc.mp3",
-   "t": "cn312/ethicalcodesincounselling-b005324fa0cc.json",
-   "d": 395.4,
+   "a": "cn312/ethicalcodesincounselling-0e927167b2a3.mp3",
+   "t": "cn312/ethicalcodesincounselling-0e927167b2a3.json",
+   "d": 794.3,
    "title": "Ethical codes in counselling",
-   "h": "b005324fa0cc"
+   "h": "0e927167b2a3"
   },
   "CN312|examinationofplacenta": {
-   "a": "cn312/examinationofplacenta-f597ad26ab0a.mp3",
-   "t": "cn312/examinationofplacenta-f597ad26ab0a.json",
-   "d": 272.7,
+   "a": "cn312/examinationofplacenta-3bc54307c885.mp3",
+   "t": "cn312/examinationofplacenta-3bc54307c885.json",
+   "d": 859.5,
    "title": "Examination of placenta",
-   "h": "f597ad26ab0a"
+   "h": "3bc54307c885"
   },
   "CN312|gonorrhoeachlamydiatrichomoniasisvaginosiswartsandherpespid": {
-   "a": "cn312/gonorrhoeachlamydiatrichomoniasisvaginos-b7ccd67bde26.mp3",
-   "t": "cn312/gonorrhoeachlamydiatrichomoniasisvaginos-b7ccd67bde26.json",
-   "d": 614.7,
+   "a": "cn312/gonorrhoeachlamydiatrichomoniasisvaginos-6a94e3286a4e.mp3",
+   "t": "cn312/gonorrhoeachlamydiatrichomoniasisvaginos-6a94e3286a4e.json",
+   "d": 1404.8,
    "title": "Gonorrhoea, Chlamydia, Trichomoniasis, Vaginosis, Warts and Herpes, PID",
-   "h": "b7ccd67bde26"
+   "h": "6a94e3286a4e"
   },
   "CN312|groupcounseling": {
-   "a": "cn312/groupcounseling-04af015e4a69.mp3",
-   "t": "cn312/groupcounseling-04af015e4a69.json",
-   "d": 405.1,
+   "a": "cn312/groupcounseling-e81dec82dbaf.mp3",
+   "t": "cn312/groupcounseling-e81dec82dbaf.json",
+   "d": 822.2,
    "title": "Group counseling",
-   "h": "04af015e4a69"
+   "h": "e81dec82dbaf"
   },
   "CN312|groupcounselling": {
    "a": "cn312/groupcounselling-99ce149bd217.mp3",
@@ -4210,32 +4210,32 @@
    "h": "99ce149bd217"
   },
   "CN312|healtheducationofmothers": {
-   "a": "cn312/healtheducationofmothers-8a04a34854fd.mp3",
-   "t": "cn312/healtheducationofmothers-8a04a34854fd.json",
-   "d": 358.7,
+   "a": "cn312/healtheducationofmothers-c8e9fc85c46d.mp3",
+   "t": "cn312/healtheducationofmothers-c8e9fc85c46d.json",
+   "d": 920.6,
    "title": "Health education of mothers",
-   "h": "8a04a34854fd"
+   "h": "c8e9fc85c46d"
   },
   "CN312|hivaidsmanagement": {
-   "a": "cn312/hivaidsmanagement-8ca5c9e5aff9.mp3",
-   "t": "cn312/hivaidsmanagement-8ca5c9e5aff9.json",
-   "d": 1406.2,
+   "a": "cn312/hivaidsmanagement-c82e69294dea.mp3",
+   "t": "cn312/hivaidsmanagement-c82e69294dea.json",
+   "d": 1531.7,
    "title": "HIV/AIDS Management",
-   "h": "8ca5c9e5aff9"
+   "h": "c82e69294dea"
   },
   "CN312|identificationofmothersatriskandtheirreferral": {
-   "a": "cn312/identificationofmothersatriskandtheirref-85a64825cadb.mp3",
-   "t": "cn312/identificationofmothersatriskandtheirref-85a64825cadb.json",
-   "d": 585.2,
+   "a": "cn312/identificationofmothersatriskandtheirref-980d5c6d2d57.mp3",
+   "t": "cn312/identificationofmothersatriskandtheirref-980d5c6d2d57.json",
+   "d": 959.6,
    "title": "Identification of mothers at risk and their referral",
-   "h": "85a64825cadb"
+   "h": "980d5c6d2d57"
   },
   "CN312|introductiontoguidanceandcounselling": {
-   "a": "cn312/introductiontoguidanceandcounselling-b863a9fc7a07.mp3",
-   "t": "cn312/introductiontoguidanceandcounselling-b863a9fc7a07.json",
-   "d": 511.2,
+   "a": "cn312/introductiontoguidanceandcounselling-13ec99c9b955.mp3",
+   "t": "cn312/introductiontoguidanceandcounselling-13ec99c9b955.json",
+   "d": 899.5,
    "title": "Introduction to Guidance and Counselling",
-   "h": "b863a9fc7a07"
+   "h": "13ec99c9b955"
   },
   "CN312|managementof2ndstageoflabor": {
    "a": "cn312/managementof2ndstageoflabor-bc29476c39e4.mp3",
@@ -4245,74 +4245,74 @@
    "h": "bc29476c39e4"
   },
   "CN312|managementof2rdstageoflabor": {
-   "a": "cn312/managementof2rdstageoflabor-e66945cee058.mp3",
-   "t": "cn312/managementof2rdstageoflabor-e66945cee058.json",
-   "d": 615.8,
+   "a": "cn312/managementof2rdstageoflabor-eb62a5f4fad2.mp3",
+   "t": "cn312/managementof2rdstageoflabor-eb62a5f4fad2.json",
+   "d": 1005.6,
    "title": "Management of 2rd stage of labor",
-   "h": "e66945cee058"
+   "h": "eb62a5f4fad2"
   },
   "CN312|managementof3rdstageoflabor": {
-   "a": "cn312/managementof3rdstageoflabor-d2b7e856d5b3.mp3",
-   "t": "cn312/managementof3rdstageoflabor-d2b7e856d5b3.json",
-   "d": 460.5,
+   "a": "cn312/managementof3rdstageoflabor-cd645afc5ffd.mp3",
+   "t": "cn312/managementof3rdstageoflabor-cd645afc5ffd.json",
+   "d": 776.5,
    "title": "Management of 3rd stage of labor",
-   "h": "d2b7e856d5b3"
+   "h": "cd645afc5ffd"
   },
   "CN312|methodsoffamilyplanning": {
-   "a": "cn312/methodsoffamilyplanning-83d4bd996bcb.mp3",
-   "t": "cn312/methodsoffamilyplanning-83d4bd996bcb.json",
-   "d": 1142.8,
+   "a": "cn312/methodsoffamilyplanning-bc65ef6657e1.mp3",
+   "t": "cn312/methodsoffamilyplanning-bc65ef6657e1.json",
+   "d": 1354.1,
    "title": "Methods of family planning",
-   "h": "83d4bd996bcb"
+   "h": "bc65ef6657e1"
   },
   "CN312|pillarsofsafemotherhood": {
-   "a": "cn312/pillarsofsafemotherhood-9dec0dcdb784.mp3",
-   "t": "cn312/pillarsofsafemotherhood-9dec0dcdb784.json",
-   "d": 1188.3,
+   "a": "cn312/pillarsofsafemotherhood-88bd18b1a466.mp3",
+   "t": "cn312/pillarsofsafemotherhood-88bd18b1a466.json",
+   "d": 1280.5,
    "title": "Pillars of safe motherhood",
-   "h": "9dec0dcdb784"
+   "h": "88bd18b1a466"
   },
   "CN312|postabortioncare": {
-   "a": "cn312/postabortioncare-7b63cb09762f.mp3",
-   "t": "cn312/postabortioncare-7b63cb09762f.json",
-   "d": 1359.9,
+   "a": "cn312/postabortioncare-cf24847201ae.mp3",
+   "t": "cn312/postabortioncare-cf24847201ae.json",
+   "d": 1562.4,
    "title": "Post abortion care",
-   "h": "7b63cb09762f"
+   "h": "cf24847201ae"
   },
   "CN312|referralsystemformothers": {
-   "a": "cn312/referralsystemformothers-b95943025db7.mp3",
-   "t": "cn312/referralsystemformothers-b95943025db7.json",
-   "d": 315.6,
+   "a": "cn312/referralsystemformothers-fb89e6ec577b.mp3",
+   "t": "cn312/referralsystemformothers-fb89e6ec577b.json",
+   "d": 749.7,
    "title": "Referral system for mothers",
-   "h": "b95943025db7"
+   "h": "fb89e6ec577b"
   },
   "CN312|signsandsymptomsoflabor": {
-   "a": "cn312/signsandsymptomsoflabor-6c61ae538ce3.mp3",
-   "t": "cn312/signsandsymptomsoflabor-6c61ae538ce3.json",
-   "d": 583.0,
+   "a": "cn312/signsandsymptomsoflabor-6c17d0a438f4.mp3",
+   "t": "cn312/signsandsymptomsoflabor-6c17d0a438f4.json",
+   "d": 906.2,
    "title": "Signs and symptoms of Labor",
-   "h": "6c61ae538ce3"
+   "h": "6c17d0a438f4"
   },
   "CN312|signsandsymptomsofpregnancy": {
-   "a": "cn312/signsandsymptomsofpregnancy-e06363240bf7.mp3",
-   "t": "cn312/signsandsymptomsofpregnancy-e06363240bf7.json",
-   "d": 770.9,
+   "a": "cn312/signsandsymptomsofpregnancy-95b3ebc84e96.mp3",
+   "t": "cn312/signsandsymptomsofpregnancy-95b3ebc84e96.json",
+   "d": 881.3,
    "title": "Signs and symptoms of Pregnancy",
-   "h": "e06363240bf7"
+   "h": "95b3ebc84e96"
   },
   "CN312|stisintroduction": {
-   "a": "cn312/stisintroduction-a5473f82c269.mp3",
-   "t": "cn312/stisintroduction-a5473f82c269.json",
-   "d": 757.8,
+   "a": "cn312/stisintroduction-1b661dcc21f8.mp3",
+   "t": "cn312/stisintroduction-1b661dcc21f8.json",
+   "d": 1245.9,
    "title": "STI's Introduction",
-   "h": "a5473f82c269"
+   "h": "1b661dcc21f8"
   },
   "CN313|businesscompetition": {
-   "a": "cn313/businesscompetition-0ebe1239954f.mp3",
-   "t": "cn313/businesscompetition-0ebe1239954f.json",
-   "d": 489.9,
+   "a": "cn313/businesscompetition-56b5a1b15cbe.mp3",
+   "t": "cn313/businesscompetition-56b5a1b15cbe.json",
+   "d": 848.2,
    "title": "Business competition",
-   "h": "0ebe1239954f"
+   "h": "56b5a1b15cbe"
   },
   "CN313|businessopportunities": {
    "a": "cn313/businessopportunities-dd1fba9c1d87.mp3",
