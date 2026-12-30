@@ -129,18 +129,18 @@
    "h": "09229b2655d8"
   },
   "CM211|uterusuterinetubesandovaries": {
-   "a": "cm211/uterusuterinetubesandovaries-a9c7458bb8cf.mp3",
-   "t": "cm211/uterusuterinetubesandovaries-a9c7458bb8cf.json",
-   "d": 893.8,
+   "a": "cm211/uterusuterinetubesandovaries-dfbfe3bde1ef.mp3",
+   "t": "cm211/uterusuterinetubesandovaries-dfbfe3bde1ef.json",
+   "d": 895.8,
    "title": "Uterus, Uterine tubes and Ovaries",
-   "h": "a9c7458bb8cf"
+   "h": "dfbfe3bde1ef"
   },
   "CM211|varietiesofpelvis": {
-   "a": "cm211/varietiesofpelvis-ed84be8b9ae4.mp3",
-   "t": "cm211/varietiesofpelvis-ed84be8b9ae4.json",
-   "d": 516.7,
+   "a": "cm211/varietiesofpelvis-494498a8a058.mp3",
+   "t": "cm211/varietiesofpelvis-494498a8a058.json",
+   "d": 518.7,
    "title": "Varieties of Pelvis",
-   "h": "ed84be8b9ae4"
+   "h": "494498a8a058"
   },
   "CM211|varietiesoftheplacenta": {
    "a": "cm211/varietiesoftheplacenta-5fe232c925b7.mp3",
@@ -283,18 +283,18 @@
    "h": "394dde462108"
   },
   "CM212|normalsecondstageoflabourmechanismoflabour": {
-   "a": "cm212/normalsecondstageoflabourmechanismoflabo-815c7b21e466.mp3",
-   "t": "cm212/normalsecondstageoflabourmechanismoflabo-815c7b21e466.json",
-   "d": 434.9,
+   "a": "cm212/normalsecondstageoflabourmechanismoflabo-f14755b4fc90.mp3",
+   "t": "cm212/normalsecondstageoflabourmechanismoflabo-f14755b4fc90.json",
+   "d": 436.2,
    "title": "Normal second stage of labour Mechanism of labour",
-   "h": "815c7b21e466"
+   "h": "f14755b4fc90"
   },
   "CM212|normalsecondstageoflabourphysiology": {
-   "a": "cm212/normalsecondstageoflabourphysiology-d0d4f1b804f7.mp3",
-   "t": "cm212/normalsecondstageoflabourphysiology-d0d4f1b804f7.json",
-   "d": 420.0,
+   "a": "cm212/normalsecondstageoflabourphysiology-f9df3bc9d427.mp3",
+   "t": "cm212/normalsecondstageoflabourphysiology-f9df3bc9d427.json",
+   "d": 421.0,
    "title": "Normal second stage of labour Physiology",
-   "h": "d0d4f1b804f7"
+   "h": "f9df3bc9d427"
   },
   "CM212|normalthirdstageoflabourexaminationofplacenta": {
    "a": "cm212/normalthirdstageoflabourexaminationofpla-220249329b6f.mp3",
@@ -423,18 +423,18 @@
    "h": "63ad06132d64"
   },
   "CM213|childgrowthanddevelopment": {
-   "a": "cm213/childgrowthanddevelopment-cde79cbf674b.mp3",
-   "t": "cm213/childgrowthanddevelopment-cde79cbf674b.json",
-   "d": 731.7,
+   "a": "cm213/childgrowthanddevelopment-a4ede98b7098.mp3",
+   "t": "cm213/childgrowthanddevelopment-a4ede98b7098.json",
+   "d": 724.8,
    "title": "Child growth and development",
-   "h": "cde79cbf674b"
+   "h": "a4ede98b7098"
   },
   "CM213|communicationpreparationoffamily": {
-   "a": "cm213/communicationpreparationoffamily-7022122266e5.mp3",
-   "t": "cm213/communicationpreparationoffamily-7022122266e5.json",
-   "d": 528.6,
+   "a": "cm213/communicationpreparationoffamily-d3acc5889639.mp3",
+   "t": "cm213/communicationpreparationoffamily-d3acc5889639.json",
+   "d": 522.4,
    "title": "Communication/ Preparation of family",
-   "h": "7022122266e5"
+   "h": "d3acc5889639"
   },
   "CM213|conceptsofhospiceandpalliativecare": {
    "a": "cm213/conceptsofhospiceandpalliativecare-9a404e0ae8e7.mp3",
@@ -563,18 +563,18 @@
    "h": "17d1f5b8ed5c"
   },
   "CM213|terminalcare": {
-   "a": "cm213/terminalcare-1cb8fd733d8c.mp3",
-   "t": "cm213/terminalcare-1cb8fd733d8c.json",
-   "d": 469.8,
+   "a": "cm213/terminalcare-c9bef5e6a21a.mp3",
+   "t": "cm213/terminalcare-c9bef5e6a21a.json",
+   "d": 461.5,
    "title": "Terminal care",
-   "h": "1cb8fd733d8c"
+   "h": "c9bef5e6a21a"
   },
   "CM213|treatthechild": {
-   "a": "cm213/treatthechild-f41aafa10154.mp3",
-   "t": "cm213/treatthechild-f41aafa10154.json",
-   "d": 642.3,
+   "a": "cm213/treatthechild-2a7a3441eada.mp3",
+   "t": "cm213/treatthechild-2a7a3441eada.json",
+   "d": 636.3,
    "title": "Treat the Child",
-   "h": "f41aafa10154"
+   "h": "2a7a3441eada"
   },
   "CM221|abnormal3rdstage": {
    "a": "cm221/abnormal3rdstage-ceb61488313d.mp3",
@@ -701,6 +701,13 @@
    "d": 1062.7,
    "title": "Hemorrhagic fevers",
    "h": "5bc2f714fc3b"
+  },
+  "CM221|hepatitis": {
+   "a": "cm221/hepatitis-ac6c62d5e4a9.mp3",
+   "t": "cm221/hepatitis-ac6c62d5e4a9.json",
+   "d": 1142.6,
+   "title": "Hepatitis",
+   "h": "ac6c62d5e4a9"
   },
   "CM221|introductiontocommunicablediseases": {
    "a": "cm221/introductiontocommunicablediseases-3c2955b7d62f.mp3",
@@ -835,6 +842,20 @@
    "title": "Tuberculosis",
    "h": "84f90f41a55b"
   },
+  "CM221|typhoidfever": {
+   "a": "cm221/typhoidfever-254e695eeb4d.mp3",
+   "t": "cm221/typhoidfever-254e695eeb4d.json",
+   "d": 1058.6,
+   "title": "Typhoid Fever",
+   "h": "254e695eeb4d"
+  },
+  "CM221|yellowfever": {
+   "a": "cm221/yellowfever-362e4665c479.mp3",
+   "t": "cm221/yellowfever-362e4665c479.json",
+   "d": 1095.1,
+   "title": "Yellow Fever",
+   "h": "362e4665c479"
+  },
   "CM222|assessmentofnutritionalstatusofchildren": {
    "a": "cm222/assessmentofnutritionalstatusofchildren-76d4d01e6023.mp3",
    "t": "cm222/assessmentofnutritionalstatusofchildren-76d4d01e6023.json",
@@ -960,6 +981,20 @@
    "d": 1575.9,
    "title": "Ruptured internal organs",
    "h": "56afc7f1eac8"
+  },
+  "CM222|thecoldchain": {
+   "a": "cm222/thecoldchain-c833881ad816.mp3",
+   "t": "cm222/thecoldchain-c833881ad816.json",
+   "d": 1933.0,
+   "title": "The cold chain",
+   "h": "c833881ad816"
+  },
+  "CM223|communitybasedrehabilitationservicesforspecialcategoriesegpeoplewithdisabilities": {
+   "a": "cm223/communitybasedrehabilitationservicesfors-13521ab958cd.mp3",
+   "t": "cm223/communitybasedrehabilitationservicesfors-13521ab958cd.json",
+   "d": 1911.4,
+   "title": "Community based rehabilitation services for special categories e.g. people with disabilities",
+   "h": "13521ab958cd"
   },
   "CM223|healthcarewastemanagement": {
    "a": "cm223/healthcarewastemanagement-7058fa01133a.mp3",
@@ -3867,11 +3902,11 @@
    "h": "f772ad5030bd"
   },
   "CN311|conjuctivitis": {
-   "a": "cn311/conjuctivitis-0f8a73e7a505.mp3",
-   "t": "cn311/conjuctivitis-0f8a73e7a505.json",
-   "d": 383.7,
+   "a": "cn311/conjuctivitis-deb2957e7c6a.mp3",
+   "t": "cn311/conjuctivitis-deb2957e7c6a.json",
+   "d": 1831.9,
    "title": "Conjuctivitis",
-   "h": "0f8a73e7a505"
+   "h": "deb2957e7c6a"
   },
   "CN311|conjunctivitis": {
    "a": "cn311/conjunctivitis-3468188e6503.mp3",
@@ -3881,11 +3916,11 @@
    "h": "3468188e6503"
   },
   "CN311|cornealulcer": {
-   "a": "cn311/cornealulcer-47a47043abb3.mp3",
-   "t": "cn311/cornealulcer-47a47043abb3.json",
-   "d": 377.4,
+   "a": "cn311/cornealulcer-d835ae6c1345.mp3",
+   "t": "cn311/cornealulcer-d835ae6c1345.json",
+   "d": 1000.8,
    "title": "Corneal ulcer",
-   "h": "47a47043abb3"
+   "h": "d835ae6c1345"
   },
   "CN311|diseasestransmissioncycle": {
    "a": "cn311/diseasestransmissioncycle-5070ebee5131.mp3",
@@ -4014,18 +4049,18 @@
    "h": "53ceb40baba8"
   },
   "CN311|measles": {
-   "a": "cn311/measles-a44d58340612.mp3",
-   "t": "cn311/measles-a44d58340612.json",
-   "d": 463.3,
+   "a": "cn311/measles-9fd9d3233688.mp3",
+   "t": "cn311/measles-9fd9d3233688.json",
+   "d": 913.6,
    "title": "Measles",
-   "h": "a44d58340612"
+   "h": "9fd9d3233688"
   },
   "CN311|mumpsparotitis": {
-   "a": "cn311/mumpsparotitis-dbe348379084.mp3",
-   "t": "cn311/mumpsparotitis-dbe348379084.json",
-   "d": 513.5,
+   "a": "cn311/mumpsparotitis-a9ca5be3f058.mp3",
+   "t": "cn311/mumpsparotitis-a9ca5be3f058.json",
+   "d": 770.3,
    "title": "Mumps (Parotitis)",
-   "h": "dbe348379084"
+   "h": "a9ca5be3f058"
   },
   "CN311|onchocerciasisriverblindness": {
    "a": "cn311/onchocerciasisriverblindness-fbeb4d93a30e.mp3",
@@ -4154,11 +4189,11 @@
    "h": "6d636e9d89a2"
   },
   "CN312|communicationinguidanceandcounseling": {
-   "a": "cn312/communicationinguidanceandcounseling-e9da213de853.mp3",
-   "t": "cn312/communicationinguidanceandcounseling-e9da213de853.json",
-   "d": 630.2,
+   "a": "cn312/communicationinguidanceandcounseling-9960294f0eef.mp3",
+   "t": "cn312/communicationinguidanceandcounseling-9960294f0eef.json",
+   "d": 1377.3,
    "title": "Communication in guidance and counseling",
-   "h": "e9da213de853"
+   "h": "9960294f0eef"
   },
   "CN312|communicationinguidanceandcounselling": {
    "a": "cn312/communicationinguidanceandcounselling-a23bc7f1ede1.mp3",
@@ -4168,11 +4203,11 @@
    "h": "a23bc7f1ede1"
   },
   "CN312|counsellingprocedureandtechniques": {
-   "a": "cn312/counsellingprocedureandtechniques-0930f2e09df1.mp3",
-   "t": "cn312/counsellingprocedureandtechniques-0930f2e09df1.json",
-   "d": 336.5,
+   "a": "cn312/counsellingprocedureandtechniques-fabb45a669d7.mp3",
+   "t": "cn312/counsellingprocedureandtechniques-fabb45a669d7.json",
+   "d": 835.6,
    "title": "Counselling procedure and Techniques",
-   "h": "0930f2e09df1"
+   "h": "fabb45a669d7"
   },
   "CN312|ethicalcodesincounselling": {
    "a": "cn312/ethicalcodesincounselling-0e927167b2a3.mp3",
@@ -4315,116 +4350,116 @@
    "h": "56b5a1b15cbe"
   },
   "CN313|businessopportunities": {
-   "a": "cn313/businessopportunities-dd1fba9c1d87.mp3",
-   "t": "cn313/businessopportunities-dd1fba9c1d87.json",
-   "d": 620.7,
+   "a": "cn313/businessopportunities-063a0fde0a6c.mp3",
+   "t": "cn313/businessopportunities-063a0fde0a6c.json",
+   "d": 895.6,
    "title": "Business opportunities",
-   "h": "dd1fba9c1d87"
+   "h": "063a0fde0a6c"
   },
   "CN313|businesssustainabilityandgrowth": {
-   "a": "cn313/businesssustainabilityandgrowth-890618c0672f.mp3",
-   "t": "cn313/businesssustainabilityandgrowth-890618c0672f.json",
-   "d": 668.3,
+   "a": "cn313/businesssustainabilityandgrowth-53ee4e69c0aa.mp3",
+   "t": "cn313/businesssustainabilityandgrowth-53ee4e69c0aa.json",
+   "d": 877.7,
    "title": "Business sustainability and growth",
-   "h": "890618c0672f"
+   "h": "53ee4e69c0aa"
   },
   "CN313|commonlyusedconceptsusedinhealthservicemanagement": {
-   "a": "cn313/commonlyusedconceptsusedinhealthservicem-306260c13a9f.mp3",
-   "t": "cn313/commonlyusedconceptsusedinhealthservicem-306260c13a9f.json",
-   "d": 567.7,
+   "a": "cn313/commonlyusedconceptsusedinhealthservicem-9feff924f905.mp3",
+   "t": "cn313/commonlyusedconceptsusedinhealthservicem-9feff924f905.json",
+   "d": 953.6,
    "title": "Commonly used concepts used in Health Service Management",
-   "h": "306260c13a9f"
+   "h": "9feff924f905"
   },
   "CN313|communicationinhealthcare": {
-   "a": "cn313/communicationinhealthcare-9524e070d89d.mp3",
-   "t": "cn313/communicationinhealthcare-9524e070d89d.json",
-   "d": 338.5,
+   "a": "cn313/communicationinhealthcare-8aa46ef73493.mp3",
+   "t": "cn313/communicationinhealthcare-8aa46ef73493.json",
+   "d": 882.3,
    "title": "Communication in health care",
-   "h": "9524e070d89d"
+   "h": "8aa46ef73493"
   },
   "CN313|conflictresolution": {
-   "a": "cn313/conflictresolution-141aabe456d6.mp3",
-   "t": "cn313/conflictresolution-141aabe456d6.json",
-   "d": 567.1,
+   "a": "cn313/conflictresolution-5487115a8103.mp3",
+   "t": "cn313/conflictresolution-5487115a8103.json",
+   "d": 967.1,
    "title": "Conflict resolution",
-   "h": "141aabe456d6"
+   "h": "5487115a8103"
   },
   "CN313|customercare": {
-   "a": "cn313/customercare-20fb5a52907f.mp3",
-   "t": "cn313/customercare-20fb5a52907f.json",
-   "d": 461.4,
+   "a": "cn313/customercare-b39c7e522196.mp3",
+   "t": "cn313/customercare-b39c7e522196.json",
+   "d": 829.7,
    "title": "Customer care",
-   "h": "20fb5a52907f"
+   "h": "b39c7e522196"
   },
   "CN313|decisionmakingandcriticalthinking": {
-   "a": "cn313/decisionmakingandcriticalthinking-a981316ce037.mp3",
-   "t": "cn313/decisionmakingandcriticalthinking-a981316ce037.json",
-   "d": 312.7,
+   "a": "cn313/decisionmakingandcriticalthinking-e736eb213631.mp3",
+   "t": "cn313/decisionmakingandcriticalthinking-e736eb213631.json",
+   "d": 837.4,
    "title": "Decision-making and critical thinking",
-   "h": "a981316ce037"
+   "h": "e736eb213631"
   },
   "CN313|delegation": {
-   "a": "cn313/delegation-3d9c861e6220.mp3",
-   "t": "cn313/delegation-3d9c861e6220.json",
-   "d": 452.3,
+   "a": "cn313/delegation-72435b4c769b.mp3",
+   "t": "cn313/delegation-72435b4c769b.json",
+   "d": 930.3,
    "title": "Delegation",
-   "h": "3d9c861e6220"
+   "h": "72435b4c769b"
   },
   "CN313|entrepreneurshipskills": {
-   "a": "cn313/entrepreneurshipskills-cc308e9916b0.mp3",
-   "t": "cn313/entrepreneurshipskills-cc308e9916b0.json",
-   "d": 476.3,
+   "a": "cn313/entrepreneurshipskills-ccf668fb374c.mp3",
+   "t": "cn313/entrepreneurshipskills-ccf668fb374c.json",
+   "d": 816.1,
    "title": "Entrepreneurship skills",
-   "h": "cc308e9916b0"
+   "h": "ccf668fb374c"
   },
   "CN313|introductiontoentrepreneurship": {
-   "a": "cn313/introductiontoentrepreneurship-79ff3db6f081.mp3",
-   "t": "cn313/introductiontoentrepreneurship-79ff3db6f081.json",
-   "d": 782.1,
+   "a": "cn313/introductiontoentrepreneurship-f238c65befaa.mp3",
+   "t": "cn313/introductiontoentrepreneurship-f238c65befaa.json",
+   "d": 1003.7,
    "title": "Introduction to Entrepreneurship",
-   "h": "79ff3db6f081"
+   "h": "f238c65befaa"
   },
   "CN313|leadershipinhealthcaredelivery": {
-   "a": "cn313/leadershipinhealthcaredelivery-c5549b44bef3.mp3",
-   "t": "cn313/leadershipinhealthcaredelivery-c5549b44bef3.json",
-   "d": 882.5,
+   "a": "cn313/leadershipinhealthcaredelivery-089d4e2c4f80.mp3",
+   "t": "cn313/leadershipinhealthcaredelivery-089d4e2c4f80.json",
+   "d": 880.3,
    "title": "Leadership in Healthcare delivery",
-   "h": "c5549b44bef3"
+   "h": "089d4e2c4f80"
   },
   "CN313|managementofhealthfacilityresources": {
-   "a": "cn313/managementofhealthfacilityresources-1fd05dececc0.mp3",
-   "t": "cn313/managementofhealthfacilityresources-1fd05dececc0.json",
-   "d": 497.5,
+   "a": "cn313/managementofhealthfacilityresources-bdd29a241cb1.mp3",
+   "t": "cn313/managementofhealthfacilityresources-bdd29a241cb1.json",
+   "d": 907.7,
    "title": "Management of health facility resources",
-   "h": "1fd05dececc0"
+   "h": "bdd29a241cb1"
   },
   "CN313|managementrolesinahealthfacility": {
-   "a": "cn313/managementrolesinahealthfacility-d29e9b85dce3.mp3",
-   "t": "cn313/managementrolesinahealthfacility-d29e9b85dce3.json",
-   "d": 547.1,
+   "a": "cn313/managementrolesinahealthfacility-9fbaa0ef5cfd.mp3",
+   "t": "cn313/managementrolesinahealthfacility-9fbaa0ef5cfd.json",
+   "d": 866.8,
    "title": "Management roles in a health facility",
-   "h": "d29e9b85dce3"
+   "h": "9fbaa0ef5cfd"
   },
   "CN313|marketinghealthservices": {
-   "a": "cn313/marketinghealthservices-aa03296ef47f.mp3",
-   "t": "cn313/marketinghealthservices-aa03296ef47f.json",
-   "d": 763.9,
+   "a": "cn313/marketinghealthservices-50f7c0afbd23.mp3",
+   "t": "cn313/marketinghealthservices-50f7c0afbd23.json",
+   "d": 1021.5,
    "title": "Marketing Health Services",
-   "h": "aa03296ef47f"
+   "h": "50f7c0afbd23"
   },
   "CN313|monitoringandevaluatingabusiness": {
-   "a": "cn313/monitoringandevaluatingabusiness-577bcd4746df.mp3",
-   "t": "cn313/monitoringandevaluatingabusiness-577bcd4746df.json",
-   "d": 501.2,
+   "a": "cn313/monitoringandevaluatingabusiness-afba7d48e7c2.mp3",
+   "t": "cn313/monitoringandevaluatingabusiness-afba7d48e7c2.json",
+   "d": 757.3,
    "title": "Monitoring and evaluating a business",
-   "h": "577bcd4746df"
+   "h": "afba7d48e7c2"
   },
   "CN313|motivation": {
-   "a": "cn313/motivation-d45bc8491880.mp3",
-   "t": "cn313/motivation-d45bc8491880.json",
-   "d": 349.5,
+   "a": "cn313/motivation-413edb770759.mp3",
+   "t": "cn313/motivation-413edb770759.json",
+   "d": 792.1,
    "title": "Motivation",
-   "h": "d45bc8491880"
+   "h": "413edb770759"
   },
   "CN313|publicrelationsinhealthservicedelivery": {
    "a": "cn313/publicrelationsinhealthservicedelivery-4bfc5641920d.mp3",
@@ -4668,6 +4703,28 @@
    ],
    "h": "eb723a09cf15"
   },
+  "CM211|uterusuterinetubesandovaries": {
+   "a": "cm211/pod-uterusuterinetubesandovaries-577efa500b9f.mp3",
+   "t": "cm211/pod-uterusuterinetubesandovaries-577efa500b9f.json",
+   "d": 1026.9,
+   "title": "Uterus, Uterine tubes and Ovaries",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "577efa500b9f"
+  },
+  "CM211|varietiesofpelvis": {
+   "a": "cm211/pod-varietiesofpelvis-39c76bd7b5c3.mp3",
+   "t": "cm211/pod-varietiesofpelvis-39c76bd7b5c3.json",
+   "d": 643.2,
+   "title": "Varieties of Pelvis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "39c76bd7b5c3"
+  },
   "CM211|varietiesoftheplacenta": {
    "a": "cm211/pod-varietiesoftheplacenta-3d5ed406b620.mp3",
    "t": "cm211/pod-varietiesoftheplacenta-3d5ed406b620.json",
@@ -4865,6 +4922,28 @@
     "DANIEL"
    ],
    "h": "f619419dd708"
+  },
+  "CM212|normalsecondstageoflabourmechanismoflabour": {
+   "a": "cm212/pod-normalsecondstageoflabourmechanismoflabo-21f9359a2379.mp3",
+   "t": "cm212/pod-normalsecondstageoflabourmechanismoflabo-21f9359a2379.json",
+   "d": 534.7,
+   "title": "Normal second stage of labour Mechanism of labour",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "21f9359a2379"
+  },
+  "CM212|normalsecondstageoflabourphysiology": {
+   "a": "cm212/pod-normalsecondstageoflabourphysiology-9107176ef01d.mp3",
+   "t": "cm212/pod-normalsecondstageoflabourphysiology-9107176ef01d.json",
+   "d": 493.2,
+   "title": "Normal second stage of labour Physiology",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9107176ef01d"
   },
   "CM212|normalthirdstageoflabourexaminationofplacenta": {
    "a": "cm212/pod-normalthirdstageoflabourexaminationofpla-d3a42f63386b.mp3",
@@ -5064,6 +5143,28 @@
    ],
    "h": "f99540bc6ef3"
   },
+  "CM213|childgrowthanddevelopment": {
+   "a": "cm213/pod-childgrowthanddevelopment-fadbf53b32c1.mp3",
+   "t": "cm213/pod-childgrowthanddevelopment-fadbf53b32c1.json",
+   "d": 791.5,
+   "title": "Child growth and development",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fadbf53b32c1"
+  },
+  "CM213|communicationpreparationoffamily": {
+   "a": "cm213/pod-communicationpreparationoffamily-22b83cf964ad.mp3",
+   "t": "cm213/pod-communicationpreparationoffamily-22b83cf964ad.json",
+   "d": 604.0,
+   "title": "Communication/ Preparation of family",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "22b83cf964ad"
+  },
   "CM213|conceptsofhospiceandpalliativecare": {
    "a": "cm213/pod-conceptsofhospiceandpalliativecare-339099936ab4.mp3",
    "t": "cm213/pod-conceptsofhospiceandpalliativecare-339099936ab4.json",
@@ -5262,6 +5363,28 @@
    ],
    "h": "e6d05da9ca7c"
   },
+  "CM213|terminalcare": {
+   "a": "cm213/pod-terminalcare-4e3aaba45025.mp3",
+   "t": "cm213/pod-terminalcare-4e3aaba45025.json",
+   "d": 541.7,
+   "title": "Terminal care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "4e3aaba45025"
+  },
+  "CM213|treatthechild": {
+   "a": "cm213/pod-treatthechild-7b832c144b8b.mp3",
+   "t": "cm213/pod-treatthechild-7b832c144b8b.json",
+   "d": 674.3,
+   "title": "Treat the Child",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7b832c144b8b"
+  },
   "CM221|abnormal3rdstage": {
    "a": "cm221/pod-abnormal3rdstage-0ca99644cbf6.mp3",
    "t": "cm221/pod-abnormal3rdstage-0ca99644cbf6.json",
@@ -5459,6 +5582,17 @@
     "DANIEL"
    ],
    "h": "9be58c6a5dc5"
+  },
+  "CM221|hepatitis": {
+   "a": "cm221/pod-hepatitis-1deb7b0f9117.mp3",
+   "t": "cm221/pod-hepatitis-1deb7b0f9117.json",
+   "d": 536.1,
+   "title": "Hepatitis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1deb7b0f9117"
   },
   "CM221|introductiontocommunicablediseases": {
    "a": "cm221/pod-introductiontocommunicablediseases-a276097cc96d.mp3",
@@ -5669,6 +5803,28 @@
    ],
    "h": "1f6565fa0e80"
   },
+  "CM222|facialpalsy": {
+   "a": "cm222/pod-facialpalsy-011f5c567ac0.mp3",
+   "t": "cm222/pod-facialpalsy-011f5c567ac0.json",
+   "d": 698.6,
+   "title": "Facial palsy",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "011f5c567ac0"
+  },
+  "CM222|fractures": {
+   "a": "cm222/pod-fractures-c2179d38573d.mp3",
+   "t": "cm222/pod-fractures-c2179d38573d.json",
+   "d": 675.1,
+   "title": "Fractures",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c2179d38573d"
+  },
   "CM222|genitourinary": {
    "a": "cm222/pod-genitourinary-b833c16e1bb1.mp3",
    "t": "cm222/pod-genitourinary-b833c16e1bb1.json",
@@ -5867,6 +6023,17 @@
    ],
    "h": "54769cdafae6"
   },
+  "CM223|typesofoccupationalhealthhazards": {
+   "a": "cm223/pod-typesofoccupationalhealthhazards-444588248129.mp3",
+   "t": "cm223/pod-typesofoccupationalhealthhazards-444588248129.json",
+   "d": 722.5,
+   "title": "Types of occupational health hazards",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "444588248129"
+  },
   "CM223|workerscompensationact": {
    "a": "cm223/pod-workerscompensationact-8797a5584dbc.mp3",
    "t": "cm223/pod-workerscompensationact-8797a5584dbc.json",
@@ -5877,6 +6044,17 @@
     "DANIEL"
    ],
    "h": "8797a5584dbc"
+  },
+  "CM223|workrelatedinjuriesandfatalities": {
+   "a": "cm223/pod-workrelatedinjuriesandfatalities-d6149cfe8bfa.mp3",
+   "t": "cm223/pod-workrelatedinjuriesandfatalities-d6149cfe8bfa.json",
+   "d": 654.3,
+   "title": "Work related injuries and Fatalities",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "d6149cfe8bfa"
   },
   "CM311|abnormalvaginaldischargesyndrome": {
    "a": "cm311/pod-abnormalvaginaldischargesyndrome-1e546cdebbf0.mp3",

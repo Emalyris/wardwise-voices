@@ -1482,6 +1482,14 @@
   ],
   "CN311|cornealulcer": [
    {
+    "h": "47a47043abb3",
+    "title": "Corneal ulcer",
+    "d": 377.4,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__cornealulcer-47a47043abb3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__cornealulcer-47a47043abb3.json"
+   },
+   {
     "h": "04671600250b",
     "title": "Corneal ulcer",
     "d": 656.4,
@@ -1725,6 +1733,14 @@
    }
   ],
   "CN311|mumpsparotitis": [
+   {
+    "h": "dbe348379084",
+    "title": "Mumps (Parotitis)",
+    "d": 513.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__mumpsparotitis-dbe348379084.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__mumpsparotitis-dbe348379084.json"
+   },
    {
     "h": "b96a9b36bf56",
     "title": "Mumps (Parotitis)",
@@ -1987,6 +2003,14 @@
    }
   ],
   "CN312|counsellingprocedureandtechniques": [
+   {
+    "h": "0930f2e09df1",
+    "title": "Counselling procedure and Techniques",
+    "d": 336.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn312__counsellingprocedureandtechniques-0930f2e09df1.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn312__counsellingprocedureandtechniques-0930f2e09df1.json"
+   },
    {
     "h": "551b815a62fc",
     "title": "Counselling procedure and Techniques",
@@ -3462,6 +3486,14 @@
   ],
   "CN313|introductiontoentrepreneurship": [
    {
+    "h": "79ff3db6f081",
+    "title": "Introduction to Entrepreneurship",
+    "d": 782.1,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__introductiontoentrepreneurship-79ff3db6f081.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__introductiontoentrepreneurship-79ff3db6f081.json"
+   },
+   {
     "h": "324a928e2fa8",
     "title": "Introduction to Entrepreneurship",
     "d": 779.7,
@@ -3471,6 +3503,14 @@
    }
   ],
   "CN313|leadershipinhealthcaredelivery": [
+   {
+    "h": "c5549b44bef3",
+    "title": "Leadership in Healthcare delivery",
+    "d": 882.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__leadershipinhealthcaredelivery-c5549b44bef3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__leadershipinhealthcaredelivery-c5549b44bef3.json"
+   },
    {
     "h": "bdf6d274cf61",
     "title": "Leadership in Healthcare delivery",
@@ -3828,6 +3868,256 @@
     "archived": "2026-12-30-1057",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1057-1/notes__cn313__businesscompetition-0ebe1239954f.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1057-1/notes__cn313__businesscompetition-0ebe1239954f.json"
+   }
+  ],
+  "CM211|uterusuterinetubesandovaries": [
+   {
+    "h": "a9c7458bb8cf",
+    "title": "Uterus, Uterine tubes and Ovaries",
+    "d": 893.8,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm211__uterusuterinetubesandovaries-a9c7458bb8cf.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm211__uterusuterinetubesandovaries-a9c7458bb8cf.json"
+   }
+  ],
+  "CM211|varietiesofpelvis": [
+   {
+    "h": "ed84be8b9ae4",
+    "title": "Varieties of Pelvis",
+    "d": 516.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm211__varietiesofpelvis-ed84be8b9ae4.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm211__varietiesofpelvis-ed84be8b9ae4.json"
+   }
+  ],
+  "CM212|normalsecondstageoflabourmechanismoflabour": [
+   {
+    "h": "815c7b21e466",
+    "title": "Normal second stage of labour Mechanism of labour",
+    "d": 434.9,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm212__normalsecondstageoflabourmechanismoflabo-815c7b21e466.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm212__normalsecondstageoflabourmechanismoflabo-815c7b21e466.json"
+   }
+  ],
+  "CM212|normalsecondstageoflabourphysiology": [
+   {
+    "h": "d0d4f1b804f7",
+    "title": "Normal second stage of labour Physiology",
+    "d": 420.0,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm212__normalsecondstageoflabourphysiology-d0d4f1b804f7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm212__normalsecondstageoflabourphysiology-d0d4f1b804f7.json"
+   }
+  ],
+  "CM213|childgrowthanddevelopment": [
+   {
+    "h": "cde79cbf674b",
+    "title": "Child growth and development",
+    "d": 731.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__childgrowthanddevelopment-cde79cbf674b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__childgrowthanddevelopment-cde79cbf674b.json"
+   }
+  ],
+  "CM213|communicationpreparationoffamily": [
+   {
+    "h": "7022122266e5",
+    "title": "Communication/ Preparation of family",
+    "d": 528.6,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__communicationpreparationoffamily-7022122266e5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__communicationpreparationoffamily-7022122266e5.json"
+   }
+  ],
+  "CM213|terminalcare": [
+   {
+    "h": "1cb8fd733d8c",
+    "title": "Terminal care",
+    "d": 469.8,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__terminalcare-1cb8fd733d8c.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__terminalcare-1cb8fd733d8c.json"
+   }
+  ],
+  "CM213|treatthechild": [
+   {
+    "h": "f41aafa10154",
+    "title": "Treat the Child",
+    "d": 642.3,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__treatthechild-f41aafa10154.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cm213__treatthechild-f41aafa10154.json"
+   }
+  ],
+  "CN311|conjuctivitis": [
+   {
+    "h": "0f8a73e7a505",
+    "title": "Conjuctivitis",
+    "d": 383.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__conjuctivitis-0f8a73e7a505.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__conjuctivitis-0f8a73e7a505.json"
+   }
+  ],
+  "CN311|measles": [
+   {
+    "h": "a44d58340612",
+    "title": "Measles",
+    "d": 463.3,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__measles-a44d58340612.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn311__measles-a44d58340612.json"
+   }
+  ],
+  "CN312|communicationinguidanceandcounseling": [
+   {
+    "h": "e9da213de853",
+    "title": "Communication in guidance and counseling",
+    "d": 630.2,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn312__communicationinguidanceandcounseling-e9da213de853.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn312__communicationinguidanceandcounseling-e9da213de853.json"
+   }
+  ],
+  "CN313|businessopportunities": [
+   {
+    "h": "dd1fba9c1d87",
+    "title": "Business opportunities",
+    "d": 620.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__businessopportunities-dd1fba9c1d87.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__businessopportunities-dd1fba9c1d87.json"
+   }
+  ],
+  "CN313|businesssustainabilityandgrowth": [
+   {
+    "h": "890618c0672f",
+    "title": "Business sustainability and growth",
+    "d": 668.3,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__businesssustainabilityandgrowth-890618c0672f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__businesssustainabilityandgrowth-890618c0672f.json"
+   }
+  ],
+  "CN313|commonlyusedconceptsusedinhealthservicemanagement": [
+   {
+    "h": "306260c13a9f",
+    "title": "Commonly used concepts used in Health Service Management",
+    "d": 567.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__commonlyusedconceptsusedinhealthservicem-306260c13a9f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__commonlyusedconceptsusedinhealthservicem-306260c13a9f.json"
+   }
+  ],
+  "CN313|communicationinhealthcare": [
+   {
+    "h": "9524e070d89d",
+    "title": "Communication in health care",
+    "d": 338.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__communicationinhealthcare-9524e070d89d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__communicationinhealthcare-9524e070d89d.json"
+   }
+  ],
+  "CN313|conflictresolution": [
+   {
+    "h": "141aabe456d6",
+    "title": "Conflict resolution",
+    "d": 567.1,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__conflictresolution-141aabe456d6.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__conflictresolution-141aabe456d6.json"
+   }
+  ],
+  "CN313|customercare": [
+   {
+    "h": "20fb5a52907f",
+    "title": "Customer care",
+    "d": 461.4,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__customercare-20fb5a52907f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__customercare-20fb5a52907f.json"
+   }
+  ],
+  "CN313|decisionmakingandcriticalthinking": [
+   {
+    "h": "a981316ce037",
+    "title": "Decision-making and critical thinking",
+    "d": 312.7,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__decisionmakingandcriticalthinking-a981316ce037.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__decisionmakingandcriticalthinking-a981316ce037.json"
+   }
+  ],
+  "CN313|delegation": [
+   {
+    "h": "3d9c861e6220",
+    "title": "Delegation",
+    "d": 452.3,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__delegation-3d9c861e6220.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__delegation-3d9c861e6220.json"
+   }
+  ],
+  "CN313|entrepreneurshipskills": [
+   {
+    "h": "cc308e9916b0",
+    "title": "Entrepreneurship skills",
+    "d": 476.3,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__entrepreneurshipskills-cc308e9916b0.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__entrepreneurshipskills-cc308e9916b0.json"
+   }
+  ],
+  "CN313|managementofhealthfacilityresources": [
+   {
+    "h": "1fd05dececc0",
+    "title": "Management of health facility resources",
+    "d": 497.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__managementofhealthfacilityresources-1fd05dececc0.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__managementofhealthfacilityresources-1fd05dececc0.json"
+   }
+  ],
+  "CN313|managementrolesinahealthfacility": [
+   {
+    "h": "d29e9b85dce3",
+    "title": "Management roles in a health facility",
+    "d": 547.1,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__managementrolesinahealthfacility-d29e9b85dce3.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__managementrolesinahealthfacility-d29e9b85dce3.json"
+   }
+  ],
+  "CN313|marketinghealthservices": [
+   {
+    "h": "aa03296ef47f",
+    "title": "Marketing Health Services",
+    "d": 763.9,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__marketinghealthservices-aa03296ef47f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__marketinghealthservices-aa03296ef47f.json"
+   }
+  ],
+  "CN313|monitoringandevaluatingabusiness": [
+   {
+    "h": "577bcd4746df",
+    "title": "Monitoring and evaluating a business",
+    "d": 501.2,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__monitoringandevaluatingabusiness-577bcd4746df.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__monitoringandevaluatingabusiness-577bcd4746df.json"
+   }
+  ],
+  "CN313|motivation": [
+   {
+    "h": "d45bc8491880",
+    "title": "Motivation",
+    "d": 349.5,
+    "archived": "2026-12-30-1717",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__motivation-d45bc8491880.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__motivation-d45bc8491880.json"
    }
   ]
  },
