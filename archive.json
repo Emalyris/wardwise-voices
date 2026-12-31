@@ -3872,6 +3872,14 @@
   ],
   "CM211|uterusuterinetubesandovaries": [
    {
+    "h": "dfbfe3bde1ef",
+    "title": "Uterus, Uterine tubes and Ovaries",
+    "d": 895.8,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__uterusuterinetubesandovaries-dfbfe3bde1ef.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__uterusuterinetubesandovaries-dfbfe3bde1ef.json"
+   },
+   {
     "h": "a9c7458bb8cf",
     "title": "Uterus, Uterine tubes and Ovaries",
     "d": 893.8,
@@ -3881,6 +3889,14 @@
    }
   ],
   "CM211|varietiesofpelvis": [
+   {
+    "h": "494498a8a058",
+    "title": "Varieties of Pelvis",
+    "d": 518.7,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__varietiesofpelvis-494498a8a058.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__varietiesofpelvis-494498a8a058.json"
+   },
    {
     "h": "ed84be8b9ae4",
     "title": "Varieties of Pelvis",
@@ -4118,6 +4134,286 @@
     "archived": "2026-12-30-1717",
     "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__motivation-d45bc8491880.mp3",
     "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-30-1717-1/notes__cn313__motivation-d45bc8491880.json"
+   }
+  ],
+  "CM211|amnioticfluid": [
+   {
+    "h": "54a271a3f6a7",
+    "title": "Amniotic fluid",
+    "d": 382.0,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__amnioticfluid-54a271a3f6a7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__amnioticfluid-54a271a3f6a7.json"
+   }
+  ],
+  "CM211|breast": [
+   {
+    "h": "3fe5115dd193",
+    "title": "Breast",
+    "d": 741.5,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__breast-3fe5115dd193.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__breast-3fe5115dd193.json"
+   }
+  ],
+  "CM211|femalepelvis": [
+   {
+    "h": "c5d50b3c55ad",
+    "title": "Female Pelvis",
+    "d": 677.7,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__femalepelvis-c5d50b3c55ad.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__femalepelvis-c5d50b3c55ad.json"
+   }
+  ],
+  "CM211|fertilizationandembryology": [
+   {
+    "h": "1e08a075978f",
+    "title": "Fertilization and Embryology",
+    "d": 625.3,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fertilizationandembryology-1e08a075978f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fertilizationandembryology-1e08a075978f.json"
+   }
+  ],
+  "CM211|fetalcirculation": [
+   {
+    "h": "c18b825978b8",
+    "title": "Fetal circulation",
+    "d": 560.2,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalcirculation-c18b825978b8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalcirculation-c18b825978b8.json"
+   }
+  ],
+  "CM211|fetalsac": [
+   {
+    "h": "7381211d1ec2",
+    "title": "Fetal sac",
+    "d": 315.7,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalsac-7381211d1ec2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalsac-7381211d1ec2.json"
+   }
+  ],
+  "CM211|fetalscalpandtissueanatomy": [
+   {
+    "h": "a0528165f597",
+    "title": "Fetal scalp & tissue anatomy",
+    "d": 573.0,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalscalpandtissueanatomy-a0528165f597.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalscalpandtissueanatomy-a0528165f597.json"
+   }
+  ],
+  "CM211|fetalskull": [
+   {
+    "h": "d7db2aff839b",
+    "title": "Fetal skull",
+    "d": 874.0,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalskull-d7db2aff839b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__fetalskull-d7db2aff839b.json"
+   }
+  ],
+  "CM211|gametogenesis": [
+   {
+    "h": "a32313ed55db",
+    "title": "Gametogenesis",
+    "d": 461.2,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__gametogenesis-a32313ed55db.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__gametogenesis-a32313ed55db.json"
+   }
+  ],
+  "CM211|internalstructuresoffetalskull": [
+   {
+    "h": "a70f019726e4",
+    "title": "Internal structures of fetal skull",
+    "d": 693.1,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__internalstructuresoffetalskull-a70f019726e4.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__internalstructuresoffetalskull-a70f019726e4.json"
+   }
+  ],
+  "CM211|menstruationcycle": [
+   {
+    "h": "7c261dc95e10",
+    "title": "Menstruation Cycle",
+    "d": 1004.4,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__menstruationcycle-7c261dc95e10.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__menstruationcycle-7c261dc95e10.json"
+   }
+  ],
+  "CM211|moulding": [
+   {
+    "h": "4b8b8e0e1030",
+    "title": "Moulding",
+    "d": 359.7,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__moulding-4b8b8e0e1030.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__moulding-4b8b8e0e1030.json"
+   }
+  ],
+  "CM211|pelvicassessment": [
+   {
+    "h": "936a250b56ce",
+    "title": "Pelvic assessment",
+    "d": 467.6,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__pelvicassessment-936a250b56ce.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__pelvicassessment-936a250b56ce.json"
+   }
+  ],
+  "CM211|pelvicfloormuscles": [
+   {
+    "h": "f5027b2c2098",
+    "title": "Pelvic floor muscles",
+    "d": 588.7,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__pelvicfloormuscles-f5027b2c2098.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__pelvicfloormuscles-f5027b2c2098.json"
+   }
+  ],
+  "CM211|placentaatterm": [
+   {
+    "h": "7cb242f2db77",
+    "title": "Placenta at term",
+    "d": 748.8,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__placentaatterm-7cb242f2db77.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__placentaatterm-7cb242f2db77.json"
+   }
+  ],
+  "CM211|significanceoffemaleurinarysysteminobstetrics": [
+   {
+    "h": "aad63ea2ee4f",
+    "title": "Significance of female urinary system in obstetrics",
+    "d": 974.1,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__significanceoffemaleurinarysysteminobste-aad63ea2ee4f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__significanceoffemaleurinarysysteminobste-aad63ea2ee4f.json"
+   }
+  ],
+  "CM211|terminologies": [
+   {
+    "h": "930f17f43b1b",
+    "title": "Terminologies",
+    "d": 679.8,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__terminologies-930f17f43b1b.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__terminologies-930f17f43b1b.json"
+   }
+  ],
+  "CM211|umbilicalcord": [
+   {
+    "h": "09229b2655d8",
+    "title": "Umbilical cord",
+    "d": 453.0,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__umbilicalcord-09229b2655d8.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__umbilicalcord-09229b2655d8.json"
+   }
+  ],
+  "CM211|varietiesoftheplacenta": [
+   {
+    "h": "5fe232c925b7",
+    "title": "Varieties of the placenta",
+    "d": 384.2,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__varietiesoftheplacenta-5fe232c925b7.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__varietiesoftheplacenta-5fe232c925b7.json"
+   }
+  ],
+  "CM211|vernixcaseosa": [
+   {
+    "h": "ea3ecf90da79",
+    "title": "Vernix caseosa",
+    "d": 196.6,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__vernixcaseosa-ea3ecf90da79.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__vernixcaseosa-ea3ecf90da79.json"
+   }
+  ],
+  "CM211|vulvavaginaandcervix": [
+   {
+    "h": "1e36d9382d3f",
+    "title": "Vulva, Vagina and Cervix",
+    "d": 873.4,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__vulvavaginaandcervix-1e36d9382d3f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm211__vulvavaginaandcervix-1e36d9382d3f.json"
+   }
+  ],
+  "CM212|antenatalcare": [
+   {
+    "h": "9a4db2b0c1b9",
+    "title": "Antenatal care",
+    "d": 1410.9,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm212__antenatalcare-9a4db2b0c1b9.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cm212__antenatalcare-9a4db2b0c1b9.json"
+   }
+  ],
+  "CN313|publicrelationsinhealthservicedelivery": [
+   {
+    "h": "4bfc5641920d",
+    "title": "Public relations in health service delivery",
+    "d": 398.4,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__publicrelationsinhealthservicedelivery-4bfc5641920d.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__publicrelationsinhealthservicedelivery-4bfc5641920d.json"
+   }
+  ],
+  "CN313|settingupabusiness": [
+   {
+    "h": "bd3bbfe9914f",
+    "title": "Setting up a Business",
+    "d": 644.3,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__settingupabusiness-bd3bbfe9914f.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__settingupabusiness-bd3bbfe9914f.json"
+   }
+  ],
+  "CN313|sustainabledevelopmentgoalssdgs": [
+   {
+    "h": "fba7385c0df5",
+    "title": "Sustainable Development Goals (SDGs)",
+    "d": 571.8,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__sustainabledevelopmentgoalssdgs-fba7385c0df5.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__sustainabledevelopmentgoalssdgs-fba7385c0df5.json"
+   }
+  ],
+  "CN313|teambuilding": [
+   {
+    "h": "373405a11bac",
+    "title": "Team Building",
+    "d": 532.0,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__teambuilding-373405a11bac.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__teambuilding-373405a11bac.json"
+   }
+  ],
+  "CN313|typesofbusinessenterprises": [
+   {
+    "h": "7d1f4f66e3d2",
+    "title": "Types of business enterprises",
+    "d": 501.8,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__typesofbusinessenterprises-7d1f4f66e3d2.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__typesofbusinessenterprises-7d1f4f66e3d2.json"
+   }
+  ],
+  "CN313|ugandahealthsector": [
+   {
+    "h": "a851fd7874dd",
+    "title": "Uganda Health Sector",
+    "d": 670.1,
+    "archived": "2026-12-31-0937",
+    "a": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__ugandahealthsector-a851fd7874dd.mp3",
+    "t": "https://github.com/Emalyris/wardwise-voices/releases/download/archive-2026-12-31-0937-1/notes__cn313__ugandahealthsector-a851fd7874dd.json"
    }
   ]
  },

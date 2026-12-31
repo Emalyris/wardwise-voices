@@ -1,174 +1,174 @@
 {
  "v": 1,
- "made": "2026-12-30",
+ "made": "2026-12-31",
  "notes": {
   "CM211|amnioticfluid": {
-   "a": "cm211/amnioticfluid-54a271a3f6a7.mp3",
-   "t": "cm211/amnioticfluid-54a271a3f6a7.json",
-   "d": 382.0,
+   "a": "cm211/amnioticfluid-5d5bad96a302.mp3",
+   "t": "cm211/amnioticfluid-5d5bad96a302.json",
+   "d": 990.5,
    "title": "Amniotic fluid",
-   "h": "54a271a3f6a7"
+   "h": "5d5bad96a302"
   },
   "CM211|breast": {
-   "a": "cm211/breast-3fe5115dd193.mp3",
-   "t": "cm211/breast-3fe5115dd193.json",
-   "d": 741.5,
+   "a": "cm211/breast-4fbc5f622b46.mp3",
+   "t": "cm211/breast-4fbc5f622b46.json",
+   "d": 961.7,
    "title": "Breast",
-   "h": "3fe5115dd193"
+   "h": "4fbc5f622b46"
   },
   "CM211|femalepelvis": {
-   "a": "cm211/femalepelvis-c5d50b3c55ad.mp3",
-   "t": "cm211/femalepelvis-c5d50b3c55ad.json",
-   "d": 677.7,
+   "a": "cm211/femalepelvis-cbae5bee4c91.mp3",
+   "t": "cm211/femalepelvis-cbae5bee4c91.json",
+   "d": 985.1,
    "title": "Female Pelvis",
-   "h": "c5d50b3c55ad"
+   "h": "cbae5bee4c91"
   },
   "CM211|fertilizationandembryology": {
-   "a": "cm211/fertilizationandembryology-1e08a075978f.mp3",
-   "t": "cm211/fertilizationandembryology-1e08a075978f.json",
-   "d": 625.3,
+   "a": "cm211/fertilizationandembryology-faf4dd8887e2.mp3",
+   "t": "cm211/fertilizationandembryology-faf4dd8887e2.json",
+   "d": 931.6,
    "title": "Fertilization and Embryology",
-   "h": "1e08a075978f"
+   "h": "faf4dd8887e2"
   },
   "CM211|fetalcirculation": {
-   "a": "cm211/fetalcirculation-c18b825978b8.mp3",
-   "t": "cm211/fetalcirculation-c18b825978b8.json",
-   "d": 560.2,
+   "a": "cm211/fetalcirculation-147aa42bad20.mp3",
+   "t": "cm211/fetalcirculation-147aa42bad20.json",
+   "d": 874.7,
    "title": "Fetal circulation",
-   "h": "c18b825978b8"
+   "h": "147aa42bad20"
   },
   "CM211|fetalsac": {
-   "a": "cm211/fetalsac-7381211d1ec2.mp3",
-   "t": "cm211/fetalsac-7381211d1ec2.json",
-   "d": 315.7,
+   "a": "cm211/fetalsac-0a5af779ac0c.mp3",
+   "t": "cm211/fetalsac-0a5af779ac0c.json",
+   "d": 667.9,
    "title": "Fetal sac",
-   "h": "7381211d1ec2"
+   "h": "0a5af779ac0c"
   },
   "CM211|fetalscalpandtissueanatomy": {
-   "a": "cm211/fetalscalpandtissueanatomy-a0528165f597.mp3",
-   "t": "cm211/fetalscalpandtissueanatomy-a0528165f597.json",
-   "d": 573.0,
+   "a": "cm211/fetalscalpandtissueanatomy-8235504bc6a0.mp3",
+   "t": "cm211/fetalscalpandtissueanatomy-8235504bc6a0.json",
+   "d": 796.5,
    "title": "Fetal scalp & tissue anatomy",
-   "h": "a0528165f597"
+   "h": "8235504bc6a0"
   },
   "CM211|fetalskull": {
-   "a": "cm211/fetalskull-d7db2aff839b.mp3",
-   "t": "cm211/fetalskull-d7db2aff839b.json",
-   "d": 874.0,
+   "a": "cm211/fetalskull-8fc4a8b5a7ce.mp3",
+   "t": "cm211/fetalskull-8fc4a8b5a7ce.json",
+   "d": 1001.0,
    "title": "Fetal skull",
-   "h": "d7db2aff839b"
+   "h": "8fc4a8b5a7ce"
   },
   "CM211|gametogenesis": {
-   "a": "cm211/gametogenesis-a32313ed55db.mp3",
-   "t": "cm211/gametogenesis-a32313ed55db.json",
-   "d": 461.2,
+   "a": "cm211/gametogenesis-3df79f2340de.mp3",
+   "t": "cm211/gametogenesis-3df79f2340de.json",
+   "d": 780.9,
    "title": "Gametogenesis",
-   "h": "a32313ed55db"
+   "h": "3df79f2340de"
   },
   "CM211|internalstructuresoffetalskull": {
-   "a": "cm211/internalstructuresoffetalskull-a70f019726e4.mp3",
-   "t": "cm211/internalstructuresoffetalskull-a70f019726e4.json",
-   "d": 693.1,
+   "a": "cm211/internalstructuresoffetalskull-296d316da52a.mp3",
+   "t": "cm211/internalstructuresoffetalskull-296d316da52a.json",
+   "d": 905.8,
    "title": "Internal structures of fetal skull",
-   "h": "a70f019726e4"
+   "h": "296d316da52a"
   },
   "CM211|menstruationcycle": {
-   "a": "cm211/menstruationcycle-7c261dc95e10.mp3",
-   "t": "cm211/menstruationcycle-7c261dc95e10.json",
-   "d": 1004.4,
+   "a": "cm211/menstruationcycle-bfe0af330e00.mp3",
+   "t": "cm211/menstruationcycle-bfe0af330e00.json",
+   "d": 920.5,
    "title": "Menstruation Cycle",
-   "h": "7c261dc95e10"
+   "h": "bfe0af330e00"
   },
   "CM211|moulding": {
-   "a": "cm211/moulding-4b8b8e0e1030.mp3",
-   "t": "cm211/moulding-4b8b8e0e1030.json",
-   "d": 359.7,
+   "a": "cm211/moulding-6da940e99d9b.mp3",
+   "t": "cm211/moulding-6da940e99d9b.json",
+   "d": 690.1,
    "title": "Moulding",
-   "h": "4b8b8e0e1030"
+   "h": "6da940e99d9b"
   },
   "CM211|pelvicassessment": {
-   "a": "cm211/pelvicassessment-936a250b56ce.mp3",
-   "t": "cm211/pelvicassessment-936a250b56ce.json",
-   "d": 467.6,
+   "a": "cm211/pelvicassessment-b42fd80c6f1f.mp3",
+   "t": "cm211/pelvicassessment-b42fd80c6f1f.json",
+   "d": 739.6,
    "title": "Pelvic assessment",
-   "h": "936a250b56ce"
+   "h": "b42fd80c6f1f"
   },
   "CM211|pelvicfloormuscles": {
-   "a": "cm211/pelvicfloormuscles-f5027b2c2098.mp3",
-   "t": "cm211/pelvicfloormuscles-f5027b2c2098.json",
-   "d": 588.7,
+   "a": "cm211/pelvicfloormuscles-e4be45cfac12.mp3",
+   "t": "cm211/pelvicfloormuscles-e4be45cfac12.json",
+   "d": 732.3,
    "title": "Pelvic floor muscles",
-   "h": "f5027b2c2098"
+   "h": "e4be45cfac12"
   },
   "CM211|placentaatterm": {
-   "a": "cm211/placentaatterm-7cb242f2db77.mp3",
-   "t": "cm211/placentaatterm-7cb242f2db77.json",
-   "d": 748.8,
+   "a": "cm211/placentaatterm-91350b69f4d2.mp3",
+   "t": "cm211/placentaatterm-91350b69f4d2.json",
+   "d": 829.9,
    "title": "Placenta at term",
-   "h": "7cb242f2db77"
+   "h": "91350b69f4d2"
   },
   "CM211|significanceoffemaleurinarysysteminobstetrics": {
-   "a": "cm211/significanceoffemaleurinarysysteminobste-aad63ea2ee4f.mp3",
-   "t": "cm211/significanceoffemaleurinarysysteminobste-aad63ea2ee4f.json",
-   "d": 974.1,
+   "a": "cm211/significanceoffemaleurinarysysteminobste-dafc3b1cda11.mp3",
+   "t": "cm211/significanceoffemaleurinarysysteminobste-dafc3b1cda11.json",
+   "d": 1090.5,
    "title": "Significance of female urinary system in obstetrics",
-   "h": "aad63ea2ee4f"
+   "h": "dafc3b1cda11"
   },
   "CM211|terminologies": {
-   "a": "cm211/terminologies-930f17f43b1b.mp3",
-   "t": "cm211/terminologies-930f17f43b1b.json",
-   "d": 679.8,
+   "a": "cm211/terminologies-bfcb4e5dbc0c.mp3",
+   "t": "cm211/terminologies-bfcb4e5dbc0c.json",
+   "d": 799.3,
    "title": "Terminologies",
-   "h": "930f17f43b1b"
+   "h": "bfcb4e5dbc0c"
   },
   "CM211|umbilicalcord": {
-   "a": "cm211/umbilicalcord-09229b2655d8.mp3",
-   "t": "cm211/umbilicalcord-09229b2655d8.json",
-   "d": 453.0,
+   "a": "cm211/umbilicalcord-7170925bdcfb.mp3",
+   "t": "cm211/umbilicalcord-7170925bdcfb.json",
+   "d": 676.7,
    "title": "Umbilical cord",
-   "h": "09229b2655d8"
+   "h": "7170925bdcfb"
   },
   "CM211|uterusuterinetubesandovaries": {
-   "a": "cm211/uterusuterinetubesandovaries-dfbfe3bde1ef.mp3",
-   "t": "cm211/uterusuterinetubesandovaries-dfbfe3bde1ef.json",
-   "d": 895.8,
+   "a": "cm211/uterusuterinetubesandovaries-a1df48eec124.mp3",
+   "t": "cm211/uterusuterinetubesandovaries-a1df48eec124.json",
+   "d": 949.4,
    "title": "Uterus, Uterine tubes and Ovaries",
-   "h": "dfbfe3bde1ef"
+   "h": "a1df48eec124"
   },
   "CM211|varietiesofpelvis": {
-   "a": "cm211/varietiesofpelvis-494498a8a058.mp3",
-   "t": "cm211/varietiesofpelvis-494498a8a058.json",
-   "d": 518.7,
+   "a": "cm211/varietiesofpelvis-98a69fe7c6aa.mp3",
+   "t": "cm211/varietiesofpelvis-98a69fe7c6aa.json",
+   "d": 784.1,
    "title": "Varieties of Pelvis",
-   "h": "494498a8a058"
+   "h": "98a69fe7c6aa"
   },
   "CM211|varietiesoftheplacenta": {
-   "a": "cm211/varietiesoftheplacenta-5fe232c925b7.mp3",
-   "t": "cm211/varietiesoftheplacenta-5fe232c925b7.json",
-   "d": 384.2,
+   "a": "cm211/varietiesoftheplacenta-17a8766116f3.mp3",
+   "t": "cm211/varietiesoftheplacenta-17a8766116f3.json",
+   "d": 693.8,
    "title": "Varieties of the placenta",
-   "h": "5fe232c925b7"
+   "h": "17a8766116f3"
   },
   "CM211|vernixcaseosa": {
-   "a": "cm211/vernixcaseosa-ea3ecf90da79.mp3",
-   "t": "cm211/vernixcaseosa-ea3ecf90da79.json",
-   "d": 196.6,
+   "a": "cm211/vernixcaseosa-5b6f6f39c71f.mp3",
+   "t": "cm211/vernixcaseosa-5b6f6f39c71f.json",
+   "d": 622.1,
    "title": "Vernix caseosa",
-   "h": "ea3ecf90da79"
+   "h": "5b6f6f39c71f"
   },
   "CM211|vulvavaginaandcervix": {
-   "a": "cm211/vulvavaginaandcervix-1e36d9382d3f.mp3",
-   "t": "cm211/vulvavaginaandcervix-1e36d9382d3f.json",
-   "d": 873.4,
+   "a": "cm211/vulvavaginaandcervix-b0c02fea6de8.mp3",
+   "t": "cm211/vulvavaginaandcervix-b0c02fea6de8.json",
+   "d": 1017.9,
    "title": "Vulva, Vagina and Cervix",
-   "h": "1e36d9382d3f"
+   "h": "b0c02fea6de8"
   },
   "CM212|antenatalcare": {
-   "a": "cm212/antenatalcare-9a4db2b0c1b9.mp3",
-   "t": "cm212/antenatalcare-9a4db2b0c1b9.json",
-   "d": 1410.9,
+   "a": "cm212/antenatalcare-6dd26fac5f83.mp3",
+   "t": "cm212/antenatalcare-6dd26fac5f83.json",
+   "d": 1541.8,
    "title": "Antenatal care",
-   "h": "9a4db2b0c1b9"
+   "h": "6dd26fac5f83"
   },
   "CM212|characteristicsofnormalpregnancy": {
    "a": "cm212/characteristicsofnormalpregnancy-4f382100fc2b.mp3",
@@ -4462,46 +4462,46 @@
    "h": "413edb770759"
   },
   "CN313|publicrelationsinhealthservicedelivery": {
-   "a": "cn313/publicrelationsinhealthservicedelivery-4bfc5641920d.mp3",
-   "t": "cn313/publicrelationsinhealthservicedelivery-4bfc5641920d.json",
-   "d": 398.4,
+   "a": "cn313/publicrelationsinhealthservicedelivery-c1bc067c0086.mp3",
+   "t": "cn313/publicrelationsinhealthservicedelivery-c1bc067c0086.json",
+   "d": 747.3,
    "title": "Public relations in health service delivery",
-   "h": "4bfc5641920d"
+   "h": "c1bc067c0086"
   },
   "CN313|settingupabusiness": {
-   "a": "cn313/settingupabusiness-bd3bbfe9914f.mp3",
-   "t": "cn313/settingupabusiness-bd3bbfe9914f.json",
-   "d": 644.3,
+   "a": "cn313/settingupabusiness-5b7434a974d5.mp3",
+   "t": "cn313/settingupabusiness-5b7434a974d5.json",
+   "d": 840.8,
    "title": "Setting up a Business",
-   "h": "bd3bbfe9914f"
+   "h": "5b7434a974d5"
   },
   "CN313|sustainabledevelopmentgoalssdgs": {
-   "a": "cn313/sustainabledevelopmentgoalssdgs-fba7385c0df5.mp3",
-   "t": "cn313/sustainabledevelopmentgoalssdgs-fba7385c0df5.json",
-   "d": 571.8,
+   "a": "cn313/sustainabledevelopmentgoalssdgs-6db3972c397e.mp3",
+   "t": "cn313/sustainabledevelopmentgoalssdgs-6db3972c397e.json",
+   "d": 1294.6,
    "title": "Sustainable Development Goals (SDGs)",
-   "h": "fba7385c0df5"
+   "h": "6db3972c397e"
   },
   "CN313|teambuilding": {
-   "a": "cn313/teambuilding-373405a11bac.mp3",
-   "t": "cn313/teambuilding-373405a11bac.json",
-   "d": 532.0,
+   "a": "cn313/teambuilding-3d08def0e75c.mp3",
+   "t": "cn313/teambuilding-3d08def0e75c.json",
+   "d": 772.0,
    "title": "Team Building",
-   "h": "373405a11bac"
+   "h": "3d08def0e75c"
   },
   "CN313|typesofbusinessenterprises": {
-   "a": "cn313/typesofbusinessenterprises-7d1f4f66e3d2.mp3",
-   "t": "cn313/typesofbusinessenterprises-7d1f4f66e3d2.json",
-   "d": 501.8,
+   "a": "cn313/typesofbusinessenterprises-6ec17abe778f.mp3",
+   "t": "cn313/typesofbusinessenterprises-6ec17abe778f.json",
+   "d": 737.3,
    "title": "Types of business enterprises",
-   "h": "7d1f4f66e3d2"
+   "h": "6ec17abe778f"
   },
   "CN313|ugandahealthsector": {
-   "a": "cn313/ugandahealthsector-a851fd7874dd.mp3",
-   "t": "cn313/ugandahealthsector-a851fd7874dd.json",
-   "d": 670.1,
+   "a": "cn313/ugandahealthsector-870fd650ecea.mp3",
+   "t": "cn313/ugandahealthsector-870fd650ecea.json",
+   "d": 1102.3,
    "title": "Uganda Health Sector",
-   "h": "a851fd7874dd"
+   "h": "870fd650ecea"
   }
  },
  "podcasts": {
