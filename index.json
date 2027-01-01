@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2026-12-31",
+ "made": "2027-01-01",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-5d5bad96a302.mp3",
@@ -171,95 +171,95 @@
    "h": "6dd26fac5f83"
   },
   "CM212|characteristicsofnormalpregnancy": {
-   "a": "cm212/characteristicsofnormalpregnancy-4f382100fc2b.mp3",
-   "t": "cm212/characteristicsofnormalpregnancy-4f382100fc2b.json",
-   "d": 647.9,
+   "a": "cm212/characteristicsofnormalpregnancy-f4d608002cc8.mp3",
+   "t": "cm212/characteristicsofnormalpregnancy-f4d608002cc8.json",
+   "d": 786.6,
    "title": "Characteristics of Normal pregnancy",
-   "h": "4f382100fc2b"
+   "h": "f4d608002cc8"
   },
   "CM212|classificationofmedicinesandscheduleofcontrolledsubstances": {
-   "a": "cm212/classificationofmedicinesandscheduleofco-b0f1569b959f.mp3",
-   "t": "cm212/classificationofmedicinesandscheduleofco-b0f1569b959f.json",
-   "d": 574.7,
+   "a": "cm212/classificationofmedicinesandscheduleofco-6118cf87f735.mp3",
+   "t": "cm212/classificationofmedicinesandscheduleofco-6118cf87f735.json",
+   "d": 812.6,
    "title": "Classification of Medicines & Schedule of controlled substances",
-   "h": "b0f1569b959f"
+   "h": "6118cf87f735"
   },
   "CM212|conceptsofessentialdrugsandrationalmedicineuse": {
-   "a": "cm212/conceptsofessentialdrugsandrationalmedic-78507f38d28d.mp3",
-   "t": "cm212/conceptsofessentialdrugsandrationalmedic-78507f38d28d.json",
-   "d": 467.0,
+   "a": "cm212/conceptsofessentialdrugsandrationalmedic-f83b10eb26c9.mp3",
+   "t": "cm212/conceptsofessentialdrugsandrationalmedic-f83b10eb26c9.json",
+   "d": 1094.4,
    "title": "Concepts of Essential Drugs and Rational Medicine use",
-   "h": "78507f38d28d"
+   "h": "f83b10eb26c9"
   },
   "CM212|healtheducationduringantenatal": {
-   "a": "cm212/healtheducationduringantenatal-79743472fe02.mp3",
-   "t": "cm212/healtheducationduringantenatal-79743472fe02.json",
-   "d": 510.3,
+   "a": "cm212/healtheducationduringantenatal-341bf41235d5.mp3",
+   "t": "cm212/healtheducationduringantenatal-341bf41235d5.json",
+   "d": 681.4,
    "title": "Health education during Antenatal",
-   "h": "79743472fe02"
+   "h": "341bf41235d5"
   },
   "CM212|labour": {
-   "a": "cm212/labour-012876dd93b4.mp3",
-   "t": "cm212/labour-012876dd93b4.json",
-   "d": 1037.9,
+   "a": "cm212/labour-d7e231f214f7.mp3",
+   "t": "cm212/labour-d7e231f214f7.json",
+   "d": 1049.3,
    "title": "Labour",
-   "h": "012876dd93b4"
+   "h": "d7e231f214f7"
   },
   "CM212|minordisorders": {
-   "a": "cm212/minordisorders-5bfab57d0537.mp3",
-   "t": "cm212/minordisorders-5bfab57d0537.json",
-   "d": 336.2,
+   "a": "cm212/minordisorders-75a07c51f9f4.mp3",
+   "t": "cm212/minordisorders-75a07c51f9f4.json",
+   "d": 659.2,
    "title": "Minor disorders",
-   "h": "5bfab57d0537"
+   "h": "75a07c51f9f4"
   },
   "CM212|minordisordersofnormalpregnancy": {
-   "a": "cm212/minordisordersofnormalpregnancy-0210a373ae92.mp3",
-   "t": "cm212/minordisordersofnormalpregnancy-0210a373ae92.json",
-   "d": 618.1,
+   "a": "cm212/minordisordersofnormalpregnancy-a68eb44661ea.mp3",
+   "t": "cm212/minordisordersofnormalpregnancy-a68eb44661ea.json",
+   "d": 831.1,
    "title": "Minor disorders of Normal pregnancy",
-   "h": "0210a373ae92"
+   "h": "a68eb44661ea"
   },
   "CM212|normalfirststageoflabourmanagement": {
-   "a": "cm212/normalfirststageoflabourmanagement-fe722511791c.mp3",
-   "t": "cm212/normalfirststageoflabourmanagement-fe722511791c.json",
-   "d": 471.4,
+   "a": "cm212/normalfirststageoflabourmanagement-2090ef515f2f.mp3",
+   "t": "cm212/normalfirststageoflabourmanagement-2090ef515f2f.json",
+   "d": 773.4,
    "title": "Normal first stage of labour Management",
-   "h": "fe722511791c"
+   "h": "2090ef515f2f"
   },
   "CM212|normalfirststageoflabourpartograph": {
-   "a": "cm212/normalfirststageoflabourpartograph-cad3e8874752.mp3",
-   "t": "cm212/normalfirststageoflabourpartograph-cad3e8874752.json",
-   "d": 827.1,
+   "a": "cm212/normalfirststageoflabourpartograph-c3baa1eb1719.mp3",
+   "t": "cm212/normalfirststageoflabourpartograph-c3baa1eb1719.json",
+   "d": 923.4,
    "title": "Normal first stage of labour Partograph",
-   "h": "cad3e8874752"
+   "h": "c3baa1eb1719"
   },
   "CM212|normalfirststageoflabourphysiology": {
-   "a": "cm212/normalfirststageoflabourphysiology-c3dc95799ecc.mp3",
-   "t": "cm212/normalfirststageoflabourphysiology-c3dc95799ecc.json",
-   "d": 449.9,
+   "a": "cm212/normalfirststageoflabourphysiology-ce3b6d7fc070.mp3",
+   "t": "cm212/normalfirststageoflabourphysiology-ce3b6d7fc070.json",
+   "d": 656.2,
    "title": "Normal first stage of labour Physiology",
-   "h": "c3dc95799ecc"
+   "h": "ce3b6d7fc070"
   },
   "CM212|normalfirststageoflabourvaginalexamination": {
-   "a": "cm212/normalfirststageoflabourvaginalexaminati-908bb3ca35da.mp3",
-   "t": "cm212/normalfirststageoflabourvaginalexaminati-908bb3ca35da.json",
-   "d": 515.7,
+   "a": "cm212/normalfirststageoflabourvaginalexaminati-64184e325d84.mp3",
+   "t": "cm212/normalfirststageoflabourvaginalexaminati-64184e325d84.json",
+   "d": 710.8,
    "title": "Normal first stage of labour Vaginal Examination",
-   "h": "908bb3ca35da"
+   "h": "64184e325d84"
   },
   "CM212|normalpuerperium": {
-   "a": "cm212/normalpuerperium-3736f32080c8.mp3",
-   "t": "cm212/normalpuerperium-3736f32080c8.json",
-   "d": 237.4,
+   "a": "cm212/normalpuerperium-1537a3ce0fcf.mp3",
+   "t": "cm212/normalpuerperium-1537a3ce0fcf.json",
+   "d": 717.5,
    "title": "Normal Puerperium",
-   "h": "3736f32080c8"
+   "h": "1537a3ce0fcf"
   },
   "CM212|normalsecondstageoflabourepisiotomy": {
-   "a": "cm212/normalsecondstageoflabourepisiotomy-fc90d1638951.mp3",
-   "t": "cm212/normalsecondstageoflabourepisiotomy-fc90d1638951.json",
-   "d": 735.2,
+   "a": "cm212/normalsecondstageoflabourepisiotomy-9290c618ede3.mp3",
+   "t": "cm212/normalsecondstageoflabourepisiotomy-9290c618ede3.json",
+   "d": 826.5,
    "title": "Normal second stage of labour Episiotomy",
-   "h": "fc90d1638951"
+   "h": "9290c618ede3"
   },
   "CM212|normalsecondstageoflabourmanagement": {
    "a": "cm212/normalsecondstageoflabourmanagement-d0dfcf500981.mp3",
@@ -269,11 +269,11 @@
    "h": "d0dfcf500981"
   },
   "CM212|normalsecondstageoflabourmanagementof2ndstage": {
-   "a": "cm212/normalsecondstageoflabourmanagementof2nd-eb9fa6806372.mp3",
-   "t": "cm212/normalsecondstageoflabourmanagementof2nd-eb9fa6806372.json",
-   "d": 646.5,
+   "a": "cm212/normalsecondstageoflabourmanagementof2nd-cd2a7f5a1d22.mp3",
+   "t": "cm212/normalsecondstageoflabourmanagementof2nd-cd2a7f5a1d22.json",
+   "d": 725.8,
    "title": "Normal second stage of labour Management of 2nd stage",
-   "h": "eb9fa6806372"
+   "h": "cd2a7f5a1d22"
   },
   "CM212|normalsecondstageoflabourmechanism": {
    "a": "cm212/normalsecondstageoflabourmechanism-394dde462108.mp3",
@@ -283,221 +283,221 @@
    "h": "394dde462108"
   },
   "CM212|normalsecondstageoflabourmechanismoflabour": {
-   "a": "cm212/normalsecondstageoflabourmechanismoflabo-f14755b4fc90.mp3",
-   "t": "cm212/normalsecondstageoflabourmechanismoflabo-f14755b4fc90.json",
-   "d": 436.2,
+   "a": "cm212/normalsecondstageoflabourmechanismoflabo-0758bdef7920.mp3",
+   "t": "cm212/normalsecondstageoflabourmechanismoflabo-0758bdef7920.json",
+   "d": 629.8,
    "title": "Normal second stage of labour Mechanism of labour",
-   "h": "f14755b4fc90"
+   "h": "0758bdef7920"
   },
   "CM212|normalsecondstageoflabourphysiology": {
-   "a": "cm212/normalsecondstageoflabourphysiology-f9df3bc9d427.mp3",
-   "t": "cm212/normalsecondstageoflabourphysiology-f9df3bc9d427.json",
-   "d": 421.0,
+   "a": "cm212/normalsecondstageoflabourphysiology-cf5d75359113.mp3",
+   "t": "cm212/normalsecondstageoflabourphysiology-cf5d75359113.json",
+   "d": 617.1,
    "title": "Normal second stage of labour Physiology",
-   "h": "f9df3bc9d427"
+   "h": "cf5d75359113"
   },
   "CM212|normalthirdstageoflabourexaminationofplacenta": {
-   "a": "cm212/normalthirdstageoflabourexaminationofpla-220249329b6f.mp3",
-   "t": "cm212/normalthirdstageoflabourexaminationofpla-220249329b6f.json",
-   "d": 529.5,
+   "a": "cm212/normalthirdstageoflabourexaminationofpla-b99d06c9e4c4.mp3",
+   "t": "cm212/normalthirdstageoflabourexaminationofpla-b99d06c9e4c4.json",
+   "d": 741.0,
    "title": "Normal third stage of labour Examination of placenta",
-   "h": "220249329b6f"
+   "h": "b99d06c9e4c4"
   },
   "CM212|normalthirdstageoflabourmanagement": {
-   "a": "cm212/normalthirdstageoflabourmanagement-75cef92da1e5.mp3",
-   "t": "cm212/normalthirdstageoflabourmanagement-75cef92da1e5.json",
-   "d": 340.1,
+   "a": "cm212/normalthirdstageoflabourmanagement-9fd007850bcd.mp3",
+   "t": "cm212/normalthirdstageoflabourmanagement-9fd007850bcd.json",
+   "d": 691.0,
    "title": "Normal third stage of labour Management",
-   "h": "75cef92da1e5"
+   "h": "9fd007850bcd"
   },
   "CM212|normalthirdstageoflabourphysiology": {
-   "a": "cm212/normalthirdstageoflabourphysiology-50a4eeb9c237.mp3",
-   "t": "cm212/normalthirdstageoflabourphysiology-50a4eeb9c237.json",
-   "d": 481.4,
+   "a": "cm212/normalthirdstageoflabourphysiology-64031501a20b.mp3",
+   "t": "cm212/normalthirdstageoflabourphysiology-64031501a20b.json",
+   "d": 710.4,
    "title": "Normal third stage of labour Physiology",
-   "h": "50a4eeb9c237"
+   "h": "64031501a20b"
   },
   "CM212|pharmacokineticsandpharmacodynamics": {
-   "a": "cm212/pharmacokineticsandpharmacodynamics-6e2aa60b3b8a.mp3",
-   "t": "cm212/pharmacokineticsandpharmacodynamics-6e2aa60b3b8a.json",
-   "d": 408.4,
+   "a": "cm212/pharmacokineticsandpharmacodynamics-98889e6411a1.mp3",
+   "t": "cm212/pharmacokineticsandpharmacodynamics-98889e6411a1.json",
+   "d": 680.9,
    "title": "Pharmacokinetics & Pharmacodynamics",
-   "h": "6e2aa60b3b8a"
+   "h": "98889e6411a1"
   },
   "CM212|physiologyandmanagement": {
-   "a": "cm212/physiologyandmanagement-d5251fb22bd3.mp3",
-   "t": "cm212/physiologyandmanagement-d5251fb22bd3.json",
-   "d": 492.1,
+   "a": "cm212/physiologyandmanagement-17bb31367018.mp3",
+   "t": "cm212/physiologyandmanagement-17bb31367018.json",
+   "d": 772.9,
    "title": "Physiology and management",
-   "h": "d5251fb22bd3"
+   "h": "17bb31367018"
   },
   "CM212|physiologyofnormalpregnancy": {
-   "a": "cm212/physiologyofnormalpregnancy-8fee0a28df40.mp3",
-   "t": "cm212/physiologyofnormalpregnancy-8fee0a28df40.json",
-   "d": 842.9,
+   "a": "cm212/physiologyofnormalpregnancy-de6388758814.mp3",
+   "t": "cm212/physiologyofnormalpregnancy-de6388758814.json",
+   "d": 964.8,
    "title": "Physiology of Normal pregnancy",
-   "h": "8fee0a28df40"
+   "h": "de6388758814"
   },
   "CM212|postnatalclinicexamination": {
-   "a": "cm212/postnatalclinicexamination-c40bd9b62c36.mp3",
-   "t": "cm212/postnatalclinicexamination-c40bd9b62c36.json",
-   "d": 641.1,
+   "a": "cm212/postnatalclinicexamination-f47838929d97.mp3",
+   "t": "cm212/postnatalclinicexamination-f47838929d97.json",
+   "d": 807.3,
    "title": "Postnatal clinic/Examination",
-   "h": "c40bd9b62c36"
+   "h": "f47838929d97"
   },
   "CM212|postnatalexercises": {
-   "a": "cm212/postnatalexercises-63fb422abbd4.mp3",
-   "t": "cm212/postnatalexercises-63fb422abbd4.json",
-   "d": 281.3,
+   "a": "cm212/postnatalexercises-d20c19e8297d.mp3",
+   "t": "cm212/postnatalexercises-d20c19e8297d.json",
+   "d": 715.0,
    "title": "Postnatal exercises",
-   "h": "63fb422abbd4"
+   "h": "d20c19e8297d"
   },
   "CM212|sourcesandpreparationofmedicines": {
-   "a": "cm212/sourcesandpreparationofmedicines-850bb5add5ff.mp3",
-   "t": "cm212/sourcesandpreparationofmedicines-850bb5add5ff.json",
-   "d": 406.4,
+   "a": "cm212/sourcesandpreparationofmedicines-d013bc1bc9e3.mp3",
+   "t": "cm212/sourcesandpreparationofmedicines-d013bc1bc9e3.json",
+   "d": 757.7,
    "title": "Sources and preparation of Medicines",
-   "h": "850bb5add5ff"
+   "h": "d013bc1bc9e3"
   },
   "CM212|terminologies": {
-   "a": "cm212/terminologies-70a3e94a7641.mp3",
-   "t": "cm212/terminologies-70a3e94a7641.json",
-   "d": 722.9,
+   "a": "cm212/terminologies-e6966746e4d5.mp3",
+   "t": "cm212/terminologies-e6966746e4d5.json",
+   "d": 791.9,
    "title": "Terminologies",
-   "h": "70a3e94a7641"
+   "h": "e6966746e4d5"
   },
   "CM212|termsusedinpharmacology": {
-   "a": "cm212/termsusedinpharmacology-e846ecd5b626.mp3",
-   "t": "cm212/termsusedinpharmacology-e846ecd5b626.json",
-   "d": 390.3,
+   "a": "cm212/termsusedinpharmacology-1ee9c2ba45bc.mp3",
+   "t": "cm212/termsusedinpharmacology-1ee9c2ba45bc.json",
+   "d": 704.5,
    "title": "Terms used in Pharmacology",
-   "h": "e846ecd5b626"
+   "h": "1ee9c2ba45bc"
   },
   "CM213|asphyxianeonatorum": {
-   "a": "cm213/asphyxianeonatorum-b5fb4481bd2c.mp3",
-   "t": "cm213/asphyxianeonatorum-b5fb4481bd2c.json",
-   "d": 477.7,
+   "a": "cm213/asphyxianeonatorum-cccb5e3b5d9a.mp3",
+   "t": "cm213/asphyxianeonatorum-cccb5e3b5d9a.json",
+   "d": 974.2,
    "title": "Asphyxia neonatorum",
-   "h": "b5fb4481bd2c"
+   "h": "cccb5e3b5d9a"
   },
   "CM213|assessandclassifyasickchild2monthsto5years": {
-   "a": "cm213/assessandclassifyasickchild2monthsto5yea-bc3467a4254c.mp3",
-   "t": "cm213/assessandclassifyasickchild2monthsto5yea-bc3467a4254c.json",
-   "d": 745.0,
+   "a": "cm213/assessandclassifyasickchild2monthsto5yea-1b10ae127a7e.mp3",
+   "t": "cm213/assessandclassifyasickchild2monthsto5yea-1b10ae127a7e.json",
+   "d": 1257.6,
    "title": "Assess and classify a sick child 2 months to 5 years",
-   "h": "bc3467a4254c"
+   "h": "1b10ae127a7e"
   },
   "CM213|assessandclassifyasickyounginfant02months": {
-   "a": "cm213/assessandclassifyasickyounginfant02month-d23622ccd03d.mp3",
-   "t": "cm213/assessandclassifyasickyounginfant02month-d23622ccd03d.json",
-   "d": 566.7,
+   "a": "cm213/assessandclassifyasickyounginfant02month-35554db63cc8.mp3",
+   "t": "cm213/assessandclassifyasickyounginfant02month-35554db63cc8.json",
+   "d": 1269.2,
    "title": "Assess and classify a sick young infant 0-2 months",
-   "h": "d23622ccd03d"
+   "h": "35554db63cc8"
   },
   "CM213|attributesofpalliativecare": {
-   "a": "cm213/attributesofpalliativecare-05273bbc7a28.mp3",
-   "t": "cm213/attributesofpalliativecare-05273bbc7a28.json",
-   "d": 366.4,
+   "a": "cm213/attributesofpalliativecare-6a777cfb6560.mp3",
+   "t": "cm213/attributesofpalliativecare-6a777cfb6560.json",
+   "d": 971.6,
    "title": "Attributes of palliative care",
-   "h": "05273bbc7a28"
+   "h": "6a777cfb6560"
   },
   "CM213|breastfeedingandeffectsonchildgrowth": {
-   "a": "cm213/breastfeedingandeffectsonchildgrowth-d198f5263699.mp3",
-   "t": "cm213/breastfeedingandeffectsonchildgrowth-d198f5263699.json",
-   "d": 558.6,
+   "a": "cm213/breastfeedingandeffectsonchildgrowth-99ba58610e88.mp3",
+   "t": "cm213/breastfeedingandeffectsonchildgrowth-99ba58610e88.json",
+   "d": 938.1,
    "title": "Breastfeeding & effects on child growth",
-   "h": "d198f5263699"
+   "h": "99ba58610e88"
   },
   "CM213|careofthenewborn": {
-   "a": "cm213/careofthenewborn-ff45ccc60b40.mp3",
-   "t": "cm213/careofthenewborn-ff45ccc60b40.json",
-   "d": 459.3,
+   "a": "cm213/careofthenewborn-87445a39b6d9.mp3",
+   "t": "cm213/careofthenewborn-87445a39b6d9.json",
+   "d": 917.0,
    "title": "Care of the new born",
-   "h": "ff45ccc60b40"
+   "h": "87445a39b6d9"
   },
   "CM213|characteristicfeaturesofanewborn": {
-   "a": "cm213/characteristicfeaturesofanewborn-63ad06132d64.mp3",
-   "t": "cm213/characteristicfeaturesofanewborn-63ad06132d64.json",
-   "d": 579.8,
+   "a": "cm213/characteristicfeaturesofanewborn-ee6a340b090d.mp3",
+   "t": "cm213/characteristicfeaturesofanewborn-ee6a340b090d.json",
+   "d": 948.6,
    "title": "Characteristic features of a newborn",
-   "h": "63ad06132d64"
+   "h": "ee6a340b090d"
   },
   "CM213|childgrowthanddevelopment": {
-   "a": "cm213/childgrowthanddevelopment-a4ede98b7098.mp3",
-   "t": "cm213/childgrowthanddevelopment-a4ede98b7098.json",
-   "d": 724.8,
+   "a": "cm213/childgrowthanddevelopment-05d2b812fe02.mp3",
+   "t": "cm213/childgrowthanddevelopment-05d2b812fe02.json",
+   "d": 1033.3,
    "title": "Child growth and development",
-   "h": "a4ede98b7098"
+   "h": "05d2b812fe02"
   },
   "CM213|communicationpreparationoffamily": {
-   "a": "cm213/communicationpreparationoffamily-d3acc5889639.mp3",
-   "t": "cm213/communicationpreparationoffamily-d3acc5889639.json",
-   "d": 522.4,
+   "a": "cm213/communicationpreparationoffamily-3e2273badd58.mp3",
+   "t": "cm213/communicationpreparationoffamily-3e2273badd58.json",
+   "d": 952.6,
    "title": "Communication/ Preparation of family",
-   "h": "d3acc5889639"
+   "h": "3e2273badd58"
   },
   "CM213|conceptsofhospiceandpalliativecare": {
-   "a": "cm213/conceptsofhospiceandpalliativecare-9a404e0ae8e7.mp3",
-   "t": "cm213/conceptsofhospiceandpalliativecare-9a404e0ae8e7.json",
-   "d": 453.2,
+   "a": "cm213/conceptsofhospiceandpalliativecare-227c927cee64.mp3",
+   "t": "cm213/conceptsofhospiceandpalliativecare-227c927cee64.json",
+   "d": 931.6,
    "title": "Concepts of hospice and palliative care",
-   "h": "9a404e0ae8e7"
+   "h": "227c927cee64"
   },
   "CM213|ethicsofattheendoflife": {
-   "a": "cm213/ethicsofattheendoflife-3710a79cea05.mp3",
-   "t": "cm213/ethicsofattheendoflife-3710a79cea05.json",
-   "d": 581.4,
+   "a": "cm213/ethicsofattheendoflife-c8d94763d0e6.mp3",
+   "t": "cm213/ethicsofattheendoflife-c8d94763d0e6.json",
+   "d": 934.3,
    "title": "Ethics of at the end of life",
-   "h": "3710a79cea05"
+   "h": "c8d94763d0e6"
   },
   "CM213|generaldangersigns": {
-   "a": "cm213/generaldangersigns-0cf6fa3f9be6.mp3",
-   "t": "cm213/generaldangersigns-0cf6fa3f9be6.json",
-   "d": 359.3,
+   "a": "cm213/generaldangersigns-cfb102f7ebc3.mp3",
+   "t": "cm213/generaldangersigns-cfb102f7ebc3.json",
+   "d": 809.9,
    "title": "General danger signs",
-   "h": "0cf6fa3f9be6"
+   "h": "cfb102f7ebc3"
   },
   "CM213|imci": {
-   "a": "cm213/imci-b9269d34b632.mp3",
-   "t": "cm213/imci-b9269d34b632.json",
-   "d": 387.7,
+   "a": "cm213/imci-135d58152bcc.mp3",
+   "t": "cm213/imci-135d58152bcc.json",
+   "d": 785.7,
    "title": "IMCI",
-   "h": "b9269d34b632"
+   "h": "135d58152bcc"
   },
   "CM213|immediateandroutinecareofthenewborn": {
-   "a": "cm213/immediateandroutinecareofthenewborn-1899b8ec192c.mp3",
-   "t": "cm213/immediateandroutinecareofthenewborn-1899b8ec192c.json",
-   "d": 380.8,
+   "a": "cm213/immediateandroutinecareofthenewborn-204e25940286.mp3",
+   "t": "cm213/immediateandroutinecareofthenewborn-204e25940286.json",
+   "d": 743.7,
    "title": "Immediate and routine care of the new born",
-   "h": "1899b8ec192c"
+   "h": "204e25940286"
   },
   "CM213|importanceofpalliativecare": {
-   "a": "cm213/importanceofpalliativecare-1f129da0ebb4.mp3",
-   "t": "cm213/importanceofpalliativecare-1f129da0ebb4.json",
-   "d": 501.9,
+   "a": "cm213/importanceofpalliativecare-68902dc8c7d7.mp3",
+   "t": "cm213/importanceofpalliativecare-68902dc8c7d7.json",
+   "d": 890.4,
    "title": "Importance of Palliative care",
-   "h": "1f129da0ebb4"
+   "h": "68902dc8c7d7"
   },
   "CM213|jaundice": {
-   "a": "cm213/jaundice-60a83a1bf3d3.mp3",
-   "t": "cm213/jaundice-60a83a1bf3d3.json",
-   "d": 496.5,
+   "a": "cm213/jaundice-54098983a8fa.mp3",
+   "t": "cm213/jaundice-54098983a8fa.json",
+   "d": 859.6,
    "title": "Jaundice",
-   "h": "60a83a1bf3d3"
+   "h": "54098983a8fa"
   },
   "CM213|legalissuesattheendoflife": {
-   "a": "cm213/legalissuesattheendoflife-d7516773a0d5.mp3",
-   "t": "cm213/legalissuesattheendoflife-d7516773a0d5.json",
-   "d": 543.4,
+   "a": "cm213/legalissuesattheendoflife-aeaac2c73fd3.mp3",
+   "t": "cm213/legalissuesattheendoflife-aeaac2c73fd3.json",
+   "d": 897.2,
    "title": "Legal issues at the end of life",
-   "h": "d7516773a0d5"
+   "h": "aeaac2c73fd3"
   },
   "CM213|lowbirthweightbabies": {
-   "a": "cm213/lowbirthweightbabies-e6e64ca495c5.mp3",
-   "t": "cm213/lowbirthweightbabies-e6e64ca495c5.json",
-   "d": 506.3,
+   "a": "cm213/lowbirthweightbabies-4dbec365f9ef.mp3",
+   "t": "cm213/lowbirthweightbabies-4dbec365f9ef.json",
+   "d": 750.5,
    "title": "Low birth weight babies",
-   "h": "e6e64ca495c5"
+   "h": "4dbec365f9ef"
   },
   "CM213|managehivaidsusingimciapproach": {
    "a": "cm213/managehivaidsusingimciapproach-6638f1580ebd.mp3",
