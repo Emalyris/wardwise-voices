@@ -1,6 +1,6 @@
 {
  "v": 1,
- "made": "2027-01-01",
+ "made": "2027-01-02",
  "notes": {
   "CM211|amnioticfluid": {
    "a": "cm211/amnioticfluid-5d5bad96a302.mp3",
@@ -1136,6 +1136,13 @@
    "title": "Chancroid, Balanitis and Syphilis",
    "h": "305b23bc3316"
   },
+  "CM311|communityinvolvementinadolescentreproductivehealth": {
+   "a": "cm311/communityinvolvementinadolescentreproduc-93aed357ab50.mp3",
+   "t": "cm311/communityinvolvementinadolescentreproduc-93aed357ab50.json",
+   "d": 911.7,
+   "title": "Community involvement in adolescent reproductive health",
+   "h": "93aed357ab50"
+  },
   "CM311|domesticviolence": {
    "a": "cm311/domesticviolence-d644a374df74.mp3",
    "t": "cm311/domesticviolence-d644a374df74.json",
@@ -2242,12 +2249,61 @@
    "title": "The Urinary System",
    "h": "ae4c20c162f6"
   },
+  "CN122|abdominisparacentesisabdominaltapping": {
+   "a": "cn122/abdominisparacentesisabdominaltapping-e89df93b7da6.mp3",
+   "t": "cn122/abdominisparacentesisabdominaltapping-e89df93b7da6.json",
+   "d": 1022.1,
+   "title": "Abdominis Paracentesis (Abdominal Tapping)",
+   "h": "e89df93b7da6"
+  },
+  "CN122|admissionofapatient": {
+   "a": "cn122/admissionofapatient-9f6f831476ce.mp3",
+   "t": "cn122/admissionofapatient-9f6f831476ce.json",
+   "d": 813.6,
+   "title": "Admission of a patient",
+   "h": "9f6f831476ce"
+  },
+  "CN122|bandaging": {
+   "a": "cn122/bandaging-a6b207bb62ac.mp3",
+   "t": "cn122/bandaging-a6b207bb62ac.json",
+   "d": 795.5,
+   "title": "Bandaging",
+   "h": "a6b207bb62ac"
+  },
+  "CN122|careofpatientsontraction": {
+   "a": "cn122/careofpatientsontraction-9d119d1a9342.mp3",
+   "t": "cn122/careofpatientsontraction-9d119d1a9342.json",
+   "d": 785.7,
+   "title": "Care of patients on traction",
+   "h": "9d119d1a9342"
+  },
+  "CN122|catheterization": {
+   "a": "cn122/catheterization-60cc6dbdc12e.mp3",
+   "t": "cn122/catheterization-60cc6dbdc12e.json",
+   "d": 854.6,
+   "title": "Catheterization",
+   "h": "60cc6dbdc12e"
+  },
+  "CN122|colostomycare": {
+   "a": "cn122/colostomycare-34c981c9a18f.mp3",
+   "t": "cn122/colostomycare-34c981c9a18f.json",
+   "d": 1367.4,
+   "title": "Colostomy Care",
+   "h": "34c981c9a18f"
+  },
   "CN122|conceptsofpsychology": {
    "a": "cn122/conceptsofpsychology-5fed0a087a70.mp3",
    "t": "cn122/conceptsofpsychology-5fed0a087a70.json",
    "d": 425.9,
    "title": "Concepts of Psychology",
    "h": "5fed0a087a70"
+  },
+  "CN122|culturebeliefsandpracticesinrelationtohealth": {
+   "a": "cn122/culturebeliefsandpracticesinrelationtohe-56063a0d69f6.mp3",
+   "t": "cn122/culturebeliefsandpracticesinrelationtohe-56063a0d69f6.json",
+   "d": 751.0,
+   "title": "Culture, beliefs and practices in relation to health",
+   "h": "56063a0d69f6"
   },
   "CN122|definitionsoftermsusedinsociology": {
    "a": "cn122/definitionsoftermsusedinsociology-c1321525b93b.mp3",
@@ -2256,12 +2312,40 @@
    "title": "Definitions of terms used in Sociology",
    "h": "c1321525b93b"
   },
+  "CN122|dischargeofpatients": {
+   "a": "cn122/dischargeofpatients-312280d9836f.mp3",
+   "t": "cn122/dischargeofpatients-312280d9836f.json",
+   "d": 705.8,
+   "title": "Discharge of patients",
+   "h": "312280d9836f"
+  },
+  "CN122|drugadministration": {
+   "a": "cn122/drugadministration-533aa006a923.mp3",
+   "t": "cn122/drugadministration-533aa006a923.json",
+   "d": 959.1,
+   "title": "Drug Administration",
+   "h": "533aa006a923"
+  },
   "CN122|emotions": {
    "a": "cn122/emotions-09d181dbe7c0.mp3",
    "t": "cn122/emotions-09d181dbe7c0.json",
    "d": 1044.6,
    "title": "Emotions",
    "h": "09d181dbe7c0"
+  },
+  "CN122|gastriclavage": {
+   "a": "cn122/gastriclavage-d9dbfe4d1b3c.mp3",
+   "t": "cn122/gastriclavage-d9dbfe4d1b3c.json",
+   "d": 685.2,
+   "title": "Gastric Lavage",
+   "h": "d9dbfe4d1b3c"
+  },
+  "CN122|gastrostomyfeeding": {
+   "a": "cn122/gastrostomyfeeding-f7ccd51806c1.mp3",
+   "t": "cn122/gastrostomyfeeding-f7ccd51806c1.json",
+   "d": 712.5,
+   "title": "Gastrostomy Feeding",
+   "h": "f7ccd51806c1"
   },
   "CN122|humangroupsandtheireffectsonman": {
    "a": "cn122/humangroupsandtheireffectsonman-143c1dc27032.mp3",
@@ -2277,12 +2361,47 @@
    "title": "Introduction to Sociology and Psychology",
    "h": "d9dd5fa489bb"
   },
+  "CN122|lastoffice": {
+   "a": "cn122/lastoffice-30251fd504d3.mp3",
+   "t": "cn122/lastoffice-30251fd504d3.json",
+   "d": 808.3,
+   "title": "Last Office",
+   "h": "30251fd504d3"
+  },
   "CN122|learningintelligencememoryandmotivation": {
    "a": "cn122/learningintelligencememoryandmotivation-129bd9f3b41a.mp3",
    "t": "cn122/learningintelligencememoryandmotivation-129bd9f3b41a.json",
    "d": 2040.6,
    "title": "Learning, Intelligence, Memory and Motivation",
    "h": "129bd9f3b41a"
+  },
+  "CN122|lumbarpuncture": {
+   "a": "cn122/lumbarpuncture-51551b9c09af.mp3",
+   "t": "cn122/lumbarpuncture-51551b9c09af.json",
+   "d": 889.5,
+   "title": "Lumbar Puncture",
+   "h": "51551b9c09af"
+  },
+  "CN122|makinganursingcareplan": {
+   "a": "cn122/makinganursingcareplan-f28df79c5893.mp3",
+   "t": "cn122/makinganursingcareplan-f28df79c5893.json",
+   "d": 769.2,
+   "title": "Making a Nursing care plan",
+   "h": "f28df79c5893"
+  },
+  "CN122|mentaldefensemechanisms": {
+   "a": "cn122/mentaldefensemechanisms-2383b1a5a93e.mp3",
+   "t": "cn122/mentaldefensemechanisms-2383b1a5a93e.json",
+   "d": 723.6,
+   "title": "Mental Defense Mechanisms",
+   "h": "2383b1a5a93e"
+  },
+  "CN122|nasogastrictubetofeedpatients": {
+   "a": "cn122/nasogastrictubetofeedpatients-427348aa4bf1.mp3",
+   "t": "cn122/nasogastrictubetofeedpatients-427348aa4bf1.json",
+   "d": 865.0,
+   "title": "Nasogastric tube to feed patients",
+   "h": "427348aa4bf1"
   },
   "CN122|nursepatientrelationship": {
    "a": "cn122/nursepatientrelationship-ef8184e0240b.mp3",
@@ -2291,12 +2410,61 @@
    "title": "Nurse-patient relationship",
    "h": "ef8184e0240b"
   },
+  "CN122|nursingprocess": {
+   "a": "cn122/nursingprocess-a1769933c1b1.mp3",
+   "t": "cn122/nursingprocess-a1769933c1b1.json",
+   "d": 819.8,
+   "title": "Nursing Process",
+   "h": "a1769933c1b1"
+  },
+  "CN122|nursingprocessimplementationandevaluation": {
+   "a": "cn122/nursingprocessimplementationandevaluatio-b77011358a8a.mp3",
+   "t": "cn122/nursingprocessimplementationandevaluatio-b77011358a8a.json",
+   "d": 730.6,
+   "title": "Nursing process: implementation and evaluation",
+   "h": "b77011358a8a"
+  },
+  "CN122|oxygenadministration": {
+   "a": "cn122/oxygenadministration-7c9e5bdb070f.mp3",
+   "t": "cn122/oxygenadministration-7c9e5bdb070f.json",
+   "d": 758.1,
+   "title": "Oxygen Administration",
+   "h": "7c9e5bdb070f"
+  },
+  "CN122|performphysicalexaminationofthepatient": {
+   "a": "cn122/performphysicalexaminationofthepatient-9c5d5f964502.mp3",
+   "t": "cn122/performphysicalexaminationofthepatient-9c5d5f964502.json",
+   "d": 786.6,
+   "title": "Perform Physical examination of the patient",
+   "h": "9c5d5f964502"
+  },
+  "CN122|personality": {
+   "a": "cn122/personality-84526f960089.mp3",
+   "t": "cn122/personality-84526f960089.json",
+   "d": 838.8,
+   "title": "Personality",
+   "h": "84526f960089"
+  },
+  "CN122|prepareforapplicationoforthopedicsplints": {
+   "a": "cn122/prepareforapplicationoforthopedicsplints-50a1cab7ac11.mp3",
+   "t": "cn122/prepareforapplicationoforthopedicsplints-50a1cab7ac11.json",
+   "d": 780.2,
+   "title": "Prepare for application of orthopedic splints",
+   "h": "50a1cab7ac11"
+  },
   "CN122|psychologicalaspectsinnursingcareofpatients": {
    "a": "cn122/psychologicalaspectsinnursingcareofpatie-be48296d6b08.mp3",
    "t": "cn122/psychologicalaspectsinnursingcareofpatie-be48296d6b08.json",
    "d": 359.9,
    "title": "Psychological aspects in nursing care of patients",
    "h": "be48296d6b08"
+  },
+  "CN122|psychologicaldevelopment": {
+   "a": "cn122/psychologicaldevelopment-baa16def3e36.mp3",
+   "t": "cn122/psychologicaldevelopment-baa16def3e36.json",
+   "d": 1091.6,
+   "title": "Psychological Development",
+   "h": "baa16def3e36"
   },
   "CN122|socialaspectsofdiseases": {
    "a": "cn122/socialaspectsofdiseases-47d98787a2e2.mp3",
@@ -2333,12 +2501,40 @@
    "title": "Stress and Stressors",
    "h": "61fded403725"
   },
+  "CN122|takehistoryofthepatient": {
+   "a": "cn122/takehistoryofthepatient-38a8508892dc.mp3",
+   "t": "cn122/takehistoryofthepatient-38a8508892dc.json",
+   "d": 754.0,
+   "title": "Take history of the patient",
+   "h": "38a8508892dc"
+  },
+  "CN122|tracheostomycare": {
+   "a": "cn122/tracheostomycare-a9934a95ec54.mp3",
+   "t": "cn122/tracheostomycare-a9934a95ec54.json",
+   "d": 1405.5,
+   "title": "Tracheostomy Care",
+   "h": "a9934a95ec54"
+  },
+  "CN122|transferpatients": {
+   "a": "cn122/transferpatients-dc88af9388bd.mp3",
+   "t": "cn122/transferpatients-dc88af9388bd.json",
+   "d": 707.8,
+   "title": "Transfer patients",
+   "h": "dc88af9388bd"
+  },
   "CN122|urbanizationanddeliveryofhealthservices": {
    "a": "cn122/urbanizationanddeliveryofhealthservices-0149b9fa3d87.mp3",
    "t": "cn122/urbanizationanddeliveryofhealthservices-0149b9fa3d87.json",
    "d": 874.8,
    "title": "Urbanization and delivery of health services",
    "h": "0149b9fa3d87"
+  },
+  "CN122|vulvatoiletswabbing": {
+   "a": "cn122/vulvatoiletswabbing-05780c6fd67b.mp3",
+   "t": "cn122/vulvatoiletswabbing-05780c6fd67b.json",
+   "d": 700.2,
+   "title": "Vulva Toilet /Swabbing",
+   "h": "05780c6fd67b"
   },
   "CN123|carryoutcommunitysurveyandassessment": {
    "a": "cn123/carryoutcommunitysurveyandassessment-27c2c6527fcf.mp3",
@@ -3404,12 +3600,26 @@
    "title": "Educate mothers on prevention of accidents",
    "h": "91919e8325af"
   },
+  "CN222|endemicdiseases": {
+   "a": "cn222/endemicdiseases-3bb83d85a6d3.mp3",
+   "t": "cn222/endemicdiseases-3bb83d85a6d3.json",
+   "d": 1206.3,
+   "title": "Endemic diseases",
+   "h": "3bb83d85a6d3"
+  },
   "CN222|enlargementofprostategland": {
    "a": "cn222/enlargementofprostategland-dcb0b2da0564.mp3",
    "t": "cn222/enlargementofprostategland-dcb0b2da0564.json",
    "d": 938.0,
    "title": "Enlargement of Prostate Gland",
    "h": "dcb0b2da0564"
+  },
+  "CN222|epidemicdiseases": {
+   "a": "cn222/epidemicdiseases-c2beea6e1241.mp3",
+   "t": "cn222/epidemicdiseases-c2beea6e1241.json",
+   "d": 1256.1,
+   "title": "Epidemic diseases",
+   "h": "c2beea6e1241"
   },
   "CN222|foreignbodiesofear": {
    "a": "cn222/foreignbodiesofear-f2d0f34c2254.mp3",
@@ -3613,6 +3823,13 @@
    "d": 819.3,
    "title": "Pericarditis",
    "h": "cf4e57db1d33"
+  },
+  "CN222|perinealabscess": {
+   "a": "cn222/perinealabscess-be7c15860bfb.mp3",
+   "t": "cn222/perinealabscess-be7c15860bfb.json",
+   "d": 926.5,
+   "title": "Perineal abscess",
+   "h": "be7c15860bfb"
   },
   "CN222|perinealabsess": {
    "a": "cn222/perinealabsess-9fb39b478f7f.mp3",
@@ -5660,6 +5877,17 @@
    ],
    "h": "5744095f5e08"
   },
+  "CM221|mumpsparotitis": {
+   "a": "cm221/pod-mumpsparotitis-e69db110ef52.mp3",
+   "t": "cm221/pod-mumpsparotitis-e69db110ef52.json",
+   "d": 500.0,
+   "title": "Mumps (Parotitis)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e69db110ef52"
+  },
   "CM221|obstetricalemergencies": {
    "a": "cm221/pod-obstetricalemergencies-63071b426c0b.mp3",
    "t": "cm221/pod-obstetricalemergencies-63071b426c0b.json",
@@ -5682,6 +5910,17 @@
    ],
    "h": "22aaf21b6669"
   },
+  "CM221|onchocerciasisriverblindness": {
+   "a": "cm221/pod-onchocerciasisriverblindness-9036631cc5ef.mp3",
+   "t": "cm221/pod-onchocerciasisriverblindness-9036631cc5ef.json",
+   "d": 525.7,
+   "title": "Onchocerciasis (River blindness)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9036631cc5ef"
+  },
   "CM221|prolongedlabor": {
    "a": "cm221/pod-prolongedlabor-965054312eb0.mp3",
    "t": "cm221/pod-prolongedlabor-965054312eb0.json",
@@ -5703,6 +5942,105 @@
     "DANIEL"
    ],
    "h": "81868f71f508"
+  },
+  "CM221|rabies": {
+   "a": "cm221/pod-rabies-681bcac87a4b.mp3",
+   "t": "cm221/pod-rabies-681bcac87a4b.json",
+   "d": 529.7,
+   "title": "Rabies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "681bcac87a4b"
+  },
+  "CM221|sars": {
+   "a": "cm221/pod-sars-a6458a2cb548.mp3",
+   "t": "cm221/pod-sars-a6458a2cb548.json",
+   "d": 541.9,
+   "title": "SARS",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a6458a2cb548"
+  },
+  "CM221|scabies": {
+   "a": "cm221/pod-scabies-1f8d079e324c.mp3",
+   "t": "cm221/pod-scabies-1f8d079e324c.json",
+   "d": 500.4,
+   "title": "Scabies",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "1f8d079e324c"
+  },
+  "CM221|schistosomiasissnailfeverbilharzia": {
+   "a": "cm221/pod-schistosomiasissnailfeverbilharzia-ec981d25295e.mp3",
+   "t": "cm221/pod-schistosomiasissnailfeverbilharzia-ec981d25295e.json",
+   "d": 522.1,
+   "title": "Schistosomiasis (Snail Fever/bilharzia)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ec981d25295e"
+  },
+  "CM221|tetanus": {
+   "a": "cm221/pod-tetanus-e9fd5883ed1d.mp3",
+   "t": "cm221/pod-tetanus-e9fd5883ed1d.json",
+   "d": 548.0,
+   "title": "Tetanus",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e9fd5883ed1d"
+  },
+  "CM221|trypanosomiasissleepingsickness": {
+   "a": "cm221/pod-trypanosomiasissleepingsickness-19ee942d2820.mp3",
+   "t": "cm221/pod-trypanosomiasissleepingsickness-19ee942d2820.json",
+   "d": 518.6,
+   "title": "Trypanosomiasis (sleeping sickness)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "19ee942d2820"
+  },
+  "CM221|tuberculosis": {
+   "a": "cm221/pod-tuberculosis-862dadf68936.mp3",
+   "t": "cm221/pod-tuberculosis-862dadf68936.json",
+   "d": 555.2,
+   "title": "Tuberculosis",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "862dadf68936"
+  },
+  "CM221|typhoidfever": {
+   "a": "cm221/pod-typhoidfever-c4651b8929fc.mp3",
+   "t": "cm221/pod-typhoidfever-c4651b8929fc.json",
+   "d": 511.0,
+   "title": "Typhoid Fever",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "c4651b8929fc"
+  },
+  "CM221|yellowfever": {
+   "a": "cm221/pod-yellowfever-f884834e967c.mp3",
+   "t": "cm221/pod-yellowfever-f884834e967c.json",
+   "d": 500.4,
+   "title": "Yellow Fever",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "f884834e967c"
   },
   "CM222|assessmentofnutritionalstatusofchildren": {
    "a": "cm222/pod-assessmentofnutritionalstatusofchildren-ac89c3350576.mp3",
@@ -6143,6 +6481,17 @@
     "DANIEL"
    ],
    "h": "bc1a1713afc0"
+  },
+  "CM311|communityinvolvementinadolescentreproductivehealth": {
+   "a": "cm311/pod-communityinvolvementinadolescentreproduc-dc17d70d2017.mp3",
+   "t": "cm311/pod-communityinvolvementinadolescentreproduc-dc17d70d2017.json",
+   "d": 438.5,
+   "title": "Community involvement in adolescent reproductive health",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "dc17d70d2017"
   },
   "CM311|domesticviolence": {
    "a": "cm311/pod-domesticviolence-772a5d2aaa76.mp3",
@@ -6858,6 +7207,303 @@
     "DANIEL"
    ],
    "h": "b81509993ae0"
+  },
+  "CN122|abdominisparacentesisabdominaltapping": {
+   "a": "cn122/pod-abdominisparacentesisabdominaltapping-b7949d6b2575.mp3",
+   "t": "cn122/pod-abdominisparacentesisabdominaltapping-b7949d6b2575.json",
+   "d": 424.2,
+   "title": "Abdominis Paracentesis (Abdominal Tapping)",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "b7949d6b2575"
+  },
+  "CN122|admissionofapatient": {
+   "a": "cn122/pod-admissionofapatient-fed64a99dc44.mp3",
+   "t": "cn122/pod-admissionofapatient-fed64a99dc44.json",
+   "d": 425.9,
+   "title": "Admission of a patient",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "fed64a99dc44"
+  },
+  "CN122|bandaging": {
+   "a": "cn122/pod-bandaging-bce90dc92390.mp3",
+   "t": "cn122/pod-bandaging-bce90dc92390.json",
+   "d": 439.3,
+   "title": "Bandaging",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "bce90dc92390"
+  },
+  "CN122|careofpatientsontraction": {
+   "a": "cn122/pod-careofpatientsontraction-276532497516.mp3",
+   "t": "cn122/pod-careofpatientsontraction-276532497516.json",
+   "d": 485.1,
+   "title": "Care of Patients on Traction",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "276532497516"
+  },
+  "CN122|catheterization": {
+   "a": "cn122/pod-catheterization-0a1c9c54c925.mp3",
+   "t": "cn122/pod-catheterization-0a1c9c54c925.json",
+   "d": 380.3,
+   "title": "Catheterization",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "0a1c9c54c925"
+  },
+  "CN122|colostomycare": {
+   "a": "cn122/pod-colostomycare-8f7e1bdd1f98.mp3",
+   "t": "cn122/pod-colostomycare-8f7e1bdd1f98.json",
+   "d": 497.7,
+   "title": "Colostomy Care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "8f7e1bdd1f98"
+  },
+  "CN122|culturebeliefsandpracticesinrelationtohealth": {
+   "a": "cn122/pod-culturebeliefsandpracticesinrelationtohe-3159a659bbfd.mp3",
+   "t": "cn122/pod-culturebeliefsandpracticesinrelationtohe-3159a659bbfd.json",
+   "d": 405.8,
+   "title": "Culture, beliefs and practices in relation to health",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3159a659bbfd"
+  },
+  "CN122|dischargeofpatients": {
+   "a": "cn122/pod-dischargeofpatients-e4673c922927.mp3",
+   "t": "cn122/pod-dischargeofpatients-e4673c922927.json",
+   "d": 379.2,
+   "title": "Discharge of patients",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e4673c922927"
+  },
+  "CN122|drugadministration": {
+   "a": "cn122/pod-drugadministration-ac25072510a0.mp3",
+   "t": "cn122/pod-drugadministration-ac25072510a0.json",
+   "d": 393.5,
+   "title": "Drug Administration",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ac25072510a0"
+  },
+  "CN122|gastriclavage": {
+   "a": "cn122/pod-gastriclavage-028d2dc31778.mp3",
+   "t": "cn122/pod-gastriclavage-028d2dc31778.json",
+   "d": 392.7,
+   "title": "Gastric Lavage",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "028d2dc31778"
+  },
+  "CN122|gastrostomyfeeding": {
+   "a": "cn122/pod-gastrostomyfeeding-a0f34e924b5b.mp3",
+   "t": "cn122/pod-gastrostomyfeeding-a0f34e924b5b.json",
+   "d": 379.6,
+   "title": "Gastrostomy Feeding",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a0f34e924b5b"
+  },
+  "CN122|lastoffice": {
+   "a": "cn122/pod-lastoffice-ae3d358890b1.mp3",
+   "t": "cn122/pod-lastoffice-ae3d358890b1.json",
+   "d": 384.5,
+   "title": "Last Office",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "ae3d358890b1"
+  },
+  "CN122|lumbarpuncture": {
+   "a": "cn122/pod-lumbarpuncture-a37a3e22962e.mp3",
+   "t": "cn122/pod-lumbarpuncture-a37a3e22962e.json",
+   "d": 398.7,
+   "title": "Lumbar Puncture",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "a37a3e22962e"
+  },
+  "CN122|makinganursingcareplan": {
+   "a": "cn122/pod-makinganursingcareplan-3362fdbfc561.mp3",
+   "t": "cn122/pod-makinganursingcareplan-3362fdbfc561.json",
+   "d": 432.9,
+   "title": "Making a Nursing care plan",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "3362fdbfc561"
+  },
+  "CN122|mentaldefensemechanisms": {
+   "a": "cn122/pod-mentaldefensemechanisms-bebdb274eee1.mp3",
+   "t": "cn122/pod-mentaldefensemechanisms-bebdb274eee1.json",
+   "d": 392.6,
+   "title": "Mental Defense Mechanisms",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "bebdb274eee1"
+  },
+  "CN122|nasogastrictubetofeedpatients": {
+   "a": "cn122/pod-nasogastrictubetofeedpatients-747f359f88cb.mp3",
+   "t": "cn122/pod-nasogastrictubetofeedpatients-747f359f88cb.json",
+   "d": 363.8,
+   "title": "Nasogastric tube to feed patients",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "747f359f88cb"
+  },
+  "CN122|nursingprocess": {
+   "a": "cn122/pod-nursingprocess-58480a9cdae3.mp3",
+   "t": "cn122/pod-nursingprocess-58480a9cdae3.json",
+   "d": 470.8,
+   "title": "Nursing Process",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "58480a9cdae3"
+  },
+  "CN122|nursingprocessimplementationandevaluation": {
+   "a": "cn122/pod-nursingprocessimplementationandevaluatio-5151ffc68539.mp3",
+   "t": "cn122/pod-nursingprocessimplementationandevaluatio-5151ffc68539.json",
+   "d": 413.4,
+   "title": "Nursing process: implementation and evaluation",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5151ffc68539"
+  },
+  "CN122|oxygenadministration": {
+   "a": "cn122/pod-oxygenadministration-75c5a6e025a8.mp3",
+   "t": "cn122/pod-oxygenadministration-75c5a6e025a8.json",
+   "d": 422.2,
+   "title": "Oxygen Administration",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "75c5a6e025a8"
+  },
+  "CN122|performphysicalexaminationofthepatient": {
+   "a": "cn122/pod-performphysicalexaminationofthepatient-489110448e98.mp3",
+   "t": "cn122/pod-performphysicalexaminationofthepatient-489110448e98.json",
+   "d": 392.2,
+   "title": "Perform Physical examination of the patient",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "489110448e98"
+  },
+  "CN122|personality": {
+   "a": "cn122/pod-personality-612582956dd3.mp3",
+   "t": "cn122/pod-personality-612582956dd3.json",
+   "d": 406.8,
+   "title": "Personality",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "612582956dd3"
+  },
+  "CN122|prepareforapplicationoforthopedicsplints": {
+   "a": "cn122/pod-prepareforapplicationoforthopedicsplints-e6d1c22a42f3.mp3",
+   "t": "cn122/pod-prepareforapplicationoforthopedicsplints-e6d1c22a42f3.json",
+   "d": 450.6,
+   "title": "Prepare for application of orthopedic splints",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e6d1c22a42f3"
+  },
+  "CN122|psychologicaldevelopment": {
+   "a": "cn122/pod-psychologicaldevelopment-e8f14ca2f8a0.mp3",
+   "t": "cn122/pod-psychologicaldevelopment-e8f14ca2f8a0.json",
+   "d": 436.7,
+   "title": "Psychological Development",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "e8f14ca2f8a0"
+  },
+  "CN122|takehistoryofthepatient": {
+   "a": "cn122/pod-takehistoryofthepatient-598d3fc46fa1.mp3",
+   "t": "cn122/pod-takehistoryofthepatient-598d3fc46fa1.json",
+   "d": 439.7,
+   "title": "Take history of the patient",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "598d3fc46fa1"
+  },
+  "CN122|tracheostomycare": {
+   "a": "cn122/pod-tracheostomycare-6db203114883.mp3",
+   "t": "cn122/pod-tracheostomycare-6db203114883.json",
+   "d": 509.3,
+   "title": "Tracheostomy Care",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "6db203114883"
+  },
+  "CN122|transferpatients": {
+   "a": "cn122/pod-transferpatients-9006d49ec8da.mp3",
+   "t": "cn122/pod-transferpatients-9006d49ec8da.json",
+   "d": 383.0,
+   "title": "Transfer patients",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "9006d49ec8da"
+  },
+  "CN122|vulvatoiletswabbing": {
+   "a": "cn122/pod-vulvatoiletswabbing-83b281c4831c.mp3",
+   "t": "cn122/pod-vulvatoiletswabbing-83b281c4831c.json",
+   "d": 381.9,
+   "title": "Vulva Toilet /Swabbing",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "83b281c4831c"
   },
   "CN211|anaemia": {
    "a": "cn211/pod-anaemia-c2a734b066f3.mp3",
@@ -8421,6 +9067,17 @@
    ],
    "h": "1d5dd880fb6a"
   },
+  "CN222|endemicdiseases": {
+   "a": "cn222/pod-endemicdiseases-7454213f2635.mp3",
+   "t": "cn222/pod-endemicdiseases-7454213f2635.json",
+   "d": 478.9,
+   "title": "Endemic diseases",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "7454213f2635"
+  },
   "CN222|enlargementofprostategland": {
    "a": "cn222/pod-enlargementofprostategland-decb45789574.mp3",
    "t": "cn222/pod-enlargementofprostategland-decb45789574.json",
@@ -8431,6 +9088,17 @@
     "DANIEL"
    ],
    "h": "decb45789574"
+  },
+  "CN222|epidemicdiseases": {
+   "a": "cn222/pod-epidemicdiseases-27ae058ad4ab.mp3",
+   "t": "cn222/pod-epidemicdiseases-27ae058ad4ab.json",
+   "d": 454.1,
+   "title": "Epidemic diseases",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "27ae058ad4ab"
   },
   "CN222|foreignbodiesofear": {
    "a": "cn222/pod-foreignbodiesofear-31d1793f1a78.mp3",
@@ -8750,6 +9418,17 @@
     "DANIEL"
    ],
    "h": "d37d122e9a27"
+  },
+  "CN222|perinealabscess": {
+   "a": "cn222/pod-perinealabscess-5db5fc35057d.mp3",
+   "t": "cn222/pod-perinealabscess-5db5fc35057d.json",
+   "d": 490.6,
+   "title": "Perineal abscess",
+   "hosts": [
+    "AMARA",
+    "DANIEL"
+   ],
+   "h": "5db5fc35057d"
   },
   "CN222|perinealabsess": {
    "a": "cn222/pod-perinealabsess-5db5fc35057d.mp3",
